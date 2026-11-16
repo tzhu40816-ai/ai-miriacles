@@ -1,14 +1,15 @@
 {
-  "checked_at": "2026-11-09T07:48:04.267Z",
+  "checked_at": "2026-11-16T16:00:26.217Z",
   "total": 296,
   "unique_urls": 271,
-  "broken": [],
-  "blocked_by_site": [
+  "broken": [
     {
       "id": "1996-robbins",
       "url": "https://www.nytimes.com/1996/12/10/science/computer-math-proof-shows-reasoning-power.html",
-      "status": 403
-    },
+      "status": 404
+    }
+  ],
+  "blocked_by_site": [
     {
       "id": "2025-icpc-world-finals",
       "url": "https://www.techrepublic.com/article/openai-deepmind-icpc-2025-results/",
@@ -125,46 +126,5 @@
       "status": 403
     }
   ],
-  "unverified": [
-    {
-      "id": "2026-astra-connes-rigidity",
-      "url": "https://github.com/openai/math",
-      "status": 504
-    },
-    {
-      "id": "2026-astra-non-sofic",
-      "url": "https://github.com/openai/math",
-      "status": 504
-    },
-    {
-      "id": "2026-astra-sphere-packing",
-      "url": "https://github.com/openai/math",
-      "status": 504
-    },
-    {
-      "id": "2026-borsuk-63",
-      "url": "https://github.com/maaxgrin/borsuk-63-counterexample",
-      "status": 504
-    },
-    {
-      "id": "2026-navier-stokes",
-      "url": "https://github.com/openai/NavierStokesAndEuler",
-      "status": 504
-    },
-    {
-      "id": "2026-openai-eth-refutation-claim",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
-      "status": 504
-    },
-    {
-      "id": "2026-openai-local-smoothing-claim",
-      "url": "https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf",
-      "status": 504
-    },
-    {
-      "id": "2026-openai-math-release",
-      "url": "https://github.com/openai/math",
-      "status": 504
-    }
-  ]
+  "unverified": []
 }
