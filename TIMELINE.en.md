@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-233 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+238 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -226,7 +226,7 @@ Carnegie Mellon's Navlab 5 drove 'No Hands Across America', steering itself by v
 
 William McCune's automated reasoning program EQP at Argonne found the key proof, settling — together with earlier results — a problem that had resisted mathematicians for decades.
 
-*Mathematics · EQP*　Sources：[Wikipedia](https://en.wikipedia.org/wiki/Robbins_algebra) (Reference) · [New York Times](https://www.nytimes.com/1996/12/10/science/computer-math-proof-shows-reasoning-power.html) (News)
+*Mathematics · EQP*　Sources：[Wikipedia](https://en.wikipedia.org/wiki/Robbins_algebra) (Reference) · [William McCune’s original account and proof](https://www.cs.unm.edu/~mccune/papers/robbins/) (Official)
 
 #### 1997-05-11｜Can a computer beat the world chess champion in a match?
 
@@ -1458,11 +1458,11 @@ OpenAI says Astra gave new upper bounds on high-dimensional sphere-packing densi
 
 *Mathematics · OpenAI Astra (unreleased)*　Sources：[OpenAI](https://openai.com/index/ten-advances-in-mathematics/) (Official) · [GitHub openai/math](https://github.com/openai/math) (Official)
 
-#### 2026-08-10｜The Riemann Hypothesis is still open, but what proportion of the zeta function's nontrivial zeros can be proved to lie on the critical line? (partial progress toward the Riemann Hypothesis)
+#### 2026-08-10｜What proportion of the zeta function’s nontrivial zeros can be proved to lie on the critical line? (August 2026 progress)
 
 Anthropic reports that a research version of Claude raised the known lower bound from 41.6% to 67.2%, releasing the paper, expert notes and a Lean formalization.
 
-> **Limits：** The Riemann hypothesis itself remains unproven; this was a byproduct of the attempt.
+> **Limits：** The August result concerns a lower bound on the proportion. The separate November proof claim has its own entry.
 
 *Mathematics · Claude (research version)*　Sources：[Anthropic](https://www.anthropic.com/research/riemann-zeta) (Official)
 
@@ -1679,4 +1679,44 @@ Divergence Labs reports Claude-assisted experimental hits for IgE binding and di
 > **Limits：** The components still need integration and testing; no clinical benefit is established.
 
 *Medicine · Claude + Divergence Labs*　Sources：[Anthropic / Divergence Labs](https://www.anthropic.com/research/early-progress-drug-development) (Official)
+
+#### 2026-11-11｜Can two random point sets be matched with tight bounds in both coordinates at once? (Talagrand’s Ultimate Matching Conjecture)
+
+The authors report that a proof developed with GPT-6 covers every finite pair of critical exponents, while counterexamples rule out both endpoint cases. Claude Fable also helped check the arguments.
+
+> **Limits：** This is a preprint. The authors report understanding the overall proof and are still working through parts of the details.
+
+*Mathematics · GPT-6 + Claude Fable*　Sources：[Hexagon preprint](https://hexagonmath.org/2611.00294v1) (Paper) · [Supporting arguments](https://github.com/grottofrancesco/UltimateMatchingTheorem) (Official)
+
+#### 2026-11-17｜Is the transition associated with black-hole formation still abrupt at weak coupling?
+
+Anthropic reports that Claude completed a calculation proposed in 2003 and found that the counterpart of the Hawking–Page transition remains first order in weakly coupled N=4 super Yang–Mills theory.
+
+> **Limits：** This preprint addresses the weak-coupling regime of a specific model. The intermediate-coupling regime remains open.
+
+*Physics · Claude Fable 5.2*　Sources：[The Hawking–Page transition at weak coupling](https://hexagonmath.org/2611.00175v1) (Paper) · [Anthropic](https://www.anthropic.com/research/claude-black-hole-physics) (Official)
+
+#### 2026-11-17｜How tight a bound can the modular bootstrap give for the lightest state when spin is ignored?
+
+Anthropic reports that Claude derived the asymptotically optimal spinless modular-bootstrap bound at large central charge, with leading term approximately c/9.1266. The team reports Lean verification of the main results.
+
+> **Limits：** The result concerns the spinless method and asymptotic assumptions of the preprint. Including spin and other constraints leaves further work.
+
+*Physics · Claude Fable 5.2*　Sources：[The spinless modular bootstrap at large central charge](https://hexagonmath.org/2611.00174v1) (Paper) · [Anthropic](https://www.anthropic.com/research/claude-black-hole-physics) (Official)
+
+#### 2026-11-20｜Can an unforced smooth 3D Navier–Stokes flow develop a finite-time singularity? (proof claim)
+
+Levent Alpöge and Tristan Buckmaster released a preprint and Lean code claiming that their AI-assisted work constructs unforced flows starting from smooth data that develop a finite-time singularity, in both three-dimensional Euclidean and periodic settings.
+
+> **Limits：** The unforced result is the authors’ proof claim and awaits independent review. As of November 20, the Clay Mathematics Institute lists the Millennium Prize Problem as Active.
+
+*Mathematics · Claude + OpenAI Codex*　Sources：[Authors’ paper and Lean code](https://github.com/tristanbuckmaster/navier-stokes) (Paper) · [Report on the AI contribution](https://officechai.com/ai/tristan-buckmaster-levent-alpoge-claim-proof-of-navier-stokes-millennium-prize-problem-without-forcing/) (News) · [Clay Mathematics Institute](https://www.claymath.org/millennium/navier-stokes-equation/) (Reference)
+
+#### 2026-11-20｜Do all nontrivial zeros of the Riemann zeta function lie on the critical line? (Riemann Hypothesis proof claim)
+
+Mathematician Levent Alpöge published a note claiming that he and Claude proved the Riemann Hypothesis and its generalization for Dirichlet L-functions, and released Lean source code. If established, the Riemann Hypothesis would sharply constrain the error in estimates for counting primes.
+
+> **Limits：** As of November 20, 2026, external checkers have identified the formal statement of the classical hypothesis. Independent verification of the full proofs is pending. The Clay Mathematics Institute still lists the Riemann Hypothesis as unsolved.
+
+*Mathematics · Claude + Levent Alpöge*　Sources：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (Official) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (Reference) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (Reference)
 

@@ -2,7 +2,7 @@
 
 # 物理：AI 解决的问题
 
-共 15 条 · [← 返回 README](../../README.md)
+共 17 条 · [← 返回 README](../../README.md)
 
 #### 2009-04-03｜只给运动数据，机器能不能找出描述它的物理公式？
 
@@ -113,4 +113,20 @@ OpenAI 宣布量子场论存在性论证，并将材料交由外部物理学者�
 > **边界：** 原始材料尚未公开，不能公开复核，也不能当作完整杨–米尔斯质量间隙问题已获认定。
 
 *OpenAI internal model*　来源：[OpenAI](https://openai.com/index/building-scientific-understanding-with-academic-communities/) (官方)
+
+#### 2026-11-17｜在弱耦合的量子理论中，与黑洞形成对应的相变仍是突变吗？
+
+Anthropic 报告，Claude 完成了 2003 年提出的一项关键计算，得出弱耦合的 N=4 超杨–米尔斯理论中，与霍金–佩奇相变对应的跃迁仍是一阶相变。
+
+> **边界：** 这是特定理论模型中弱耦合极限的预印本结果。中间耦合区间的行为仍待研究。
+
+*Claude Fable 5.2*　来源：[The Hawking–Page transition at weak coupling](https://hexagonmath.org/2611.00175v1) (论文) · [Anthropic](https://www.anthropic.com/research/claude-black-hole-physics) (官方)
+
+#### 2026-11-17｜忽略黑洞自旋时，模自举法能把最轻态的上界压到多低？
+
+Anthropic 报告，Claude 求出大中心荷下无自旋模自举的渐近最优上界，主项约为 c/9.1266。团队报告主要结果经 Lean 核验。
+
+> **边界：** 结论针对预印本给出的无自旋方法和渐近条件。纳入自旋等额外约束后仍可继续研究。
+
+*Claude Fable 5.2*　来源：[The spinless modular bootstrap at large central charge](https://hexagonmath.org/2611.00174v1) (论文) · [Anthropic](https://www.anthropic.com/research/claude-black-hole-physics) (官方)
 

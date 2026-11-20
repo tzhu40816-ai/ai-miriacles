@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-70 entries · [← Back to README](../../README.md)
+73 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -62,7 +62,7 @@ Wu Wen-Tsun's method converts elementary-geometry theorems into computations on 
 
 William McCune's automated reasoning program EQP at Argonne found the key proof, settling — together with earlier results — a problem that had resisted mathematicians for decades.
 
-*EQP*　Sources：[Wikipedia](https://en.wikipedia.org/wiki/Robbins_algebra) (Reference) · [New York Times](https://www.nytimes.com/1996/12/10/science/computer-math-proof-shows-reasoning-power.html) (News)
+*EQP*　Sources：[Wikipedia](https://en.wikipedia.org/wiki/Robbins_algebra) (Reference) · [William McCune’s original account and proof](https://www.cs.unm.edu/~mccune/papers/robbins/) (Official)
 
 #### 2014-02｜Erdős discrepancy conjecture: must every infinite ±1 sequence have unbounded discrepancy? Start with the case C = 2
 
@@ -456,11 +456,11 @@ OpenAI says Astra gave new upper bounds on high-dimensional sphere-packing densi
 
 *OpenAI Astra (unreleased)*　Sources：[OpenAI](https://openai.com/index/ten-advances-in-mathematics/) (Official) · [GitHub openai/math](https://github.com/openai/math) (Official)
 
-#### 2026-08-10｜The Riemann Hypothesis is still open, but what proportion of the zeta function's nontrivial zeros can be proved to lie on the critical line? (partial progress toward the Riemann Hypothesis)
+#### 2026-08-10｜What proportion of the zeta function’s nontrivial zeros can be proved to lie on the critical line? (August 2026 progress)
 
 Anthropic reports that a research version of Claude raised the known lower bound from 41.6% to 67.2%, releasing the paper, expert notes and a Lean formalization.
 
-> **Limits：** The Riemann hypothesis itself remains unproven; this was a byproduct of the attempt.
+> **Limits：** The August result concerns a lower bound on the proportion. The separate November proof claim has its own entry.
 
 *Claude (research version)*　Sources：[Anthropic](https://www.anthropic.com/research/riemann-zeta) (Official)
 
@@ -527,4 +527,28 @@ OpenAI claims an all-dimensional local-smoothing proof and released a manuscript
 > **Limits：** A publisher claim awaiting further independent scrutiny; this project has not rerun the formalization.
 
 *OpenAI internal model*　Sources：[OpenAI](https://openai.com/index/building-scientific-understanding-with-academic-communities/) (Official) · [AI-produced manuscript](https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf) (Paper)
+
+#### 2026-11-11｜Can two random point sets be matched with tight bounds in both coordinates at once? (Talagrand’s Ultimate Matching Conjecture)
+
+The authors report that a proof developed with GPT-6 covers every finite pair of critical exponents, while counterexamples rule out both endpoint cases. Claude Fable also helped check the arguments.
+
+> **Limits：** This is a preprint. The authors report understanding the overall proof and are still working through parts of the details.
+
+*GPT-6 + Claude Fable*　Sources：[Hexagon preprint](https://hexagonmath.org/2611.00294v1) (Paper) · [Supporting arguments](https://github.com/grottofrancesco/UltimateMatchingTheorem) (Official)
+
+#### 2026-11-20｜Can an unforced smooth 3D Navier–Stokes flow develop a finite-time singularity? (proof claim)
+
+Levent Alpöge and Tristan Buckmaster released a preprint and Lean code claiming that their AI-assisted work constructs unforced flows starting from smooth data that develop a finite-time singularity, in both three-dimensional Euclidean and periodic settings.
+
+> **Limits：** The unforced result is the authors’ proof claim and awaits independent review. As of November 20, the Clay Mathematics Institute lists the Millennium Prize Problem as Active.
+
+*Claude + OpenAI Codex*　Sources：[Authors’ paper and Lean code](https://github.com/tristanbuckmaster/navier-stokes) (Paper) · [Report on the AI contribution](https://officechai.com/ai/tristan-buckmaster-levent-alpoge-claim-proof-of-navier-stokes-millennium-prize-problem-without-forcing/) (News) · [Clay Mathematics Institute](https://www.claymath.org/millennium/navier-stokes-equation/) (Reference)
+
+#### 2026-11-20｜Do all nontrivial zeros of the Riemann zeta function lie on the critical line? (Riemann Hypothesis proof claim)
+
+Mathematician Levent Alpöge published a note claiming that he and Claude proved the Riemann Hypothesis and its generalization for Dirichlet L-functions, and released Lean source code. If established, the Riemann Hypothesis would sharply constrain the error in estimates for counting primes.
+
+> **Limits：** As of November 20, 2026, external checkers have identified the formal statement of the classical hypothesis. Independent verification of the full proofs is pending. The Clay Mathematics Institute still lists the Riemann Hypothesis as unsolved.
+
+*Claude + Levent Alpöge*　Sources：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (Official) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (Reference) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (Reference)
 

@@ -2,7 +2,7 @@
 
 # Physics: problems AI has solved
 
-15 entries · [← Back to README](../../README.md)
+17 entries · [← Back to README](../../README.md)
 
 #### 2009-04-03｜Given only motion data, can a machine find the physical law that describes it?
 
@@ -113,4 +113,20 @@ OpenAI announced field-theory existence arguments and transferred materials to e
 > **Limits：** Original artifacts remain unreleased; this is not an established resolution of the full Yang–Mills mass-gap problem.
 
 *OpenAI internal model*　Sources：[OpenAI](https://openai.com/index/building-scientific-understanding-with-academic-communities/) (Official)
+
+#### 2026-11-17｜Is the transition associated with black-hole formation still abrupt at weak coupling?
+
+Anthropic reports that Claude completed a calculation proposed in 2003 and found that the counterpart of the Hawking–Page transition remains first order in weakly coupled N=4 super Yang–Mills theory.
+
+> **Limits：** This preprint addresses the weak-coupling regime of a specific model. The intermediate-coupling regime remains open.
+
+*Claude Fable 5.2*　Sources：[The Hawking–Page transition at weak coupling](https://hexagonmath.org/2611.00175v1) (Paper) · [Anthropic](https://www.anthropic.com/research/claude-black-hole-physics) (Official)
+
+#### 2026-11-17｜How tight a bound can the modular bootstrap give for the lightest state when spin is ignored?
+
+Anthropic reports that Claude derived the asymptotically optimal spinless modular-bootstrap bound at large central charge, with leading term approximately c/9.1266. The team reports Lean verification of the main results.
+
+> **Limits：** The result concerns the spinless method and asymptotic assumptions of the preprint. Including spin and other constraints leaves further work.
+
+*Claude Fable 5.2*　Sources：[The spinless modular bootstrap at large central charge](https://hexagonmath.org/2611.00174v1) (Paper) · [Anthropic](https://www.anthropic.com/research/claude-black-hole-physics) (Official)
 

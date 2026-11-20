@@ -4,7 +4,7 @@
 
 按时间顺序收录 AI 实际解决或推进了的具体问题。主角是问题，不是模型。
 
-共 233 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
+共 238 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -226,7 +226,7 @@ IBM 的 Tesauro 用时间差分强化学习训练神经网络下双陆棋，达�
 
 Argonne 实验室 McCune 的自动推理程序 EQP 找到了关键证明，结合已有成果解决了这个困扰数学家几十年的问题。
 
-*数学 · EQP*　来源：[Wikipedia](https://en.wikipedia.org/wiki/Robbins_algebra) (资料) · [New York Times](https://www.nytimes.com/1996/12/10/science/computer-math-proof-shows-reasoning-power.html) (报道)
+*数学 · EQP*　来源：[Wikipedia](https://en.wikipedia.org/wiki/Robbins_algebra) (资料) · [William McCune’s original account and proof](https://www.cs.unm.edu/~mccune/papers/robbins/) (官方)
 
 #### 1997-05-11｜计算机能不能在正式比赛中击败国际象棋世界冠军？
 
@@ -1458,11 +1458,11 @@ OpenAI 称 Astra 给出了高维球堆积密度的新上界，一直推进到 Co
 
 *数学 · OpenAI Astra (unreleased)*　来源：[OpenAI](https://openai.com/index/ten-advances-in-mathematics/) (官方) · [GitHub openai/math](https://github.com/openai/math) (官方)
 
-#### 2026-08-10｜黎曼猜想还没解决，但黎曼ζ函数的非平凡零点，能证明至少有多大比例落在临界线上？（黎曼猜想的部分进展）
+#### 2026-08-10｜黎曼 ζ 函数的非平凡零点，能证明至少有多大比例落在临界线上？（2026 年 8 月进展）
 
 Anthropic 称，Claude 的研究版本把已知下界从 41.6% 提高到 67.2%，同时公开了论文、专家意见和 Lean 形式化证明。
 
-> **边界：** 黎曼猜想本身没有被证明，这是攻关过程中顺带得到的结果。
+> **边界：** 这项 8 月成果只推进了比例下界。11 月公布的完整证明主张另有条目。
 
 *数学 · Claude (research version)*　来源：[Anthropic](https://www.anthropic.com/research/riemann-zeta) (官方)
 
@@ -1679,4 +1679,44 @@ Divergence Labs 报告，Claude 辅助设计得到结合 IgE 与促其脱离免�
 > **边界：** 不同部件仍需组合与验证，不代表过敏治疗已成功。
 
 *医学 · Claude + Divergence Labs*　来源：[Anthropic / Divergence Labs](https://www.anthropic.com/research/early-progress-drug-development) (官方)
+
+#### 2026-11-11｜随机散落在平面上的两组点，能否在两个坐标方向同时配得足够近？（Talagrand 匹配猜想）
+
+作者报告，GPT-6 协助构造的证明覆盖所有有限临界指数，并在两个边界情形给出反例。Claude Fable 也参与了论证检查。
+
+> **边界：** 这是预印本。作者表示掌握了证明的整体结构，仍在整理部分细节。
+
+*数学 · GPT-6 + Claude Fable*　来源：[Hexagon preprint](https://hexagonmath.org/2611.00294v1) (论文) · [Supporting arguments](https://github.com/grottofrancesco/UltimateMatchingTheorem) (官方)
+
+#### 2026-11-17｜在弱耦合的量子理论中，与黑洞形成对应的相变仍是突变吗？
+
+Anthropic 报告，Claude 完成了 2003 年提出的一项关键计算，得出弱耦合的 N=4 超杨–米尔斯理论中，与霍金–佩奇相变对应的跃迁仍是一阶相变。
+
+> **边界：** 这是特定理论模型中弱耦合极限的预印本结果。中间耦合区间的行为仍待研究。
+
+*物理 · Claude Fable 5.2*　来源：[The Hawking–Page transition at weak coupling](https://hexagonmath.org/2611.00175v1) (论文) · [Anthropic](https://www.anthropic.com/research/claude-black-hole-physics) (官方)
+
+#### 2026-11-17｜忽略黑洞自旋时，模自举法能把最轻态的上界压到多低？
+
+Anthropic 报告，Claude 求出大中心荷下无自旋模自举的渐近最优上界，主项约为 c/9.1266。团队报告主要结果经 Lean 核验。
+
+> **边界：** 结论针对预印本给出的无自旋方法和渐近条件。纳入自旋等额外约束后仍可继续研究。
+
+*物理 · Claude Fable 5.2*　来源：[The spinless modular bootstrap at large central charge](https://hexagonmath.org/2611.00174v1) (论文) · [Anthropic](https://www.anthropic.com/research/claude-black-hole-physics) (官方)
+
+#### 2026-11-20｜没有外力时，三维 Navier–Stokes 方程的光滑流动也会在有限时间出现奇点吗？（证明主张）
+
+Levent Alpöge 和 Tristan Buckmaster 发布预印本与 Lean 代码，称在人与 AI 协作下构造了无外力时从光滑初值出发、在有限时间出现奇点的解，覆盖三维全空间和周期区域。
+
+> **边界：** 这项无外力结果是作者的证明主张，仍待独立复核。11 月 20 日，克雷数学研究所仍将该千禧年难题标为审查中的 Active 状态。
+
+*数学 · Claude + OpenAI Codex*　来源：[Authors’ paper and Lean code](https://github.com/tristanbuckmaster/navier-stokes) (论文) · [Report on the AI contribution](https://officechai.com/ai/tristan-buckmaster-levent-alpoge-claim-proof-of-navier-stokes-millennium-prize-problem-without-forcing/) (报道) · [Clay Mathematics Institute](https://www.claymath.org/millennium/navier-stokes-equation/) (资料)
+
+#### 2026-11-20｜黎曼 ζ 函数的非平凡零点是否全在临界线上？（黎曼猜想，证明待核验）
+
+数学家 Levent Alpöge 在个人网站发布说明，称与 Claude 得到了黎曼猜想及狄利克雷 L 函数的广义黎曼猜想的证明，并公开 Lean 源码。若成立，黎曼猜想将大幅收紧我们对素数计数误差的估计。
+
+> **边界：** 截至 2026 年 11 月 20 日，外部复核者已确认经典猜想的形式化目标，完整证明仍待独立核验。克雷数学研究所仍将黎曼猜想列为未解。
+
+*数学 · Claude + Levent Alpöge*　来源：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (官方) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (资料) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (资料)
 
