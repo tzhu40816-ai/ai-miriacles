@@ -1,14 +1,8 @@
 {
-  "checked_at": "2026-11-16T16:00:26.217Z",
-  "total": 296,
-  "unique_urls": 271,
-  "broken": [
-    {
-      "id": "1996-robbins",
-      "url": "https://www.nytimes.com/1996/12/10/science/computer-math-proof-shows-reasoning-power.html",
-      "status": 404
-    }
-  ],
+  "checked_at": "2026-11-20T15:57:25.179Z",
+  "total": 308,
+  "unique_urls": 282,
+  "broken": [],
   "blocked_by_site": [
     {
       "id": "2025-icpc-world-finals",
