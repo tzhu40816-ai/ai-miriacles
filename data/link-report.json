@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-20T15:57:25.179Z",
+  "checked_at": "2026-11-23T18:25:00.233Z",
   "total": 308,
   "unique_urls": 282,
   "broken": [],
@@ -15,73 +15,8 @@
       "status": 403
     },
     {
-      "id": "2026-astra-binary-codes",
-      "url": "https://openai.com/index/ten-advances-in-mathematics/",
-      "status": 403
-    },
-    {
-      "id": "2026-astra-closest-vector-problem",
-      "url": "https://openai.com/index/ten-advances-in-mathematics/",
-      "status": 403
-    },
-    {
-      "id": "2026-astra-connes-rigidity",
-      "url": "https://openai.com/index/ten-advances-in-mathematics/",
-      "status": 403
-    },
-    {
-      "id": "2026-astra-ehrhart-volume",
-      "url": "https://openai.com/index/ten-advances-in-mathematics/",
-      "status": 403
-    },
-    {
-      "id": "2026-astra-erdos-146-180-183",
-      "url": "https://openai.com/index/ten-advances-in-mathematics/",
-      "status": 403
-    },
-    {
-      "id": "2026-astra-non-sofic",
-      "url": "https://openai.com/index/ten-advances-in-mathematics/",
-      "status": 403
-    },
-    {
-      "id": "2026-astra-permanent-lower-bounds",
-      "url": "https://openai.com/index/ten-advances-in-mathematics/",
-      "status": 403
-    },
-    {
-      "id": "2026-astra-quantum-parallel-repetition",
-      "url": "https://openai.com/index/ten-advances-in-mathematics/",
-      "status": 403
-    },
-    {
-      "id": "2026-astra-sphere-packing",
-      "url": "https://openai.com/index/ten-advances-in-mathematics/",
-      "status": 403
-    },
-    {
       "id": "2026-dinitz-garg-goemans",
       "url": "https://www.datacamp.com/blog/gpt-5-6-dinitz-garg-goemans-conjecture",
-      "status": 403
-    },
-    {
-      "id": "2026-distributed-biological-reasoning-atlas",
-      "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data/",
-      "status": 403
-    },
-    {
-      "id": "2026-erdos-unit-distance",
-      "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
-      "status": 403
-    },
-    {
-      "id": "2026-first-proof",
-      "url": "https://openai.com/index/first-proof-submissions",
-      "status": 403
-    },
-    {
-      "id": "2026-gluon-amplitudes",
-      "url": "https://openai.com/index/new-result-theoretical-physics/",
       "status": 403
     },
     {
@@ -92,31 +27,6 @@
     {
       "id": "2026-navier-stokes",
       "url": "https://axios.com/2026/09/08/ai-math-anthropic-openai-google",
-      "status": 403
-    },
-    {
-      "id": "2026-navier-stokes",
-      "url": "https://openai.com/index/navier-stokes-solution/",
-      "status": 403
-    },
-    {
-      "id": "2026-openai-eth-refutation-claim",
-      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
-      "status": 403
-    },
-    {
-      "id": "2026-openai-local-smoothing-claim",
-      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
-      "status": 403
-    },
-    {
-      "id": "2026-openai-math-release",
-      "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
-      "status": 403
-    },
-    {
-      "id": "2026-openai-qcd-existence-claim",
-      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
       "status": 403
     }
   ],
