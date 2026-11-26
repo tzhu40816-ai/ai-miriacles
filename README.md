@@ -18,9 +18,9 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | | 中文 | English |
 |---|---|---|
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
-| 按领域 / By field | [数学](domains/zh/math.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [算法与软件](domains/zh/computing.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Algorithms & software](domains/en/computing.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
+| 按领域 / By field | [数学](domains/zh/math.md) · [博弈](domains/zh/games.md) · [算法与软件](domains/zh/computing.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Games](domains/en/games.md) · [Algorithms & software](domains/en/computing.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 238 条，覆盖 1956–2026。Currently 238 entries, 1956–2026.
+当前 240 条，覆盖 1956–2026。Currently 240 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,15 +33,15 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 70 |
+| [2026](TIMELINE.md#2026) | 72 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
 | 数学 / Mathematics | 73 |
 | 博弈 / Games | 26 |
+| 算法与软件 / Algorithms & software | 23 |
 | 医学 / Medicine | 23 |
 | 生物 / Biology | 23 |
-| 算法与软件 / Algorithms & software | 21 |
 | 感知与语言 / Perception & language | 19 |
 | 物理 / Physics | 17 |
 | 机器人与自主系统 / Robotics & autonomy | 11 |
@@ -54,17 +54,17 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 ## 最近新增 / Most recent
 
 - 2026-11-20｜没有外力时，三维 Navier–Stokes 方程的光滑流动也会在有限时间出现奇点吗？（证明主张）
-- 2026-11-20｜黎曼 ζ 函数的非平凡零点是否全在临界线上？（黎曼猜想，证明待核验）
+- 2026-11-20｜黎曼 ζ 函数的非平凡零点是否全在临界线上？（黎曼猜想，形式化证明已核验）
 - 2026-11-17｜在弱耦合的量子理论中，与黑洞形成对应的相变仍是突变吗？
 - 2026-11-17｜忽略黑洞自旋时，模自举法能把最轻态的上界压到多低？
 - 2026-11-11｜随机散落在平面上的两组点，能否在两个坐标方向同时配得足够近？（Talagrand 匹配猜想）
+- 2026-11-06｜量子算法的判断结果，在大多数输入上能由经典算法高效逼近吗？（Aaronson–Ambainis 猜想）
 - 2026-10-27｜抗体片段的结合能力、稳定性与聚集问题，能不能一起改进？
 - 2026-10-27｜CAR-T 的调控元件能不能缩短，同时保持或改善实验表现？
 - 2026-10-27｜针对过敏反应的 IgE，能否找到结合或促使其脱离细胞的候选分子？
 - 2026-10-26｜关于 3-SAT 难度的指数时间假设，能被推翻吗？
 - 2026-10-26｜局部光滑猜想能不能在所有维度成立，并推进 Kakeya 问题？
 - 2026-10-26｜包含量子色动力学的四维量子场论，能建立严格存在性证明吗？
-- 2026-10-23｜放射科医生不足时，AI 能不能把结核筛查带到基层和矿井？
 
 ## 仓库结构 / Structure
 

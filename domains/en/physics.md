@@ -108,11 +108,11 @@ Anthropic and collaborators report improved designs across eight quantum-circuit
 
 #### 2026-10-26｜Can four-dimensional quantum field theories including QCD be constructed rigorously?
 
-OpenAI announced field-theory existence arguments and transferred materials to external physicists for study.
+On October 26, OpenAI announced existence claims for four-dimensional pure Yang–Mills theory and quantum chromodynamics. On November 10, the working group released its validation of the pure Yang–Mills Lean construction, finding that it establishes existence for the four-dimensional pure gauge theory under the conditions in the report.
 
-> **Limits：** Original artifacts remain unreleased; this is not an established resolution of the full Yang–Mills mass-gap problem.
+> **Limits：** The assessment covers the pure Yang–Mills construction. The QCD claim with fermions requires separate verification. The mass gap and uniqueness of the infinite-volume limit remain open.
 
-*OpenAI internal model*　Sources：[OpenAI](https://openai.com/index/building-scientific-understanding-with-academic-communities/) (Official)
+*OpenAI internal model*　Sources：[OpenAI](https://openai.com/index/building-scientific-understanding-with-academic-communities/) (Official) · [Yang–Mills working group and Lean materials](https://github.com/yang-mills-group/YM) (Official) · [November 10 expert assessment](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf) (Reference)
 
 #### 2026-11-17｜Is the transition associated with black-hole formation still abrupt at weak coupling?
 

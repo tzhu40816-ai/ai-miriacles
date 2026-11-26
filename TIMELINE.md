@@ -4,7 +4,7 @@
 
 按时间顺序收录 AI 实际解决或推进了的具体问题。主角是问题，不是模型。
 
-共 238 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
+共 240 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1544,6 +1544,14 @@ Anthropic 称约 950 个 Claude 智能体用 21 小时搜索 DNA 数据，发现
 
 *数学 · Qiushi Engine (Zhejiang University)*　来源：[arXiv](https://arxiv.org/html/2609.35051) (论文)
 
+#### 2026-10-06｜两个大矩阵相乘的理论复杂度指数，能压到 2.25 吗？
+
+OpenAI 发布了复数域上矩阵乘法指数不超过 9/4 的理论论证和 Lean 形式化。10 月 20 日，Rafael Pass 提交预印本，给出了达到相同上界的构造性证明。
+
+> **边界：** 上界衡量的是大规模时的精确算术运算量。实际运行速度取决于矩阵规模、常数和实现。
+
+*算法与软件 · OpenAI research model*　来源：[OpenAI results and proof index](https://github.com/openai/math/blob/main/overview.tex) (官方) · [Rafael Pass’s constructive preprint](https://arxiv.org/abs/2610.28627) (论文)
+
 #### 2026-10-06｜一个 AI 模型能同时在多少个数学问题上取得新结果？
 
 OpenAI 公开了一批由内部模型得到的新数学结果及部分 Lean 形式化证明。发布方按 ChatGPT Pro 思考的计算用量折算，平均每个结果约相当于 3 小时，并公开了推理摘要和尝试问题数量等信息。
@@ -1650,11 +1658,11 @@ OpenAI 称其模型给出了全维局部光滑证明，并公开自然语言稿�
 
 #### 2026-10-26｜包含量子色动力学的四维量子场论，能建立严格存在性证明吗？
 
-OpenAI 宣布量子场论存在性论证，并将材料交由外部物理学者研究和撰写。
+10 月 26 日，OpenAI 公布了四维纯杨–米尔斯理论和量子色动力学的存在性主张。11 月 10 日，专家组发布了关于纯杨–米尔斯 Lean 构造的核验报告，认为四维纯规范理论的存在性已在报告所述条件下得到建立。
 
-> **边界：** 原始材料尚未公开，不能公开复核，也不能当作完整杨–米尔斯质量间隙问题已获认定。
+> **边界：** 该报告的核验范围是纯杨–米尔斯构造。带费米子的量子色动力学主张另待核验，质量间隙与无限体积极限的唯一性仍待证明。
 
-*物理 · OpenAI internal model*　来源：[OpenAI](https://openai.com/index/building-scientific-understanding-with-academic-communities/) (官方)
+*物理 · OpenAI internal model*　来源：[OpenAI](https://openai.com/index/building-scientific-understanding-with-academic-communities/) (官方) · [Yang–Mills working group and Lean materials](https://github.com/yang-mills-group/YM) (官方) · [November 10 expert assessment](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf) (资料)
 
 #### 2026-10-27｜抗体片段的结合能力、稳定性与聚集问题，能不能一起改进？
 
@@ -1679,6 +1687,14 @@ Divergence Labs 报告，Claude 辅助设计得到结合 IgE 与促其脱离免�
 > **边界：** 不同部件仍需组合与验证，不代表过敏治疗已成功。
 
 *医学 · Claude + Divergence Labs*　来源：[Anthropic / Divergence Labs](https://www.anthropic.com/research/early-progress-drug-development) (官方)
+
+#### 2026-11-06｜量子算法的判断结果，在大多数输入上能由经典算法高效逼近吗？（Aaronson–Ambainis 猜想）
+
+David Turturean 用搭载未公开 Anthropic 模型的研究系统找到了证明，并公布 Lean 形式化。独立研究者随后发表证明解读，猜想提出者 Scott Aaronson 也公开表示相信证明正确。
+
+> **边界：** 结论适用于查询模型和均匀随机输入。对大多数输入，经典算法只需多项式级的查询数来逼近量子算法的接受概率。
+
+*算法与软件 · Physical Superintelligence + Anthropic research model*　来源：[David Turturean’s preprint and Lean materials](https://arxiv.org/abs/2611.09773) (论文) · [Independent proof exposition](https://arxiv.org/abs/2611.11626) (论文) · [Scott Aaronson’s response](https://scottaaronson.blog/?p=10295) (资料)
 
 #### 2026-11-11｜随机散落在平面上的两组点，能否在两个坐标方向同时配得足够近？（Talagrand 匹配猜想）
 
@@ -1712,11 +1728,11 @@ Levent Alpöge 和 Tristan Buckmaster 发布预印本与 Lean 代码，称在人
 
 *数学 · Claude + OpenAI Codex*　来源：[Authors’ paper and Lean code](https://github.com/tristanbuckmaster/navier-stokes) (论文) · [Report on the AI contribution](https://officechai.com/ai/tristan-buckmaster-levent-alpoge-claim-proof-of-navier-stokes-millennium-prize-problem-without-forcing/) (报道) · [Clay Mathematics Institute](https://www.claymath.org/millennium/navier-stokes-equation/) (资料)
 
-#### 2026-11-20｜黎曼 ζ 函数的非平凡零点是否全在临界线上？（黎曼猜想，证明待核验）
+#### 2026-11-20｜黎曼 ζ 函数的非平凡零点是否全在临界线上？（黎曼猜想，形式化证明已核验）
 
-数学家 Levent Alpöge 在个人网站发布说明，称与 Claude 得到了黎曼猜想及狄利克雷 L 函数的广义黎曼猜想的证明，并公开 Lean 源码。若成立，黎曼猜想将大幅收紧我们对素数计数误差的估计。
+11 月 20 日，Levent Alpöge 公开了与 Claude 合作完成的 Lean 证明。11 月 21 日，Lean FRO 与 Mathlib Initiative 联合确认经典黎曼猜想的正式命题和证明通过核验。MIT 与滑铁卢大学研究者也公布了针对经典猜想和狄利克雷 L 函数广义版本的独立机器检查结果。
 
-> **边界：** 截至 2026 年 11 月 20 日，外部复核者已确认经典猜想的形式化目标，完整证明仍待独立核验。克雷数学研究所仍将黎曼猜想列为未解。
+> **边界：** 截至 11 月 27 日，克雷数学研究所把经典黎曼猜想列为 Active。独立机器核验、可供同行通读的证明写作及克雷奖审查处于各自的阶段。广义结论覆盖狄利克雷 L 函数。
 
-*数学 · Claude + Levent Alpöge*　来源：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (官方) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (资料) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (资料)
+*数学 · Claude + Levent Alpöge*　来源：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (官方) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (资料) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (资料) · [Lean FRO / Mathlib joint statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) (官方) · [MIT verification records](https://math.mit.edu/~drew/grh/) (资料) · [University of Waterloo independent checks](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) (资料)
 

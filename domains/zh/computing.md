@@ -2,7 +2,7 @@
 
 # 算法与软件：AI 解决的问题
 
-共 21 条 · [← 返回 README](../../README.md)
+共 23 条 · [← 返回 README](../../README.md)
 
 #### 1959｜能不能写出一个与具体领域无关、通用的解题程序？
 
@@ -136,6 +136,14 @@ OpenAI 称 Astra 证明了一般两人量子博弈的指数并行重复定理。
 
 *OpenAI Astra (unreleased)*　来源：[OpenAI](https://openai.com/index/ten-advances-in-mathematics/) (官方)
 
+#### 2026-10-06｜两个大矩阵相乘的理论复杂度指数，能压到 2.25 吗？
+
+OpenAI 发布了复数域上矩阵乘法指数不超过 9/4 的理论论证和 Lean 形式化。10 月 20 日，Rafael Pass 提交预印本，给出了达到相同上界的构造性证明。
+
+> **边界：** 上界衡量的是大规模时的精确算术运算量。实际运行速度取决于矩阵规模、常数和实现。
+
+*OpenAI research model*　来源：[OpenAI results and proof index](https://github.com/openai/math/blob/main/overview.tex) (官方) · [Rafael Pass’s constructive preprint](https://arxiv.org/abs/2610.28627) (论文)
+
 #### 2026-10-16｜NIST 椭圆曲线参数的随机种子，当年究竟是怎样生成的？
 
 Anthropic 报告，Claude 识别出多条 NIST 与 ANSI 曲线种子的生成规律，并公开了可复现这些参数的代码，为长期的参数来源疑问提供了解释。
@@ -159,4 +167,12 @@ OpenAI 称模型否定了 ETH，公开证明材料，并由外部专家组织审
 > **边界：** 发布方主张，仍需独立核验；不能由此宣布已解决 P 与 NP 问题。
 
 *OpenAI internal model*　来源：[OpenAI](https://openai.com/index/building-scientific-understanding-with-academic-communities/) (官方) · [AI-produced manuscript](https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf) (论文)
+
+#### 2026-11-06｜量子算法的判断结果，在大多数输入上能由经典算法高效逼近吗？（Aaronson–Ambainis 猜想）
+
+David Turturean 用搭载未公开 Anthropic 模型的研究系统找到了证明，并公布 Lean 形式化。独立研究者随后发表证明解读，猜想提出者 Scott Aaronson 也公开表示相信证明正确。
+
+> **边界：** 结论适用于查询模型和均匀随机输入。对大多数输入，经典算法只需多项式级的查询数来逼近量子算法的接受概率。
+
+*Physical Superintelligence + Anthropic research model*　来源：[David Turturean’s preprint and Lean materials](https://arxiv.org/abs/2611.09773) (论文) · [Independent proof exposition](https://arxiv.org/abs/2611.11626) (论文) · [Scott Aaronson’s response](https://scottaaronson.blog/?p=10295) (资料)
 

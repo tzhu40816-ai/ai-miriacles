@@ -108,11 +108,11 @@ Anthropic 与合作者报告，Claude 为八类量子电路任务找到更优设
 
 #### 2026-10-26｜包含量子色动力学的四维量子场论，能建立严格存在性证明吗？
 
-OpenAI 宣布量子场论存在性论证，并将材料交由外部物理学者研究和撰写。
+10 月 26 日，OpenAI 公布了四维纯杨–米尔斯理论和量子色动力学的存在性主张。11 月 10 日，专家组发布了关于纯杨–米尔斯 Lean 构造的核验报告，认为四维纯规范理论的存在性已在报告所述条件下得到建立。
 
-> **边界：** 原始材料尚未公开，不能公开复核，也不能当作完整杨–米尔斯质量间隙问题已获认定。
+> **边界：** 该报告的核验范围是纯杨–米尔斯构造。带费米子的量子色动力学主张另待核验，质量间隙与无限体积极限的唯一性仍待证明。
 
-*OpenAI internal model*　来源：[OpenAI](https://openai.com/index/building-scientific-understanding-with-academic-communities/) (官方)
+*OpenAI internal model*　来源：[OpenAI](https://openai.com/index/building-scientific-understanding-with-academic-communities/) (官方) · [Yang–Mills working group and Lean materials](https://github.com/yang-mills-group/YM) (官方) · [November 10 expert assessment](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf) (资料)
 
 #### 2026-11-17｜在弱耦合的量子理论中，与黑洞形成对应的相变仍是突变吗？
 

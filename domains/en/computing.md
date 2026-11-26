@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-21 entries · [← Back to README](../../README.md)
+23 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -136,6 +136,14 @@ OpenAI says Astra proved an exponential parallel repetition theorem for general 
 
 *OpenAI Astra (unreleased)*　Sources：[OpenAI](https://openai.com/index/ten-advances-in-mathematics/) (Official)
 
+#### 2026-10-06｜Can the exponent of matrix multiplication be reduced to 2.25?
+
+OpenAI released an argument and Lean formalization giving a matrix multiplication exponent at most 9/4 over the complex numbers. On October 20, Rafael Pass submitted a preprint with a constructive proof of the same upper bound.
+
+> **Limits：** The bound concerns asymptotic exact arithmetic operations. Practical running times depend on matrix sizes, constants and implementation.
+
+*OpenAI research model*　Sources：[OpenAI results and proof index](https://github.com/openai/math/blob/main/overview.tex) (Official) · [Rafael Pass’s constructive preprint](https://arxiv.org/abs/2610.28627) (Paper)
+
 #### 2026-10-16｜How were the original random seeds for NIST elliptic-curve parameters generated?
 
 Anthropic reports that Claude recovered generation patterns for multiple NIST and ANSI elliptic-curve seeds and released code reproducing the published parameters, clarifying their long-questioned provenance.
@@ -159,4 +167,12 @@ OpenAI claims an ETH refutation, released proof materials and arranged external 
 > **Limits：** A publisher claim requiring independent scrutiny; it does not settle P versus NP.
 
 *OpenAI internal model*　Sources：[OpenAI](https://openai.com/index/building-scientific-understanding-with-academic-communities/) (Official) · [AI-produced manuscript](https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf) (Paper)
+
+#### 2026-11-06｜Can classical algorithms efficiently approximate quantum decision algorithms on most inputs? (Aaronson–Ambainis conjecture)
+
+David Turturean used a research system with a non-public Anthropic model to find a proof and released its Lean formalization. Other researchers published an exposition, and co-originator Scott Aaronson publicly expressed confidence in the proof.
+
+> **Limits：** The result concerns uniformly random inputs in the query model. A classical algorithm can approximate quantum acceptance probabilities on most inputs using a polynomial number of queries.
+
+*Physical Superintelligence + Anthropic research model*　Sources：[David Turturean’s preprint and Lean materials](https://arxiv.org/abs/2611.09773) (Paper) · [Independent proof exposition](https://arxiv.org/abs/2611.11626) (Paper) · [Scott Aaronson’s response](https://scottaaronson.blog/?p=10295) (Reference)
 

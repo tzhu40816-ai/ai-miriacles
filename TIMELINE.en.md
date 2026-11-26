@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-238 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+240 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1544,6 +1544,14 @@ Zhejiang University's multi-agent Qiushi Engine searched, analysed and verified 
 
 *Mathematics · Qiushi Engine (Zhejiang University)*　Sources：[arXiv](https://arxiv.org/html/2609.35051) (Paper)
 
+#### 2026-10-06｜Can the exponent of matrix multiplication be reduced to 2.25?
+
+OpenAI released an argument and Lean formalization giving a matrix multiplication exponent at most 9/4 over the complex numbers. On October 20, Rafael Pass submitted a preprint with a constructive proof of the same upper bound.
+
+> **Limits：** The bound concerns asymptotic exact arithmetic operations. Practical running times depend on matrix sizes, constants and implementation.
+
+*Algorithms & software · OpenAI research model*　Sources：[OpenAI results and proof index](https://github.com/openai/math/blob/main/overview.tex) (Official) · [Rafael Pass’s constructive preprint](https://arxiv.org/abs/2610.28627) (Paper)
+
 #### 2026-10-06｜How many mathematical problems can one AI model produce new results on at once?
 
 OpenAI released new mathematical results from an internal model and Lean formalizations of some proofs. The publisher estimates average compute per result as equivalent to roughly three hours of ChatGPT Pro thinking, and provides reasoning summaries and attempted-problem statistics.
@@ -1650,11 +1658,11 @@ OpenAI claims an all-dimensional local-smoothing proof and released a manuscript
 
 #### 2026-10-26｜Can four-dimensional quantum field theories including QCD be constructed rigorously?
 
-OpenAI announced field-theory existence arguments and transferred materials to external physicists for study.
+On October 26, OpenAI announced existence claims for four-dimensional pure Yang–Mills theory and quantum chromodynamics. On November 10, the working group released its validation of the pure Yang–Mills Lean construction, finding that it establishes existence for the four-dimensional pure gauge theory under the conditions in the report.
 
-> **Limits：** Original artifacts remain unreleased; this is not an established resolution of the full Yang–Mills mass-gap problem.
+> **Limits：** The assessment covers the pure Yang–Mills construction. The QCD claim with fermions requires separate verification. The mass gap and uniqueness of the infinite-volume limit remain open.
 
-*Physics · OpenAI internal model*　Sources：[OpenAI](https://openai.com/index/building-scientific-understanding-with-academic-communities/) (Official)
+*Physics · OpenAI internal model*　Sources：[OpenAI](https://openai.com/index/building-scientific-understanding-with-academic-communities/) (Official) · [Yang–Mills working group and Lean materials](https://github.com/yang-mills-group/YM) (Official) · [November 10 expert assessment](https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf) (Reference)
 
 #### 2026-10-27｜Can antibody-fragment binding, stability and aggregation be improved together?
 
@@ -1679,6 +1687,14 @@ Divergence Labs reports Claude-assisted experimental hits for IgE binding and di
 > **Limits：** The components still need integration and testing; no clinical benefit is established.
 
 *Medicine · Claude + Divergence Labs*　Sources：[Anthropic / Divergence Labs](https://www.anthropic.com/research/early-progress-drug-development) (Official)
+
+#### 2026-11-06｜Can classical algorithms efficiently approximate quantum decision algorithms on most inputs? (Aaronson–Ambainis conjecture)
+
+David Turturean used a research system with a non-public Anthropic model to find a proof and released its Lean formalization. Other researchers published an exposition, and co-originator Scott Aaronson publicly expressed confidence in the proof.
+
+> **Limits：** The result concerns uniformly random inputs in the query model. A classical algorithm can approximate quantum acceptance probabilities on most inputs using a polynomial number of queries.
+
+*Algorithms & software · Physical Superintelligence + Anthropic research model*　Sources：[David Turturean’s preprint and Lean materials](https://arxiv.org/abs/2611.09773) (Paper) · [Independent proof exposition](https://arxiv.org/abs/2611.11626) (Paper) · [Scott Aaronson’s response](https://scottaaronson.blog/?p=10295) (Reference)
 
 #### 2026-11-11｜Can two random point sets be matched with tight bounds in both coordinates at once? (Talagrand’s Ultimate Matching Conjecture)
 
@@ -1712,11 +1728,11 @@ Levent Alpöge and Tristan Buckmaster released a preprint and Lean code claiming
 
 *Mathematics · Claude + OpenAI Codex*　Sources：[Authors’ paper and Lean code](https://github.com/tristanbuckmaster/navier-stokes) (Paper) · [Report on the AI contribution](https://officechai.com/ai/tristan-buckmaster-levent-alpoge-claim-proof-of-navier-stokes-millennium-prize-problem-without-forcing/) (News) · [Clay Mathematics Institute](https://www.claymath.org/millennium/navier-stokes-equation/) (Reference)
 
-#### 2026-11-20｜Do all nontrivial zeros of the Riemann zeta function lie on the critical line? (Riemann Hypothesis proof claim)
+#### 2026-11-20｜Do all nontrivial zeros of the zeta function lie on the critical line? (Riemann Hypothesis, formal proof verified)
 
-Mathematician Levent Alpöge published a note claiming that he and Claude proved the Riemann Hypothesis and its generalization for Dirichlet L-functions, and released Lean source code. If established, the Riemann Hypothesis would sharply constrain the error in estimates for counting primes.
+On November 20, Levent Alpöge released a Lean proof developed with Claude. On November 21, Lean FRO and the Mathlib Initiative jointly certified the formal statement and proof of the classical Riemann Hypothesis. Researchers at MIT and the University of Waterloo reported independent machine checks of both the classical and Dirichlet L-function statements.
 
-> **Limits：** As of November 20, 2026, external checkers have identified the formal statement of the classical hypothesis. Independent verification of the full proofs is pending. The Clay Mathematics Institute still lists the Riemann Hypothesis as unsolved.
+> **Limits：** As of November 27, the Clay Mathematics Institute lists the classical Riemann Hypothesis as Active. Machine verification, written exposition for specialists, and the Clay prize process are at separate stages. The generalized result covers Dirichlet L-functions.
 
-*Mathematics · Claude + Levent Alpöge*　Sources：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (Official) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (Reference) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (Reference)
+*Mathematics · Claude + Levent Alpöge*　Sources：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (Official) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (Reference) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (Reference) · [Lean FRO / Mathlib joint statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) (Official) · [MIT verification records](https://math.mit.edu/~drew/grh/) (Reference) · [University of Waterloo independent checks](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) (Reference)
 

@@ -544,11 +544,11 @@ Levent Alpöge and Tristan Buckmaster released a preprint and Lean code claiming
 
 *Claude + OpenAI Codex*　Sources：[Authors’ paper and Lean code](https://github.com/tristanbuckmaster/navier-stokes) (Paper) · [Report on the AI contribution](https://officechai.com/ai/tristan-buckmaster-levent-alpoge-claim-proof-of-navier-stokes-millennium-prize-problem-without-forcing/) (News) · [Clay Mathematics Institute](https://www.claymath.org/millennium/navier-stokes-equation/) (Reference)
 
-#### 2026-11-20｜Do all nontrivial zeros of the Riemann zeta function lie on the critical line? (Riemann Hypothesis proof claim)
+#### 2026-11-20｜Do all nontrivial zeros of the zeta function lie on the critical line? (Riemann Hypothesis, formal proof verified)
 
-Mathematician Levent Alpöge published a note claiming that he and Claude proved the Riemann Hypothesis and its generalization for Dirichlet L-functions, and released Lean source code. If established, the Riemann Hypothesis would sharply constrain the error in estimates for counting primes.
+On November 20, Levent Alpöge released a Lean proof developed with Claude. On November 21, Lean FRO and the Mathlib Initiative jointly certified the formal statement and proof of the classical Riemann Hypothesis. Researchers at MIT and the University of Waterloo reported independent machine checks of both the classical and Dirichlet L-function statements.
 
-> **Limits：** As of November 20, 2026, external checkers have identified the formal statement of the classical hypothesis. Independent verification of the full proofs is pending. The Clay Mathematics Institute still lists the Riemann Hypothesis as unsolved.
+> **Limits：** As of November 27, the Clay Mathematics Institute lists the classical Riemann Hypothesis as Active. Machine verification, written exposition for specialists, and the Clay prize process are at separate stages. The generalized result covers Dirichlet L-functions.
 
-*Claude + Levent Alpöge*　Sources：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (Official) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (Reference) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (Reference)
+*Claude + Levent Alpöge*　Sources：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (Official) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (Reference) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (Reference) · [Lean FRO / Mathlib joint statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) (Official) · [MIT verification records](https://math.mit.edu/~drew/grh/) (Reference) · [University of Waterloo independent checks](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) (Reference)
 

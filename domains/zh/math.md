@@ -544,11 +544,11 @@ Levent Alpöge 和 Tristan Buckmaster 发布预印本与 Lean 代码，称在人
 
 *Claude + OpenAI Codex*　来源：[Authors’ paper and Lean code](https://github.com/tristanbuckmaster/navier-stokes) (论文) · [Report on the AI contribution](https://officechai.com/ai/tristan-buckmaster-levent-alpoge-claim-proof-of-navier-stokes-millennium-prize-problem-without-forcing/) (报道) · [Clay Mathematics Institute](https://www.claymath.org/millennium/navier-stokes-equation/) (资料)
 
-#### 2026-11-20｜黎曼 ζ 函数的非平凡零点是否全在临界线上？（黎曼猜想，证明待核验）
+#### 2026-11-20｜黎曼 ζ 函数的非平凡零点是否全在临界线上？（黎曼猜想，形式化证明已核验）
 
-数学家 Levent Alpöge 在个人网站发布说明，称与 Claude 得到了黎曼猜想及狄利克雷 L 函数的广义黎曼猜想的证明，并公开 Lean 源码。若成立，黎曼猜想将大幅收紧我们对素数计数误差的估计。
+11 月 20 日，Levent Alpöge 公开了与 Claude 合作完成的 Lean 证明。11 月 21 日，Lean FRO 与 Mathlib Initiative 联合确认经典黎曼猜想的正式命题和证明通过核验。MIT 与滑铁卢大学研究者也公布了针对经典猜想和狄利克雷 L 函数广义版本的独立机器检查结果。
 
-> **边界：** 截至 2026 年 11 月 20 日，外部复核者已确认经典猜想的形式化目标，完整证明仍待独立核验。克雷数学研究所仍将黎曼猜想列为未解。
+> **边界：** 截至 11 月 27 日，克雷数学研究所把经典黎曼猜想列为 Active。独立机器核验、可供同行通读的证明写作及克雷奖审查处于各自的阶段。广义结论覆盖狄利克雷 L 函数。
 
-*Claude + Levent Alpöge*　来源：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (官方) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (资料) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (资料)
+*Claude + Levent Alpöge*　来源：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (官方) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (资料) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (资料) · [Lean FRO / Mathlib joint statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) (官方) · [MIT verification records](https://math.mit.edu/~drew/grh/) (资料) · [University of Waterloo independent checks](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) (资料)
 
