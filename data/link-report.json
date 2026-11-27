@@ -1,14 +1,9 @@
 {
-  "checked_at": "2026-11-26T23:01:39.299Z",
-  "total": 318,
-  "unique_urls": 292,
+  "checked_at": "2026-11-27T00:14:17.722Z",
+  "total": 320,
+  "unique_urls": 294,
   "broken": [],
   "blocked_by_site": [
-    {
-      "id": "2025-icpc-world-finals",
-      "url": "https://www.techrepublic.com/article/openai-deepmind-icpc-2025-results/",
-      "status": 403
-    },
     {
       "id": "2026-antibacterial-polymers",
       "url": "https://news.stanford.edu/stories/2026/09/bacteria-killing-polymers-new-class-antibiotics",
@@ -30,21 +25,5 @@
       "status": 403
     }
   ],
-  "unverified": [
-    {
-      "id": "2026-matrix-multiplication-nine-fourths",
-      "url": "https://github.com/openai/math/blob/main/overview.tex",
-      "status": 503
-    },
-    {
-      "id": "2026-openai-eth-refutation-claim",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
-      "status": 503
-    },
-    {
-      "id": "2026-openai-local-smoothing-claim",
-      "url": "https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf",
-      "status": 503
-    }
-  ]
+  "unverified": []
 }
