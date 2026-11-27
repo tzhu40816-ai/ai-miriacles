@@ -1,9 +1,14 @@
 {
-  "checked_at": "2026-11-27T00:14:17.722Z",
-  "total": 320,
-  "unique_urls": 294,
+  "checked_at": "2026-11-27T12:47:51.014Z",
+  "total": 330,
+  "unique_urls": 304,
   "broken": [],
   "blocked_by_site": [
+    {
+      "id": "2025-icpc-world-finals",
+      "url": "https://www.techrepublic.com/article/openai-deepmind-icpc-2025-results/",
+      "status": 403
+    },
     {
       "id": "2026-antibacterial-polymers",
       "url": "https://news.stanford.edu/stories/2026/09/bacteria-killing-polymers-new-class-antibiotics",
