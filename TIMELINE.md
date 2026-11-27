@@ -4,7 +4,7 @@
 
 按时间顺序收录 AI 实际解决或推进了的具体问题。主角是问题，不是模型。
 
-共 240 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
+共 241 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1543,6 +1543,14 @@ Anthropic 称约 950 个 Claude 智能体用 21 小时搜索 DNA 数据，发现
 > **边界：** 预印本；作者称每个结果都有可独立检查的有限证书，我没有逐个核对。
 
 *数学 · Qiushi Engine (Zhejiang University)*　来源：[arXiv](https://arxiv.org/html/2609.35051) (论文)
+
+#### 2026-10-06｜粒子物理的标准模型，能否在四维格点上给出非微扰定义？
+
+物理学家 Nathaniel Craig 在预印本中给出一种规范不变的格点构造。11 月 15 日，他说明 GPT-6 Astra 协助把研究设想变成具体构造，并推进了详细证明。
+
+> **边界：** 这是有限格距下的候选定义，构造对格点场强有条件。相互作用理论的连续极限与反射正性仍待研究。
+
+*物理 · Nathaniel Craig + GPT-6 Astra*　来源：[Nathaniel Craig’s preprint](https://arxiv.org/abs/2610.09093) (论文) · [Craig’s account of the AI contribution](https://openai.com/index/step-toward-defining-the-standard-model/) (官方)
 
 #### 2026-10-06｜两个大矩阵相乘的理论复杂度指数，能压到 2.25 吗？
 

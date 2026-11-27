@@ -1,0 +1,135 @@
+name: Research AI milestones
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish validated findings to main (off for a preview).
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: research-ai-milestones-main
+  cancel-in-progress: false
+
+jobs:
+  research:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    outputs:
+      changed: ${{ steps.validate.outputs.changed }}
+    env:
+      MODEL_URL: https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/7dabda4d13d513e3e842b20f0d435c732f172cbe/qwen2.5-3b-instruct-q4_k_m.gguf
+      MODEL_SHA: 626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d
+      LLAMA_URL: https://github.com/ggml-org/llama.cpp/releases/download/b12800/llama-b12800-bin-ubuntu-x64.tar.gz
+      LLAMA_SHA: 5cdb713ff7ba383095308139e7a27ac2f68781e2999253c9ff343543d8fa4426
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: ${{ runner.temp }}/ai-miracles-research
+          key: ai-miracles-research-v1-${{ github.run_id }}
+          restore-keys: ai-miracles-research-v1-
+      - name: Fetch current evidence
+        id: collect
+        env:
+          PREVIEW: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/ai-miracles-research"
+          python3 scripts/research-updates.py collect --state "$RUNNER_TEMP/ai-miracles-research/seen.json" --candidates "$RUNNER_TEMP/candidates.json"
+          if [[ "$PREVIEW" == true ]] || python3 -c 'import json,sys; sys.exit(not json.load(open(sys.argv[1])))' "$RUNNER_TEMP/candidates.json"; then
+            echo 'need_model=true' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        if: steps.collect.outputs.need_model == 'true'
+        with:
+          path: ${{ runner.temp }}/ai-miracles-model
+          key: ai-miracles-qwen-gguf-626b4a66
+      - name: Verify and start the editor model
+        if: steps.collect.outputs.need_model == 'true'
+        run: |
+          runtime="$RUNNER_TEMP/ai-miracles-model"
+          mkdir -p "$runtime"
+          if [[ ! -f "$runtime/model.gguf" ]]; then
+            curl --fail --silent --show-error --location --retry 2 --max-time 420 "$MODEL_URL" -o "$runtime/model.gguf"
+          fi
+          if [[ ! -f "$runtime/llama.tar.gz" ]]; then
+            curl --fail --silent --show-error --location --retry 2 --max-time 120 "$LLAMA_URL" -o "$runtime/llama.tar.gz"
+          fi
+          printf '%s  %s\n' "$MODEL_SHA" "$runtime/model.gguf" "$LLAMA_SHA" "$runtime/llama.tar.gz" | sha256sum --check
+          mkdir -p "$RUNNER_TEMP/llama-bin"
+          tar -xzf "$runtime/llama.tar.gz" -C "$RUNNER_TEMP/llama-bin"
+          server="$(find "$RUNNER_TEMP/llama-bin" -type f -name llama-server -print -quit)"
+          test -n "$server"
+          LD_LIBRARY_PATH="$(dirname "$server")" "$server" --host 127.0.0.1 --port 8484 --model "$runtime/model.gguf" --ctx-size 6144 --threads 4 --parallel 1 > "$RUNNER_TEMP/llama.log" 2>&1 &
+          for attempt in {1..45}; do
+            if curl --silent --fail --max-time 2 http://127.0.0.1:8484/health > /dev/null; then exit 0; fi
+            sleep 2
+          done
+          tail -30 "$RUNNER_TEMP/llama.log"
+          exit 1
+      - name: Update and validate proposed catalog
+        id: validate
+        run: |
+          python3 scripts/research-updates.py apply --state "$RUNNER_TEMP/ai-miracles-research/seen.json" --candidates "$RUNNER_TEMP/candidates.json"
+          node scripts/validate.mjs
+          if ! git diff --quiet -- data/events.json; then
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+            echo 'The research run validated a catalog update.' >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            echo 'No publishable catalog changes were found.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Verify preview inference
+        if: github.event_name == 'workflow_dispatch' && !inputs.publish
+        run: |
+          curl --fail --silent --show-error --max-time 40 -H 'Content-Type: application/json' \
+            -d '{"model":"qwen2.5","messages":[{"role":"user","content":"Reply with OK."}],"max_tokens":12}' \
+            http://127.0.0.1:8484/v1/chat/completions | jq -e '.choices[0].message.content | length > 0' > /dev/null
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: steps.validate.outputs.changed == 'true'
+        with:
+          name: researched-catalog
+          path: data/events.json
+          retention-days: 1
+      - uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        if: steps.validate.outputs.changed == 'false' && (github.event_name == 'schedule' || inputs.publish)
+        with:
+          path: ${{ runner.temp }}/ai-miracles-research
+          key: ai-miracles-research-v1-${{ github.run_id }}
+
+  publish:
+    if: needs.research.outputs.changed == 'true' && (github.event_name == 'schedule' || inputs.publish)
+    needs: research
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: researched-catalog
+          path: ${{ runner.temp }}/source
+      - name: Publish a validated data-only update
+        run: |
+          cp "$RUNNER_TEMP/source/events.json" data/events.json
+          node scripts/validate.mjs
+          node scripts/build-docs.mjs
+          git diff --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/events.json README.md TIMELINE.md TIMELINE.en.md domains/
+          git commit -m 'data: refresh AI research milestones'
+          git push origin HEAD:refs/heads/main
+          printf 'Published upstream revision `%s`.\n' "$(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"

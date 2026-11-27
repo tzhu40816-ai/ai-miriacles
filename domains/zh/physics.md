@@ -2,7 +2,7 @@
 
 # 物理：AI 解决的问题
 
-共 17 条 · [← 返回 README](../../README.md)
+共 18 条 · [← 返回 README](../../README.md)
 
 #### 2009-04-03｜只给运动数据，机器能不能找出描述它的物理公式？
 
@@ -97,6 +97,14 @@ Guevara、Lupsasca、Skinner、Strominger 等人指出，在“半共线”动�
 > **边界：** 结论在无限维硬球的 fullRSB 理论框架内成立。
 
 *Claude*　来源：[arXiv](https://arxiv.org/abs/2606.03300) (论文) · [Live Science](https://livescience.com/physics-mathematics/mathematics/nobel-prize-winning-physicist-and-team-use-claude-ai-to-solve-decades-old-math-puzzle) (报道)
+
+#### 2026-10-06｜粒子物理的标准模型，能否在四维格点上给出非微扰定义？
+
+物理学家 Nathaniel Craig 在预印本中给出一种规范不变的格点构造。11 月 15 日，他说明 GPT-6 Astra 协助把研究设想变成具体构造，并推进了详细证明。
+
+> **边界：** 这是有限格距下的候选定义，构造对格点场强有条件。相互作用理论的连续极限与反射正性仍待研究。
+
+*Nathaniel Craig + GPT-6 Astra*　来源：[Nathaniel Craig’s preprint](https://arxiv.org/abs/2610.09093) (论文) · [Craig’s account of the AI contribution](https://openai.com/index/step-toward-defining-the-standard-model/) (官方)
 
 #### 2026-10-16｜量子算法的电路，能不能同时减少量子比特和量子门的开销？
 

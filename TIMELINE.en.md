@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-240 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+241 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1543,6 +1543,14 @@ Zhejiang University's multi-agent Qiushi Engine searched, analysed and verified 
 > **Limits：** A preprint; the authors say each result comes with finite, independently checkable certificates, which I have not checked one by one.
 
 *Mathematics · Qiushi Engine (Zhejiang University)*　Sources：[arXiv](https://arxiv.org/html/2609.35051) (Paper)
+
+#### 2026-10-06｜Can the Standard Model be defined nonperturbatively on a four-dimensional lattice?
+
+Physicist Nathaniel Craig proposed a gauge-invariant lattice construction in a preprint. On November 15 he described how GPT-6 Astra helped turn his strategy into an explicit construction and develop the detailed proof.
+
+> **Limits：** This is a candidate definition at finite lattice spacing with a restriction on lattice field strengths. The interacting continuum limit and reflection positivity remain open in this construction.
+
+*Physics · Nathaniel Craig + GPT-6 Astra*　Sources：[Nathaniel Craig’s preprint](https://arxiv.org/abs/2610.09093) (Paper) · [Craig’s account of the AI contribution](https://openai.com/index/step-toward-defining-the-standard-model/) (Official)
 
 #### 2026-10-06｜Can the exponent of matrix multiplication be reduced to 2.25?
 

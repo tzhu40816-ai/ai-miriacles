@@ -2,7 +2,7 @@
 
 # Physics: problems AI has solved
 
-17 entries · [← Back to README](../../README.md)
+18 entries · [← Back to README](../../README.md)
 
 #### 2009-04-03｜Given only motion data, can a machine find the physical law that describes it?
 
@@ -97,6 +97,14 @@ The relation had strong numerical support but no analytic proof. Nobel laureate 
 > **Limits：** Holds within the infinite-dimensional hard-sphere fullRSB framework.
 
 *Claude*　Sources：[arXiv](https://arxiv.org/abs/2606.03300) (Paper) · [Live Science](https://livescience.com/physics-mathematics/mathematics/nobel-prize-winning-physicist-and-team-use-claude-ai-to-solve-decades-old-math-puzzle) (News)
+
+#### 2026-10-06｜Can the Standard Model be defined nonperturbatively on a four-dimensional lattice?
+
+Physicist Nathaniel Craig proposed a gauge-invariant lattice construction in a preprint. On November 15 he described how GPT-6 Astra helped turn his strategy into an explicit construction and develop the detailed proof.
+
+> **Limits：** This is a candidate definition at finite lattice spacing with a restriction on lattice field strengths. The interacting continuum limit and reflection positivity remain open in this construction.
+
+*Nathaniel Craig + GPT-6 Astra*　Sources：[Nathaniel Craig’s preprint](https://arxiv.org/abs/2610.09093) (Paper) · [Craig’s account of the AI contribution](https://openai.com/index/step-toward-defining-the-standard-model/) (Official)
 
 #### 2026-10-16｜Can quantum circuits use fewer qubits and gates?
 

@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [博弈](domains/zh/games.md) · [算法与软件](domains/zh/computing.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Games](domains/en/games.md) · [Algorithms & software](domains/en/computing.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 240 条，覆盖 1956–2026。Currently 240 entries, 1956–2026.
+当前 241 条，覆盖 1956–2026。Currently 241 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,7 +33,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 72 |
+| [2026](TIMELINE.md#2026) | 73 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
@@ -43,7 +43,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 医学 / Medicine | 23 |
 | 生物 / Biology | 23 |
 | 感知与语言 / Perception & language | 19 |
-| 物理 / Physics | 17 |
+| 物理 / Physics | 18 |
 | 机器人与自主系统 / Robotics & autonomy | 11 |
 | 地球与气候 / Earth & climate | 8 |
 | 化学 / Chemistry | 6 |
