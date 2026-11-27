@@ -21,7 +21,7 @@ WINDOW = dt.timedelta(days=10)
 FEEDS = {
     "https://openai.com/news/rss.xml": "OpenAI",
     "https://deepmind.google/blog/rss.xml": "Google DeepMind",
-    "https://leanprover-community.github.io/blog/feeds/all.atom.xml": "Lean community",
+    "https://leanprover-community.github.io/blog/rss.xml": "Lean community",
 }
 ARXIV = "https://export.arxiv.org/api/query"
 CLAY_ROOT = "https://www.claymath.org/millennium/"
