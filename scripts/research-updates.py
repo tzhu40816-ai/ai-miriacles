@@ -37,7 +37,7 @@ HOSTS = {
 }
 DOMAINS = {"math", "physics", "chemistry", "materials", "astronomy", "earth", "computing", "games", "robotics", "language", "other"}
 AI = re.compile(r"\b(AI|LLMs?|machine learning|neural network|Claude|Gemini|Codex|GPT|Alpha[A-Z]\w+)\b", re.I)
-RESULT = re.compile(r"\b(proof|proved|proves|solv\w+|conjecture|discover\w+|findings|breakthrough|counterexample|verify|verifi\w+|formaliz\w+|validated|demonstrat\w+|replicat\w+|retract\w+|correct\w+)\b", re.I)
+RESULT = re.compile(r"\b(proof|proved|proves|solv\w+|conjecture|discover\w+|findings|breakthrough|counterexample|verify|verifi\w+|formaliz\w+|validated|demonstrat\w+|replicat\w+|retract\w+|withdraw\w*|correct\w+)\b", re.I)
 SENSITIVE = re.compile(r"\b(exploit\w*|zero.day|malware|ransomware|pathogen\w*|viral|viruses|virology|gain.of.function|weapons?|warhead\w*|bioweapon\w*)\b", re.I)
 IGNORE = re.compile(r"^(introducing (?:gpt|claude|gemini)|release notes|api updates|meet the new |pricing|our new blog|announcing (?:a partnership|our))", re.I)
 
@@ -248,7 +248,7 @@ def model(candidate, related, endpoint):
     from urllib.request import urlopen
 
     payload = json.dumps({
-        "model": "qwen2.5", "temperature": 0, "max_tokens": 700,
+        "model": "research-editor", "temperature": 0, "max_tokens": 640,
         "response_format": {"type": "json_object"},
         "messages": [{"role": "system", "content": PROMPT}, {"role": "user", "content": json.dumps({
             "source": candidate, "possible_existing_records": related,

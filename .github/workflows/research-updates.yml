@@ -25,8 +25,8 @@ jobs:
     outputs:
       changed: ${{ steps.validate.outputs.changed }}
     env:
-      MODEL_URL: https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/7dabda4d13d513e3e842b20f0d435c732f172cbe/qwen2.5-3b-instruct-q4_k_m.gguf
-      MODEL_SHA: 626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d
+      MODEL_URL: https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/a06e946bb6b655725eafa393f4a9745d460374c9/Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+      MODEL_SHA: 3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597
       LLAMA_URL: https://github.com/ggml-org/llama.cpp/releases/download/b12800/llama-b12800-bin-ubuntu-x64.tar.gz
       LLAMA_SHA: 5cdb713ff7ba383095308139e7a27ac2f68781e2999253c9ff343543d8fa4426
     steps:
@@ -52,7 +52,7 @@ jobs:
         if: steps.collect.outputs.need_model == 'true'
         with:
           path: ${{ runner.temp }}/ai-miracles-model
-          key: ai-miracles-qwen-gguf-626b4a66
+          key: ai-miracles-qwen-gguf-3605803b
       - name: Verify and start the editor model
         if: steps.collect.outputs.need_model == 'true'
         run: |
@@ -69,7 +69,7 @@ jobs:
           tar -xzf "$runtime/llama.tar.gz" -C "$RUNNER_TEMP/llama-bin"
           server="$(find "$RUNNER_TEMP/llama-bin" -type f -name llama-server -print -quit)"
           test -n "$server"
-          LD_LIBRARY_PATH="$(dirname "$server")" "$server" --host 127.0.0.1 --port 8484 --model "$runtime/model.gguf" --ctx-size 6144 --threads 4 --parallel 1 > "$RUNNER_TEMP/llama.log" 2>&1 &
+          LD_LIBRARY_PATH="$(dirname "$server")" "$server" --host 127.0.0.1 --port 8484 --model "$runtime/model.gguf" --alias research-editor --ctx-size 6144 --threads 4 --parallel 1 > "$RUNNER_TEMP/llama.log" 2>&1 &
           for attempt in {1..45}; do
             if curl --silent --fail --max-time 2 http://127.0.0.1:8484/health > /dev/null; then exit 0; fi
             sleep 2
@@ -92,7 +92,7 @@ jobs:
         if: github.event_name == 'workflow_dispatch' && !inputs.publish
         run: |
           curl --fail --silent --show-error --max-time 40 -H 'Content-Type: application/json' \
-            -d '{"model":"qwen2.5","messages":[{"role":"user","content":"Reply with OK."}],"max_tokens":12}' \
+            -d '{"model":"research-editor","messages":[{"role":"user","content":"Reply with OK."}],"max_tokens":12}' \
             http://127.0.0.1:8484/v1/chat/completions | jq -e '.choices[0].message.content | length > 0' > /dev/null
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: steps.validate.outputs.changed == 'true'
