@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [博弈](domains/zh/games.md) · [算法与软件](domains/zh/computing.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Games](domains/en/games.md) · [Algorithms & software](domains/en/computing.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 241 条，覆盖 1956–2026。Currently 241 entries, 1956–2026.
+当前 244 条，覆盖 1956–2026。Currently 244 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,13 +33,13 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 73 |
+| [2026](TIMELINE.md#2026) | 76 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 73 |
+| 数学 / Mathematics | 74 |
 | 博弈 / Games | 26 |
-| 算法与软件 / Algorithms & software | 23 |
+| 算法与软件 / Algorithms & software | 25 |
 | 医学 / Medicine | 23 |
 | 生物 / Biology | 23 |
 | 感知与语言 / Perception & language | 19 |
@@ -53,6 +53,9 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 ## 最近新增 / Most recent
 
+- 2026-11-25｜只看逐条删边后的图，能否重建一个边数与顶点数成线性关系的图？
+- 2026-11-24｜线性规划能否用强多项式时间求解？（斯梅尔第九问题）
+- 2026-11-23｜多项式族的验证与计算，是否需要不同规模的算术电路？（VP 与 VNP）
 - 2026-11-20｜没有外力时，三维 Navier–Stokes 方程的光滑流动也会在有限时间出现奇点吗？（证明主张）
 - 2026-11-20｜黎曼 ζ 函数的非平凡零点是否全在临界线上？（黎曼猜想，形式化证明已核验）
 - 2026-11-17｜在弱耦合的量子理论中，与黑洞形成对应的相变仍是突变吗？
@@ -62,9 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-10-27｜抗体片段的结合能力、稳定性与聚集问题，能不能一起改进？
 - 2026-10-27｜CAR-T 的调控元件能不能缩短，同时保持或改善实验表现？
 - 2026-10-27｜针对过敏反应的 IgE，能否找到结合或促使其脱离细胞的候选分子？
-- 2026-10-26｜关于 3-SAT 难度的指数时间假设，能被推翻吗？
-- 2026-10-26｜局部光滑猜想能不能在所有维度成立，并推进 Kakeya 问题？
-- 2026-10-26｜包含量子色动力学的四维量子场论，能建立严格存在性证明吗？
 
 ## 仓库结构 / Structure
 

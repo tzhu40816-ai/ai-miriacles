@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-241 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+244 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1556,9 +1556,9 @@ Physicist Nathaniel Craig proposed a gauge-invariant lattice construction in a p
 
 OpenAI released an argument and Lean formalization giving a matrix multiplication exponent at most 9/4 over the complex numbers. On October 20, Rafael Pass submitted a preprint with a constructive proof of the same upper bound.
 
-> **Limits：** The bound concerns asymptotic exact arithmetic operations. Practical running times depend on matrix sizes, constants and implementation.
+> **Limits：** The bound concerns asymptotic exact arithmetic operations. Practical running times depend on matrix sizes, constants and implementation. On November 24, OpenAI claimed a matching lower bound: the square matrix multiplication exponent is exactly 9/4 over every field in its formal arithmetic circuit model. OpenAI published accompanying Lean materials.
 
-*Algorithms & software · OpenAI research model*　Sources：[OpenAI results and proof index](https://github.com/openai/math/blob/main/overview.tex) (Official) · [Rafael Pass’s constructive preprint](https://arxiv.org/abs/2610.28627) (Paper)
+*Algorithms & software · OpenAI research model*　Sources：[OpenAI results and proof index](https://github.com/openai/math/blob/main/overview.tex) (Official) · [Rafael Pass’s constructive preprint](https://arxiv.org/abs/2610.28627) (Paper) · [November 24 lower bound and formalization scope](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md) (Paper)
 
 #### 2026-10-06｜How many mathematical problems can one AI model produce new results on at once?
 
@@ -1740,7 +1740,31 @@ Levent Alpöge and Tristan Buckmaster released a preprint and Lean code claiming
 
 On November 20, Levent Alpöge released a Lean proof developed with Claude. On November 21, Lean FRO and the Mathlib Initiative jointly certified the formal statement and proof of the classical Riemann Hypothesis. Researchers at MIT and the University of Waterloo reported independent machine checks of both the classical and Dirichlet L-function statements.
 
-> **Limits：** As of November 27, the Clay Mathematics Institute lists the classical Riemann Hypothesis as Active. Machine verification, written exposition for specialists, and the Clay prize process are at separate stages. The generalized result covers Dirichlet L-functions.
+> **Limits：** As of November 27, the Clay Mathematics Institute lists the classical Riemann Hypothesis as Active. Machine verification, written exposition for specialists, and the Clay prize process are at separate stages. The generalized result covers Dirichlet L-functions. On November 25, Luke Sernau and colleagues released a roughly 76,000-line compact Lean rewrite with Claude, preserving the five theorem statements. On November 26, Michael Rubinstein reported that independent checks passed.
 
-*Mathematics · Claude + Levent Alpöge*　Sources：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (Official) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (Reference) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (Reference) · [Lean FRO / Mathlib joint statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) (Official) · [MIT verification records](https://math.mit.edu/~drew/grh/) (Reference) · [University of Waterloo independent checks](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) (Reference)
+*Mathematics · Claude + Levent Alpöge*　Sources：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (Official) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (Reference) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (Reference) · [Lean FRO / Mathlib joint statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) (Official) · [MIT verification records](https://math.mit.edu/~drew/grh/) (Reference) · [University of Waterloo independent checks](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) (Reference) · [November 25 shortened Lean proof](https://github.com/lsernau/grh-lean) (Official) · [Independent checks of the compact proof](https://mrubinst.github.io/grh-lean-compact-check/) (Reference)
+
+#### 2026-11-23｜Do VP and VNP differ in arithmetic circuit complexity?
+
+Anthropic and OpenAI released separate VP ≠ VNP proof claims and Lean artifacts. Both report an explicit VNP family requiring superpolynomial arithmetic circuit size over every field. Carlos Toledo subsequently published external machine checks of the Anthropic formalization.
+
+> **Limits：** The result concerns algebraic complexity. The standard P versus NP problem remains open. The external audit covers the stated formal theorems, and broader manuscript claims await expert review.
+
+*Algorithms & software · Anthropic research Claude / OpenAI research model*　Sources：[Anthropic manuscript and Lean](https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md) (Paper) · [OpenAI manuscript and Lean](https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/README.md) (Paper) · [OpenAI’s expanded November 24 result](https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/README.md) (Paper) · [Carlos Toledo’s public verification audit](https://carlostoledo.co/vp-vnp/) (Reference)
+
+#### 2026-11-24｜Can general linear programs be solved in strongly polynomial time? (Smale’s ninth problem)
+
+OpenAI released a preprint claiming a deterministic linear-programming algorithm whose arithmetic step count is polynomial in the numbers of variables and constraints. It also released a Lean formalization for rational inputs.
+
+> **Limits：** The manuscript claims a result for real coefficients. The public Lean proof covers rational input, and the two scopes warrant separate verification.
+
+*Algorithms & software · OpenAI research model*　Sources：[OpenAI paper and formalization scope](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md) (Paper) · [OpenAI November release notes](https://github.com/openai/math/blob/main/history.md) (Official)
+
+#### 2026-11-25｜Can graphs of linear edge density be reconstructed from all their single-edge deletions?
+
+Google Research released a paper generated by its Gemini 4-powered Cogentic system claiming that a simple graph with at least 1,000 edges per vertex is determined by its unordered single-edge-deleted subgraphs. This brings the reported universal density threshold from roughly n log₂ n down to a linear bound.
+
+> **Limits：** The claim is restricted to simple graphs above the stated density. The authors report that a complete Lean formalization is planned for a companion release.
+
+*Mathematics · Google Research Cogentic + Gemini 4*　Sources：[Google Research manuscript and AI disclosure](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/edge_reconstruction/README.md) (Paper)
 

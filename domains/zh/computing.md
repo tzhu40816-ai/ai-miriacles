@@ -2,7 +2,7 @@
 
 # 算法与软件：AI 解决的问题
 
-共 23 条 · [← 返回 README](../../README.md)
+共 25 条 · [← 返回 README](../../README.md)
 
 #### 1959｜能不能写出一个与具体领域无关、通用的解题程序？
 
@@ -140,9 +140,9 @@ OpenAI 称 Astra 证明了一般两人量子博弈的指数并行重复定理。
 
 OpenAI 发布了复数域上矩阵乘法指数不超过 9/4 的理论论证和 Lean 形式化。10 月 20 日，Rafael Pass 提交预印本，给出了达到相同上界的构造性证明。
 
-> **边界：** 上界衡量的是大规模时的精确算术运算量。实际运行速度取决于矩阵规模、常数和实现。
+> **边界：** 上界衡量的是大规模时的精确算术运算量。实际运行速度取决于矩阵规模、常数和实现。 11 月 24 日，OpenAI 进一步宣称在任意域上的形式算术电路模型中，方阵乘法的指数恰好是 9/4，并发布了相应 Lean 材料。该新增下界按发布方主张记录。
 
-*OpenAI research model*　来源：[OpenAI results and proof index](https://github.com/openai/math/blob/main/overview.tex) (官方) · [Rafael Pass’s constructive preprint](https://arxiv.org/abs/2610.28627) (论文)
+*OpenAI research model*　来源：[OpenAI results and proof index](https://github.com/openai/math/blob/main/overview.tex) (官方) · [Rafael Pass’s constructive preprint](https://arxiv.org/abs/2610.28627) (论文) · [November 24 lower bound and formalization scope](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md) (论文)
 
 #### 2026-10-16｜NIST 椭圆曲线参数的随机种子，当年究竟是怎样生成的？
 
@@ -175,4 +175,20 @@ David Turturean 用搭载未公开 Anthropic 模型的研究系统找到了证�
 > **边界：** 结论适用于查询模型和均匀随机输入。对大多数输入，经典算法只需多项式级的查询数来逼近量子算法的接受概率。
 
 *Physical Superintelligence + Anthropic research model*　来源：[David Turturean’s preprint and Lean materials](https://arxiv.org/abs/2611.09773) (论文) · [Independent proof exposition](https://arxiv.org/abs/2611.11626) (论文) · [Scott Aaronson’s response](https://scottaaronson.blog/?p=10295) (资料)
+
+#### 2026-11-23｜多项式族的验证与计算，是否需要不同规模的算术电路？（VP 与 VNP）
+
+Anthropic 与 OpenAI 分别公开了 VP ≠ VNP 的证明主张和 Lean 材料，称在任意域上存在无法用多项式规模算术电路计算的显式 VNP 多项式族。Carlos Toledo 随后公布了对 Anthropic 形式化定理的外部机器复核。
+
+> **边界：** VP 与 VNP 属于代数复杂性理论，通常的 P 与 NP 问题仍开放。外部复核覆盖公开的形式化定理，论文的更广范围仍待专家审读。
+
+*Anthropic research Claude / OpenAI research model*　来源：[Anthropic manuscript and Lean](https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md) (论文) · [OpenAI manuscript and Lean](https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/README.md) (论文) · [OpenAI’s expanded November 24 result](https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/README.md) (论文) · [Carlos Toledo’s public verification audit](https://carlostoledo.co/vp-vnp/) (资料)
+
+#### 2026-11-24｜线性规划能否用强多项式时间求解？（斯梅尔第九问题）
+
+OpenAI 公开预印本，称给出了线性规划的确定性算法，算术步骤数由变量数和约束数的多项式控制，并公开了有理数输入的 Lean 形式化。
+
+> **边界：** 预印本主张覆盖实数系数，公开 Lean 证明的范围是有理数输入。两个范围应分别核验。
+
+*OpenAI research model*　来源：[OpenAI paper and formalization scope](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md) (论文) · [OpenAI November release notes](https://github.com/openai/math/blob/main/history.md) (官方)
 

@@ -4,7 +4,7 @@
 
 按时间顺序收录 AI 实际解决或推进了的具体问题。主角是问题，不是模型。
 
-共 241 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
+共 244 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1556,9 +1556,9 @@ Anthropic 称约 950 个 Claude 智能体用 21 小时搜索 DNA 数据，发现
 
 OpenAI 发布了复数域上矩阵乘法指数不超过 9/4 的理论论证和 Lean 形式化。10 月 20 日，Rafael Pass 提交预印本，给出了达到相同上界的构造性证明。
 
-> **边界：** 上界衡量的是大规模时的精确算术运算量。实际运行速度取决于矩阵规模、常数和实现。
+> **边界：** 上界衡量的是大规模时的精确算术运算量。实际运行速度取决于矩阵规模、常数和实现。 11 月 24 日，OpenAI 进一步宣称在任意域上的形式算术电路模型中，方阵乘法的指数恰好是 9/4，并发布了相应 Lean 材料。该新增下界按发布方主张记录。
 
-*算法与软件 · OpenAI research model*　来源：[OpenAI results and proof index](https://github.com/openai/math/blob/main/overview.tex) (官方) · [Rafael Pass’s constructive preprint](https://arxiv.org/abs/2610.28627) (论文)
+*算法与软件 · OpenAI research model*　来源：[OpenAI results and proof index](https://github.com/openai/math/blob/main/overview.tex) (官方) · [Rafael Pass’s constructive preprint](https://arxiv.org/abs/2610.28627) (论文) · [November 24 lower bound and formalization scope](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md) (论文)
 
 #### 2026-10-06｜一个 AI 模型能同时在多少个数学问题上取得新结果？
 
@@ -1740,7 +1740,31 @@ Levent Alpöge 和 Tristan Buckmaster 发布预印本与 Lean 代码，称在人
 
 11 月 20 日，Levent Alpöge 公开了与 Claude 合作完成的 Lean 证明。11 月 21 日，Lean FRO 与 Mathlib Initiative 联合确认经典黎曼猜想的正式命题和证明通过核验。MIT 与滑铁卢大学研究者也公布了针对经典猜想和狄利克雷 L 函数广义版本的独立机器检查结果。
 
-> **边界：** 截至 11 月 27 日，克雷数学研究所把经典黎曼猜想列为 Active。独立机器核验、可供同行通读的证明写作及克雷奖审查处于各自的阶段。广义结论覆盖狄利克雷 L 函数。
+> **边界：** 截至 11 月 27 日，克雷数学研究所把经典黎曼猜想列为 Active。独立机器核验、可供同行通读的证明写作及克雷奖审查处于各自的阶段。广义结论覆盖狄利克雷 L 函数。 11 月 25 日，Luke Sernau 等人与 Claude 发布了约 7.6 万行的精简 Lean 版本，保持五条定理的表述一致。11 月 26 日，Michael Rubinstein 公布独立复核通过。
 
-*数学 · Claude + Levent Alpöge*　来源：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (官方) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (资料) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (资料) · [Lean FRO / Mathlib joint statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) (官方) · [MIT verification records](https://math.mit.edu/~drew/grh/) (资料) · [University of Waterloo independent checks](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) (资料)
+*数学 · Claude + Levent Alpöge*　来源：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (官方) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (资料) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (资料) · [Lean FRO / Mathlib joint statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) (官方) · [MIT verification records](https://math.mit.edu/~drew/grh/) (资料) · [University of Waterloo independent checks](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) (资料) · [November 25 shortened Lean proof](https://github.com/lsernau/grh-lean) (官方) · [Independent checks of the compact proof](https://mrubinst.github.io/grh-lean-compact-check/) (资料)
+
+#### 2026-11-23｜多项式族的验证与计算，是否需要不同规模的算术电路？（VP 与 VNP）
+
+Anthropic 与 OpenAI 分别公开了 VP ≠ VNP 的证明主张和 Lean 材料，称在任意域上存在无法用多项式规模算术电路计算的显式 VNP 多项式族。Carlos Toledo 随后公布了对 Anthropic 形式化定理的外部机器复核。
+
+> **边界：** VP 与 VNP 属于代数复杂性理论，通常的 P 与 NP 问题仍开放。外部复核覆盖公开的形式化定理，论文的更广范围仍待专家审读。
+
+*算法与软件 · Anthropic research Claude / OpenAI research model*　来源：[Anthropic manuscript and Lean](https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md) (论文) · [OpenAI manuscript and Lean](https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/README.md) (论文) · [OpenAI’s expanded November 24 result](https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/README.md) (论文) · [Carlos Toledo’s public verification audit](https://carlostoledo.co/vp-vnp/) (资料)
+
+#### 2026-11-24｜线性规划能否用强多项式时间求解？（斯梅尔第九问题）
+
+OpenAI 公开预印本，称给出了线性规划的确定性算法，算术步骤数由变量数和约束数的多项式控制，并公开了有理数输入的 Lean 形式化。
+
+> **边界：** 预印本主张覆盖实数系数，公开 Lean 证明的范围是有理数输入。两个范围应分别核验。
+
+*算法与软件 · OpenAI research model*　来源：[OpenAI paper and formalization scope](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md) (论文) · [OpenAI November release notes](https://github.com/openai/math/blob/main/history.md) (官方)
+
+#### 2026-11-25｜只看逐条删边后的图，能否重建一个边数与顶点数成线性关系的图？
+
+Google Research 发布一篇由 Gemini 4 驱动的 Cogentic 生成的论文，称对边数至少为顶点数 1,000 倍的简单图，可从逐条删边后的无标号子图唯一重建原图。论文把适用阈值从约 n log₂ n 推进到与 n 成正比。
+
+> **边界：** 主张覆盖达到给定密度的简单图，低于该密度的图仍涉及原猜想。作者称 Lean 形式化已完成，并将在后续发布。
+
+*数学 · Google Research Cogentic + Gemini 4*　来源：[Google Research manuscript and AI disclosure](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/edge_reconstruction/README.md) (论文)
 

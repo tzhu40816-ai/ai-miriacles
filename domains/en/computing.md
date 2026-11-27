@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-23 entries · [← Back to README](../../README.md)
+25 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -140,9 +140,9 @@ OpenAI says Astra proved an exponential parallel repetition theorem for general 
 
 OpenAI released an argument and Lean formalization giving a matrix multiplication exponent at most 9/4 over the complex numbers. On October 20, Rafael Pass submitted a preprint with a constructive proof of the same upper bound.
 
-> **Limits：** The bound concerns asymptotic exact arithmetic operations. Practical running times depend on matrix sizes, constants and implementation.
+> **Limits：** The bound concerns asymptotic exact arithmetic operations. Practical running times depend on matrix sizes, constants and implementation. On November 24, OpenAI claimed a matching lower bound: the square matrix multiplication exponent is exactly 9/4 over every field in its formal arithmetic circuit model. OpenAI published accompanying Lean materials.
 
-*OpenAI research model*　Sources：[OpenAI results and proof index](https://github.com/openai/math/blob/main/overview.tex) (Official) · [Rafael Pass’s constructive preprint](https://arxiv.org/abs/2610.28627) (Paper)
+*OpenAI research model*　Sources：[OpenAI results and proof index](https://github.com/openai/math/blob/main/overview.tex) (Official) · [Rafael Pass’s constructive preprint](https://arxiv.org/abs/2610.28627) (Paper) · [November 24 lower bound and formalization scope](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md) (Paper)
 
 #### 2026-10-16｜How were the original random seeds for NIST elliptic-curve parameters generated?
 
@@ -175,4 +175,20 @@ David Turturean used a research system with a non-public Anthropic model to find
 > **Limits：** The result concerns uniformly random inputs in the query model. A classical algorithm can approximate quantum acceptance probabilities on most inputs using a polynomial number of queries.
 
 *Physical Superintelligence + Anthropic research model*　Sources：[David Turturean’s preprint and Lean materials](https://arxiv.org/abs/2611.09773) (Paper) · [Independent proof exposition](https://arxiv.org/abs/2611.11626) (Paper) · [Scott Aaronson’s response](https://scottaaronson.blog/?p=10295) (Reference)
+
+#### 2026-11-23｜Do VP and VNP differ in arithmetic circuit complexity?
+
+Anthropic and OpenAI released separate VP ≠ VNP proof claims and Lean artifacts. Both report an explicit VNP family requiring superpolynomial arithmetic circuit size over every field. Carlos Toledo subsequently published external machine checks of the Anthropic formalization.
+
+> **Limits：** The result concerns algebraic complexity. The standard P versus NP problem remains open. The external audit covers the stated formal theorems, and broader manuscript claims await expert review.
+
+*Anthropic research Claude / OpenAI research model*　Sources：[Anthropic manuscript and Lean](https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md) (Paper) · [OpenAI manuscript and Lean](https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/README.md) (Paper) · [OpenAI’s expanded November 24 result](https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/README.md) (Paper) · [Carlos Toledo’s public verification audit](https://carlostoledo.co/vp-vnp/) (Reference)
+
+#### 2026-11-24｜Can general linear programs be solved in strongly polynomial time? (Smale’s ninth problem)
+
+OpenAI released a preprint claiming a deterministic linear-programming algorithm whose arithmetic step count is polynomial in the numbers of variables and constraints. It also released a Lean formalization for rational inputs.
+
+> **Limits：** The manuscript claims a result for real coefficients. The public Lean proof covers rational input, and the two scopes warrant separate verification.
+
+*OpenAI research model*　Sources：[OpenAI paper and formalization scope](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md) (Paper) · [OpenAI November release notes](https://github.com/openai/math/blob/main/history.md) (Official)
 
