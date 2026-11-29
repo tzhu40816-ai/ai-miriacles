@@ -49,7 +49,7 @@ HOSTS = {
 DOMAINS = {"math", "physics", "chemistry", "materials", "astronomy", "earth", "computing", "games", "robotics", "language", "other"}
 AI = re.compile(r"\b(AI|LLMs?|machine learning|neural network|Claude|Gemini|Codex|GPT|Alpha[A-Z]\w+)\b", re.I)
 RESULT = re.compile(r"\b(proof|proved|proves|solv\w+|conjecture|discover\w+|findings|breakthrough|counterexample|verify|verifi\w+|formaliz\w+|validated|demonstrat\w+|replicat\w+|retract\w+|withdraw\w*|correct\w+)\b", re.I)
-SENSITIVE = re.compile(r"\b(exploit\w*|zero.day|malware|ransomware|pathogen\w*|viral|viruses|virology|gain.of.function|weapons?|warhead\w*|bioweapon\w*)\b", re.I)
+SENSITIVE = re.compile(r"\b(integer[-_ ]+factor(?:ing|ization)|discrete[-_ ]+log(?:arithms?)?|exploit\w*|zero.day|malware|ransomware|pathogen\w*|viral|viruses|virology|gain.of.function|weapons?|warhead\w*|bioweapon\w*)\b", re.I)
 IGNORE = re.compile(r"^(introducing (?:gpt|claude|gemini)|release notes|api updates|meet the new |pricing|our new blog|announcing (?:a partnership|our))", re.I)
 
 
@@ -248,7 +248,8 @@ def repository_publications(repository, branch, directory, publisher):
         if not title:
             return None
         original = re.split(r"^## (?:Manuscript files|License|Citation|How to check|Build)", raw, 1, flags=re.M | re.I)[0]
-        title = plain(title[1])
+        heading = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"", title[1])
+        title = plain(heading)
         evidence = plain(original)[:4600]
         if not RESULT.search(title + " " + evidence) or SENSITIVE.search(title + " " + evidence):
             return None
@@ -271,7 +272,7 @@ def repository_publications(repository, branch, directory, publisher):
     changed = [
         path for path, sha in folders(latest).items()
         if baseline.get(path) != sha and re.fullmatch(r"[A-Za-z0-9_/-]+", path)
-        and not re.search(r"integer[_-]factor|discrete[_-]log", path, re.I)
+        and not re.search(r"integer[_-]factor|(?:^|[/_-])factoring(?:[_-]|$)|discrete[_-]log", path, re.I)
     ][:16]
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as workers:
         return [item for item in workers.map(publication, changed) if item]
