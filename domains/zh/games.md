@@ -2,7 +2,7 @@
 
 # 博弈：AI 解决的问题
 
-共 26 条 · [← 返回 README](../../README.md)
+共 27 条 · [← 返回 README](../../README.md)
 
 #### 1959｜程序能不能通过自我对弈，学得比编写它的人下得更好？
 
@@ -165,4 +165,12 @@ Meta 的 Cicero 在线上《外交》比赛中用自然语言与人谈判，得�
 DeepNash 在 Gravon 平台上排名历史前三，胜率约 84%。
 
 *DeepNash*　来源：[Science 2022](https://doi.org/10.1126/science.add4679) (论文)
+
+#### 2026-11-25｜是否存在一个精确的多项式时间算法，用于求解双矩阵博弈中的1/5近似纳什均衡？
+
+Google Research：该研究提出了一种确定性算法MaximinKiteNE，能够在多项式时间内为任意双矩阵博弈输出一个混合策略，其单方面后悔值不超过1/5，从而首次在理论层面实现了对纳什均衡的精确多项式时间近似，突破了此前1/3的边界。
+
+> **边界：** 该结果仅适用于具有有理支付矩阵的双矩阵博弈，且策略为有理数形式，其编码长度为多项式级别。算法在一般博弈中的实际效率和扩展性仍需进一步验证。
+
+*Cogentic*　来源：[Google Research (2026-11-25)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/bimatrix_nash_equilibrium/README.md) (官方)
 

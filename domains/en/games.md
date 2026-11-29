@@ -2,7 +2,7 @@
 
 # Games: problems AI has solved
 
-26 entries · [← Back to README](../../README.md)
+27 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can a program learn, by playing itself, to play better than the person who wrote it?
 
@@ -165,4 +165,12 @@ Meta's Cicero negotiated in natural language in online Diplomacy, scoring more t
 DeepNash reached an all-time top-3 ranking on the Gravon platform with about an 84% win rate.
 
 *DeepNash*　Sources：[Science 2022](https://doi.org/10.1126/science.add4679) (Paper)
+
+#### 2026-11-25｜Does there exist an exact polynomial-time algorithm for computing a 1/5-approximate Nash equilibrium in bimatrix games?
+
+Google Research reports: The research presents a deterministic algorithm, MaximinKiteNE, that computes a mixed strategy profile with unilateral regret at most 1/5 in polynomial time for any bimatrix game. This establishes the first exact polynomial-time approximation at r = 1/5, improving upon previous bounds of 1/3 + δ and ~0.30954 + δ.
+
+> **Limits：** The result applies only to bimatrix games with rational payoff matrices and rational strategies of polynomial binary encoding length. The practical efficiency and generalizability to broader classes of games remain to be verified.
+
+*Cogentic*　Sources：[Google Research (2026-11-25)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/bimatrix_nash_equilibrium/README.md) (Official)
 

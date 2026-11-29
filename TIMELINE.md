@@ -4,7 +4,7 @@
 
 按时间顺序收录 AI 实际解决或推进了的具体问题。主角是问题，不是模型。
 
-共 245 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
+共 246 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1759,6 +1759,14 @@ OpenAI 公开预印本，称给出了线性规划的确定性算法，算术步�
 > **边界：** 预印本主张覆盖实数系数，公开 Lean 证明的范围是有理数输入。两个范围应分别核验。
 
 *算法与软件 · OpenAI research model*　来源：[OpenAI paper and formalization scope](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md) (论文) · [OpenAI November release notes](https://github.com/openai/math/blob/main/history.md) (官方)
+
+#### 2026-11-25｜是否存在一个精确的多项式时间算法，用于求解双矩阵博弈中的1/5近似纳什均衡？
+
+Google Research：该研究提出了一种确定性算法MaximinKiteNE，能够在多项式时间内为任意双矩阵博弈输出一个混合策略，其单方面后悔值不超过1/5，从而首次在理论层面实现了对纳什均衡的精确多项式时间近似，突破了此前1/3的边界。
+
+> **边界：** 该结果仅适用于具有有理支付矩阵的双矩阵博弈，且策略为有理数形式，其编码长度为多项式级别。算法在一般博弈中的实际效率和扩展性仍需进一步验证。
+
+*博弈 · Cogentic*　来源：[Google Research (2026-11-25)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/bimatrix_nash_equilibrium/README.md) (官方)
 
 #### 2026-11-25｜只看逐条删边后的图，能否重建一个边数与顶点数成线性关系的图？
 

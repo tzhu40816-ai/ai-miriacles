@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-245 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+246 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1759,6 +1759,14 @@ OpenAI released a preprint claiming a deterministic linear-programming algorithm
 > **Limits：** The manuscript claims a result for real coefficients. The public Lean proof covers rational input, and the two scopes warrant separate verification.
 
 *Algorithms & software · OpenAI research model*　Sources：[OpenAI paper and formalization scope](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md) (Paper) · [OpenAI November release notes](https://github.com/openai/math/blob/main/history.md) (Official)
+
+#### 2026-11-25｜Does there exist an exact polynomial-time algorithm for computing a 1/5-approximate Nash equilibrium in bimatrix games?
+
+Google Research reports: The research presents a deterministic algorithm, MaximinKiteNE, that computes a mixed strategy profile with unilateral regret at most 1/5 in polynomial time for any bimatrix game. This establishes the first exact polynomial-time approximation at r = 1/5, improving upon previous bounds of 1/3 + δ and ~0.30954 + δ.
+
+> **Limits：** The result applies only to bimatrix games with rational payoff matrices and rational strategies of polynomial binary encoding length. The practical efficiency and generalizability to broader classes of games remain to be verified.
+
+*Games · Cogentic*　Sources：[Google Research (2026-11-25)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/bimatrix_nash_equilibrium/README.md) (Official)
 
 #### 2026-11-25｜Can graphs of linear edge density be reconstructed from all their single-edge deletions?
 
