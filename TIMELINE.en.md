@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-246 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+248 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1751,6 +1751,22 @@ Anthropic and OpenAI released separate VP ≠ VNP proof claims and Lean artifact
 > **Limits：** The result concerns algebraic complexity. The standard P versus NP problem remains open. The external audit covers the stated formal theorems, and broader manuscript claims await expert review.
 
 *Algorithms & software · Anthropic research Claude / OpenAI research model*　Sources：[Anthropic manuscript and Lean](https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md) (Paper) · [OpenAI manuscript and Lean](https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/README.md) (Paper) · [OpenAI’s expanded November 24 result](https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/README.md) (Paper) · [Carlos Toledo’s public verification audit](https://carlostoledo.co/vp-vnp/) (Reference)
+
+#### 2026-11-24｜Does an exponential bound exist for sunflower structures?
+
+OpenAI reports: OpenAI proved the fixed-petal sunflower conjecture on November 24, 2026: for every r ≥ 3, more than B_r^k distinct sets of size at most k force r sets with pairwise identical intersections. The bound is independent of the ground set, and log B_r = O((log r)^4 (log log(2r))^{5/2}). The proof leverages geometric properties of the asymptotic spectrum of tensors.
+
+> **Limits：** The result applies only to fixed-petal sunflower structures with r ≥ 3, and the bound is asymptotic—no explicit constants for all r are provided.
+
+*Algorithms & software · OpenAI*　Sources：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/An-exponential-bound-for-sunflowers-November-24-2026/README.md) (Official)
+
+#### 2026-11-24｜Does Euclidean geometry exist in the asymptotic spectrum of tensors?
+
+OpenAI reports: Over any field, a cost assignment is defined for tensors with indices in a real Hilbert space. The cost of sharing one bit between two sites equals their Euclidean distance. For a finite set of sites, the cost of sharing one bit is the normalized mean width of their convex hull, such that a segment has length 1. For three sites, this cost is half the perimeter of the triangle. This geometry provides a framework for comparing a tensor with the networks that produce it.
+
+> **Limits：** This result is based on theoretical construction and has not been verified in actual tensor networks. The geometric interpretation relies on a specific asymptotic spectrum definition and is not proven to hold universally across all tensor classes.
+
+*Mathematics · OpenAI*　Sources：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/README.md) (Official)
 
 #### 2026-11-24｜Can general linear programs be solved in strongly polynomial time? (Smale’s ninth problem)
 

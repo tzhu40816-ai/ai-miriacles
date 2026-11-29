@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 75 条 · [← 返回 README](../../README.md)
+共 76 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -551,6 +551,14 @@ Levent Alpöge 和 Tristan Buckmaster 发布预印本与 Lean 代码，称在人
 > **边界：** 截至 11 月 27 日，克雷数学研究所把经典黎曼猜想列为 Active。独立机器核验、可供同行通读的证明写作及克雷奖审查处于各自的阶段。广义结论覆盖狄利克雷 L 函数。 11 月 25 日，Luke Sernau 等人与 Claude 发布了约 7.6 万行的精简 Lean 版本，保持五条定理的表述一致。11 月 26 日，Michael Rubinstein 公布独立复核通过。 11 月 28 日，Hexagon 公开了Jiewen Wang提交的自然语言重构稿，尝试从精简 Lean 版本整理数学论证。作者说明证明部分仍待完整人工审读。
 
 *Claude + Levent Alpöge*　来源：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (官方) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (资料) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (资料) · [Lean FRO / Mathlib joint statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) (官方) · [MIT verification records](https://math.mit.edu/~drew/grh/) (资料) · [University of Waterloo independent checks](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) (资料) · [November 25 shortened Lean proof](https://github.com/lsernau/grh-lean) (官方) · [Independent checks of the compact proof](https://mrubinst.github.io/grh-lean-compact-check/) (资料) · [November 28 natural-language reconstruction draft](https://hexagonmath.org/2611.01238v1) (论文)
+
+#### 2026-11-24｜在张量渐近谱中是否存在欧几里得几何结构？
+
+OpenAI：在任意域上，研究提出了一种将张量索引置于实希尔伯特空间中的成本分配机制，其中共享的比特成本等于两个站点之间的欧几里得距离。对于有限站点集合，共享一个比特的成本被定义为凸包的平均宽度，归一化后使得线段长度为1。对于三个点，该成本等于其三角形半周长。这一几何结构为张量与生成其的网络之间的比较提供了框架。
+
+> **边界：** 该结果基于理论构造，尚未在实际张量网络中验证，且其几何解释依赖于特定的渐近谱定义，未证明在所有张量类上均成立。
+
+*OpenAI*　来源：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/README.md) (官方)
 
 #### 2026-11-25｜只看逐条删边后的图，能否重建一个边数与顶点数成线性关系的图？
 

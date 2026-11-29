@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-75 entries · [← Back to README](../../README.md)
+76 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -551,6 +551,14 @@ On November 20, Levent Alpöge released a Lean proof developed with Claude. On N
 > **Limits：** As of November 27, the Clay Mathematics Institute lists the classical Riemann Hypothesis as Active. Machine verification, written exposition for specialists, and the Clay prize process are at separate stages. The generalized result covers Dirichlet L-functions. On November 25, Luke Sernau and colleagues released a roughly 76,000-line compact Lean rewrite with Claude, preserving the five theorem statements. On November 26, Michael Rubinstein reported that independent checks passed. On November 28, Hexagon posted Jiewen Wang’s natural-language reconstruction based on the shortened Lean development. The author says the proof section still awaits complete human review.
 
 *Claude + Levent Alpöge*　Sources：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (Official) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (Reference) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (Reference) · [Lean FRO / Mathlib joint statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) (Official) · [MIT verification records](https://math.mit.edu/~drew/grh/) (Reference) · [University of Waterloo independent checks](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) (Reference) · [November 25 shortened Lean proof](https://github.com/lsernau/grh-lean) (Official) · [Independent checks of the compact proof](https://mrubinst.github.io/grh-lean-compact-check/) (Reference) · [November 28 natural-language reconstruction draft](https://hexagonmath.org/2611.01238v1) (Paper)
+
+#### 2026-11-24｜Does Euclidean geometry exist in the asymptotic spectrum of tensors?
+
+OpenAI reports: Over any field, a cost assignment is defined for tensors with indices in a real Hilbert space. The cost of sharing one bit between two sites equals their Euclidean distance. For a finite set of sites, the cost of sharing one bit is the normalized mean width of their convex hull, such that a segment has length 1. For three sites, this cost is half the perimeter of the triangle. This geometry provides a framework for comparing a tensor with the networks that produce it.
+
+> **Limits：** This result is based on theoretical construction and has not been verified in actual tensor networks. The geometric interpretation relies on a specific asymptotic spectrum definition and is not proven to hold universally across all tensor classes.
+
+*OpenAI*　Sources：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/README.md) (Official)
 
 #### 2026-11-25｜Can graphs of linear edge density be reconstructed from all their single-edge deletions?
 

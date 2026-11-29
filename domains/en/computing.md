@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-25 entries · [← Back to README](../../README.md)
+26 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -183,6 +183,14 @@ Anthropic and OpenAI released separate VP ≠ VNP proof claims and Lean artifact
 > **Limits：** The result concerns algebraic complexity. The standard P versus NP problem remains open. The external audit covers the stated formal theorems, and broader manuscript claims await expert review.
 
 *Anthropic research Claude / OpenAI research model*　Sources：[Anthropic manuscript and Lean](https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md) (Paper) · [OpenAI manuscript and Lean](https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/README.md) (Paper) · [OpenAI’s expanded November 24 result](https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/README.md) (Paper) · [Carlos Toledo’s public verification audit](https://carlostoledo.co/vp-vnp/) (Reference)
+
+#### 2026-11-24｜Does an exponential bound exist for sunflower structures?
+
+OpenAI reports: OpenAI proved the fixed-petal sunflower conjecture on November 24, 2026: for every r ≥ 3, more than B_r^k distinct sets of size at most k force r sets with pairwise identical intersections. The bound is independent of the ground set, and log B_r = O((log r)^4 (log log(2r))^{5/2}). The proof leverages geometric properties of the asymptotic spectrum of tensors.
+
+> **Limits：** The result applies only to fixed-petal sunflower structures with r ≥ 3, and the bound is asymptotic—no explicit constants for all r are provided.
+
+*OpenAI*　Sources：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/An-exponential-bound-for-sunflowers-November-24-2026/README.md) (Official)
 
 #### 2026-11-24｜Can general linear programs be solved in strongly polynomial time? (Smale’s ninth problem)
 

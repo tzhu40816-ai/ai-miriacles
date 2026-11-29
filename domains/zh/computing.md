@@ -2,7 +2,7 @@
 
 # 算法与软件：AI 解决的问题
 
-共 25 条 · [← 返回 README](../../README.md)
+共 26 条 · [← 返回 README](../../README.md)
 
 #### 1959｜能不能写出一个与具体领域无关、通用的解题程序？
 
@@ -183,6 +183,14 @@ Anthropic 与 OpenAI 分别公开了 VP ≠ VNP 的证明主张和 Lean 材料�
 > **边界：** VP 与 VNP 属于代数复杂性理论，通常的 P 与 NP 问题仍开放。外部复核覆盖公开的形式化定理，论文的更广范围仍待专家审读。
 
 *Anthropic research Claude / OpenAI research model*　来源：[Anthropic manuscript and Lean](https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md) (论文) · [OpenAI manuscript and Lean](https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/README.md) (论文) · [OpenAI’s expanded November 24 result](https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/README.md) (论文) · [Carlos Toledo’s public verification audit](https://carlostoledo.co/vp-vnp/) (资料)
+
+#### 2026-11-24｜是否存在对sunflower结构的指数界？
+
+OpenAI：OpenAI在2026年11月24日证明了固定花瓣的sunflower猜想，即对于每个r≥3，存在一个指数界，使得超过B_r^k个大小不超过k的集合族中，必然包含r个集合，其两两交集相同。该结果给出了一个与基础集合无关的界，且log B_r = O((log r)^4 (log log(2r))^{5/2})，并基于张量渐近谱的几何性质进行证明。
+
+> **边界：** 该结果仅针对固定花瓣数r≥3的sunflower结构，且界是渐近的，未给出具体构造或对所有r的显式常数。
+
+*OpenAI*　来源：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/An-exponential-bound-for-sunflowers-November-24-2026/README.md) (官方)
 
 #### 2026-11-24｜线性规划能否用强多项式时间求解？（斯梅尔第九问题）
 

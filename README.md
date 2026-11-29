@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [博弈](domains/zh/games.md) · [算法与软件](domains/zh/computing.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Games](domains/en/games.md) · [Algorithms & software](domains/en/computing.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 246 条，覆盖 1956–2026。Currently 246 entries, 1956–2026.
+当前 248 条，覆盖 1956–2026。Currently 248 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,13 +33,13 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 78 |
+| [2026](TIMELINE.md#2026) | 80 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 75 |
+| 数学 / Mathematics | 76 |
 | 博弈 / Games | 27 |
-| 算法与软件 / Algorithms & software | 25 |
+| 算法与软件 / Algorithms & software | 26 |
 | 医学 / Medicine | 23 |
 | 生物 / Biology | 23 |
 | 感知与语言 / Perception & language | 19 |
@@ -56,6 +56,8 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-11-28｜有界 Hirsch 猜想的反例，能降到 14 维吗？
 - 2026-11-25｜是否存在一个精确的多项式时间算法，用于求解双矩阵博弈中的1/5近似纳什均衡？
 - 2026-11-25｜只看逐条删边后的图，能否重建一个边数与顶点数成线性关系的图？
+- 2026-11-24｜是否存在对sunflower结构的指数界？
+- 2026-11-24｜在张量渐近谱中是否存在欧几里得几何结构？
 - 2026-11-24｜线性规划能否用强多项式时间求解？（斯梅尔第九问题）
 - 2026-11-23｜多项式族的验证与计算，是否需要不同规模的算术电路？（VP 与 VNP）
 - 2026-11-20｜没有外力时，三维 Navier–Stokes 方程的光滑流动也会在有限时间出现奇点吗？（证明主张）
@@ -63,8 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-11-17｜在弱耦合的量子理论中，与黑洞形成对应的相变仍是突变吗？
 - 2026-11-17｜忽略黑洞自旋时，模自举法能把最轻态的上界压到多低？
 - 2026-11-11｜随机散落在平面上的两组点，能否在两个坐标方向同时配得足够近？（Talagrand 匹配猜想）
-- 2026-11-06｜量子算法的判断结果，在大多数输入上能由经典算法高效逼近吗？（Aaronson–Ambainis 猜想）
-- 2026-10-27｜抗体片段的结合能力、稳定性与聚集问题，能不能一起改进？
 
 ## 仓库结构 / Structure
 

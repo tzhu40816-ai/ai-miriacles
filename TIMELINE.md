@@ -4,7 +4,7 @@
 
 按时间顺序收录 AI 实际解决或推进了的具体问题。主角是问题，不是模型。
 
-共 246 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
+共 248 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1751,6 +1751,22 @@ Anthropic 与 OpenAI 分别公开了 VP ≠ VNP 的证明主张和 Lean 材料�
 > **边界：** VP 与 VNP 属于代数复杂性理论，通常的 P 与 NP 问题仍开放。外部复核覆盖公开的形式化定理，论文的更广范围仍待专家审读。
 
 *算法与软件 · Anthropic research Claude / OpenAI research model*　来源：[Anthropic manuscript and Lean](https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md) (论文) · [OpenAI manuscript and Lean](https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/README.md) (论文) · [OpenAI’s expanded November 24 result](https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/README.md) (论文) · [Carlos Toledo’s public verification audit](https://carlostoledo.co/vp-vnp/) (资料)
+
+#### 2026-11-24｜是否存在对sunflower结构的指数界？
+
+OpenAI：OpenAI在2026年11月24日证明了固定花瓣的sunflower猜想，即对于每个r≥3，存在一个指数界，使得超过B_r^k个大小不超过k的集合族中，必然包含r个集合，其两两交集相同。该结果给出了一个与基础集合无关的界，且log B_r = O((log r)^4 (log log(2r))^{5/2})，并基于张量渐近谱的几何性质进行证明。
+
+> **边界：** 该结果仅针对固定花瓣数r≥3的sunflower结构，且界是渐近的，未给出具体构造或对所有r的显式常数。
+
+*算法与软件 · OpenAI*　来源：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/An-exponential-bound-for-sunflowers-November-24-2026/README.md) (官方)
+
+#### 2026-11-24｜在张量渐近谱中是否存在欧几里得几何结构？
+
+OpenAI：在任意域上，研究提出了一种将张量索引置于实希尔伯特空间中的成本分配机制，其中共享的比特成本等于两个站点之间的欧几里得距离。对于有限站点集合，共享一个比特的成本被定义为凸包的平均宽度，归一化后使得线段长度为1。对于三个点，该成本等于其三角形半周长。这一几何结构为张量与生成其的网络之间的比较提供了框架。
+
+> **边界：** 该结果基于理论构造，尚未在实际张量网络中验证，且其几何解释依赖于特定的渐近谱定义，未证明在所有张量类上均成立。
+
+*数学 · OpenAI*　来源：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/README.md) (官方)
 
 #### 2026-11-24｜线性规划能否用强多项式时间求解？（斯梅尔第九问题）
 
