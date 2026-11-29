@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 74 条 · [← 返回 README](../../README.md)
+共 75 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -548,9 +548,9 @@ Levent Alpöge 和 Tristan Buckmaster 发布预印本与 Lean 代码，称在人
 
 11 月 20 日，Levent Alpöge 公开了与 Claude 合作完成的 Lean 证明。11 月 21 日，Lean FRO 与 Mathlib Initiative 联合确认经典黎曼猜想的正式命题和证明通过核验。MIT 与滑铁卢大学研究者也公布了针对经典猜想和狄利克雷 L 函数广义版本的独立机器检查结果。
 
-> **边界：** 截至 11 月 27 日，克雷数学研究所把经典黎曼猜想列为 Active。独立机器核验、可供同行通读的证明写作及克雷奖审查处于各自的阶段。广义结论覆盖狄利克雷 L 函数。 11 月 25 日，Luke Sernau 等人与 Claude 发布了约 7.6 万行的精简 Lean 版本，保持五条定理的表述一致。11 月 26 日，Michael Rubinstein 公布独立复核通过。
+> **边界：** 截至 11 月 27 日，克雷数学研究所把经典黎曼猜想列为 Active。独立机器核验、可供同行通读的证明写作及克雷奖审查处于各自的阶段。广义结论覆盖狄利克雷 L 函数。 11 月 25 日，Luke Sernau 等人与 Claude 发布了约 7.6 万行的精简 Lean 版本，保持五条定理的表述一致。11 月 26 日，Michael Rubinstein 公布独立复核通过。 11 月 28 日，Hexagon 公开了Jiewen Wang提交的自然语言重构稿，尝试从精简 Lean 版本整理数学论证。作者说明证明部分仍待完整人工审读。
 
-*Claude + Levent Alpöge*　来源：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (官方) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (资料) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (资料) · [Lean FRO / Mathlib joint statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) (官方) · [MIT verification records](https://math.mit.edu/~drew/grh/) (资料) · [University of Waterloo independent checks](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) (资料) · [November 25 shortened Lean proof](https://github.com/lsernau/grh-lean) (官方) · [Independent checks of the compact proof](https://mrubinst.github.io/grh-lean-compact-check/) (资料)
+*Claude + Levent Alpöge*　来源：[Levent Alpöge’s announcement and Lean archive links](https://alpo.ge/remark.pdf) (官方) · [Independent Lean verification effort](https://github.com/SINF-KEN/rh-lean-check) (资料) · [Clay Mathematics Institute](https://www.claymath.org/millennium/Riemann-Hypothesis/) (资料) · [Lean FRO / Mathlib joint statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) (官方) · [MIT verification records](https://math.mit.edu/~drew/grh/) (资料) · [University of Waterloo independent checks](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) (资料) · [November 25 shortened Lean proof](https://github.com/lsernau/grh-lean) (官方) · [Independent checks of the compact proof](https://mrubinst.github.io/grh-lean-compact-check/) (资料) · [November 28 natural-language reconstruction draft](https://hexagonmath.org/2611.01238v1) (论文)
 
 #### 2026-11-25｜只看逐条删边后的图，能否重建一个边数与顶点数成线性关系的图？
 
@@ -559,4 +559,12 @@ Google Research 发布一篇由 Gemini 4 驱动的 Cogentic 生成的论文，�
 > **边界：** 主张覆盖达到给定密度的简单图，低于该密度的图仍涉及原猜想。作者称 Lean 形式化已完成，并将在后续发布。
 
 *Google Research Cogentic + Gemini 4*　来源：[Google Research manuscript and AI disclosure](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/edge_reconstruction/README.md) (论文)
+
+#### 2026-11-28｜有界 Hirsch 猜想的反例，能降到 14 维吗？
+
+Valen Venkatesh 的 AI 辅助工作报告构造了一个 14 维有界简单多面体，有 28 个面，沿棱走的图直径为 15，高于 Hirsch 上界 14。论文公开了计算证书，并报告由 Lean 核验该反例的图直径。
+
+> **边界：** Santos 已在 2010 年反驳有界 Hirsch 猜想。此次推进的是反例的维数，论文仍是预印本。
+
+*Claude Fable 5.2 + GPT-6.2 Astra*　来源：[Venkatesh’s preprint and verification scope](https://hexagonmath.org/pdf/2611.01335v1) (论文)
 

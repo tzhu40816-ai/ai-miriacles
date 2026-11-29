@@ -7,6 +7,7 @@ import datetime as dt
 import hashlib
 import html
 import json
+import os
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -23,6 +24,7 @@ FEEDS = {
     "https://openai.com/news/rss.xml": "OpenAI",
     "https://deepmind.google/blog/rss.xml": "Google DeepMind",
     "https://leanprover-community.github.io/blog/rss.xml": "Lean community",
+    "https://hexagonmath.org/rss/math": "Hexagon",
 }
 RESEARCH_REPOSITORIES = (
     ("openai/math", "main", "preprints", "OpenAI"),
@@ -41,6 +43,7 @@ HOSTS = {
     "www.anthropic.com", "anthropic.com", "leanprover-community.github.io",
     "arxiv.org", "export.arxiv.org", "www.claymath.org", "claymath.org",
     "api.github.com", "github.com",
+    "hexagonmath.org",
 }
 DOMAINS = {"math", "physics", "chemistry", "materials", "astronomy", "earth", "computing", "games", "robotics", "language", "other"}
 AI = re.compile(r"\b(AI|LLMs?|machine learning|neural network|Claude|Gemini|Codex|GPT|Alpha[A-Z]\w+)\b", re.I)
@@ -64,9 +67,19 @@ class SourceRedirect(HTTPRedirectHandler):
 
 
 def fetch(url, timeout=14):
-    request = Request(start_url(url), headers={"User-Agent": "AI-Miracles-research/1.0 (github.com/tzhu40816-ai/ai-miriacles)"})
-    with build_opener(SourceRedirect()).open(request, timeout=timeout) as response:
-        return response.read(2_500_000).decode("utf-8", errors="replace")
+    url = start_url(url)
+    token = os.environ.get("RESEARCH_GITHUB_TOKEN") if urlsplit(url).hostname == "api.github.com" else None
+    opener = build_opener(SourceRedirect())
+    for credential in (token, None) if token else (None,):
+        request = Request(url, headers={"User-Agent": "AI-Miracles-research/1.0 (github.com/tzhu40816-ai/ai-miriacles)"})
+        if credential:
+            request.add_unredirected_header("Authorization", f"Bearer {credential}")
+        try:
+            with opener.open(request, timeout=timeout) as response:
+                return response.read(2_500_000).decode("utf-8", errors="replace")
+        except HTTPError as error:
+            if not credential or error.code not in {401, 403, 404, 429}:
+                raise
 
 
 def plain(value):
@@ -224,6 +237,10 @@ def repository_publications(repository, branch, directory, publisher):
             if info.get("encoding") != "base64":
                 return None
             raw = base64.b64decode(info["content"]).decode("utf-8")
+        except HTTPError as error:
+            if error.code == 404:
+                return None
+            raise
         except (URLError, OSError, ValueError, KeyError):
             return None
         title = re.search(r"^#\s+([^\r\n]+)", raw, re.M)
@@ -259,7 +276,7 @@ def repository_publications(repository, branch, directory, publisher):
         return [item for item in workers.map(publication, changed) if item]
 
 
-def collect(events, seen):
+def collect(events, seen, check_sources=False):
     query = urlencode({
         "search_query": '(cat:math.* OR cat:quant-ph OR cat:cs.DS OR cat:cs.CC OR cat:cond-mat.mtrl-sci) AND (abs:"AI-assisted" OR abs:"Claude" OR abs:"GPT-6" OR abs:"Gemini")',
         "sortBy": "submittedDate", "sortOrder": "descending", "max_results": "12",
@@ -285,6 +302,7 @@ def collect(events, seen):
         raise RuntimeError("None of the research sources responded")
     already_used = {link["url"].split("?")[0].rstrip("/") for event in events for link in event["links"]}
     direct = []
+    unavailable = []
     for registry in RESEARCH_REPOSITORIES:
         try:
             publications = repository_publications(*registry)
@@ -292,13 +310,19 @@ def collect(events, seen):
             print(f"{registry[0]}: {len(publications)} releases; {len(available)} unseen")
             direct.extend(sorted(available, key=lambda item: item["date"], reverse=True)[:3])
         except (URLError, OSError, ValueError, TypeError, KeyError) as exc:
-            print(f"{registry[0]} unavailable: {type(exc).__name__}", file=sys.stderr)
+            unavailable.append(registry[0])
+            reason = f"HTTP {exc.code}" if isinstance(exc, HTTPError) else type(exc).__name__
+            print(f"{registry[0]} unavailable: {reason}", file=sys.stderr)
     shortlisted = [
         item for item in items.values()
         if item["url"].rstrip("/") not in already_used and
         (item.get("related_id") or item["publisher"] in {"Anthropic", "Lean community"} or
          (AI.search(item["title"] + " " + item["text"]) and RESULT.search(item["title"] + " " + item["text"])))
     ][:40]
+    # Hexagon exposes AI provenance on the manuscript page, outside its RSS excerpt.
+    shortlisted += [item for item in items.values()
+                    if item["publisher"] == "Hexagon" and item["url"].rstrip("/") not in already_used
+                    and item not in shortlisted and RESULT.search(item["title"])][:8]
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as workers:
         futures = [workers.submit(article, item) for item in shortlisted]
         checked = []
@@ -311,7 +335,10 @@ def collect(events, seen):
                 continue
     direct.sort(key=lambda item: item["date"], reverse=True)
     checked.sort(key=lambda item: (item["date"], item["url"]), reverse=True)
-    return (direct[:6] + checked[:max(2, 8 - len(direct))])[:8]
+    accepted = (direct[:6] + checked[:max(2, 8 - len(direct))])[:8]
+    if unavailable and (check_sources or not accepted):
+        raise RuntimeError("Incomplete repository coverage: " + ", ".join(unavailable))
+    return accepted
 
 
 PROMPT = """You are editing a fact-checked bilingual timeline of concrete, original AI accomplishments.
@@ -470,12 +497,13 @@ def main():
     parser.add_argument("--state", type=Path, required=True)
     parser.add_argument("--candidates", type=Path, required=True)
     parser.add_argument("--endpoint", default="http://127.0.0.1:8484")
+    parser.add_argument("--check-sources", action="store_true")
     args = parser.parse_args()
     old = EVENTS.read_text(encoding="utf-8")
     events = json.loads(old)
     seen = json.loads(args.state.read_text()) if args.state.exists() else []
     if args.mode == "collect":
-        candidates = collect(events, set(seen))
+        candidates = collect(events, set(seen), check_sources=args.check_sources)
         args.candidates.write_text(json.dumps(candidates, ensure_ascii=False), encoding="utf-8")
         print(f"candidates={len(candidates)}")
         return

@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [博弈](domains/zh/games.md) · [算法与软件](domains/zh/computing.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Games](domains/en/games.md) · [Algorithms & software](domains/en/computing.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 244 条，覆盖 1956–2026。Currently 244 entries, 1956–2026.
+当前 245 条，覆盖 1956–2026。Currently 245 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,11 +33,11 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 76 |
+| [2026](TIMELINE.md#2026) | 77 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 74 |
+| 数学 / Mathematics | 75 |
 | 博弈 / Games | 26 |
 | 算法与软件 / Algorithms & software | 25 |
 | 医学 / Medicine | 23 |
@@ -53,6 +53,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 ## 最近新增 / Most recent
 
+- 2026-11-28｜有界 Hirsch 猜想的反例，能降到 14 维吗？
 - 2026-11-25｜只看逐条删边后的图，能否重建一个边数与顶点数成线性关系的图？
 - 2026-11-24｜线性规划能否用强多项式时间求解？（斯梅尔第九问题）
 - 2026-11-23｜多项式族的验证与计算，是否需要不同规模的算术电路？（VP 与 VNP）
@@ -64,7 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-11-06｜量子算法的判断结果，在大多数输入上能由经典算法高效逼近吗？（Aaronson–Ambainis 猜想）
 - 2026-10-27｜抗体片段的结合能力、稳定性与聚集问题，能不能一起改进？
 - 2026-10-27｜CAR-T 的调控元件能不能缩短，同时保持或改善实验表现？
-- 2026-10-27｜针对过敏反应的 IgE，能否找到结合或促使其脱离细胞的候选分子？
 
 ## 仓库结构 / Structure
 

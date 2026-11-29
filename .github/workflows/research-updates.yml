@@ -9,6 +9,10 @@ on:
         description: Publish validated findings to main (off for a preview).
         type: boolean
         default: false
+      collect_only:
+        description: Check source access without inference or publishing.
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -42,8 +46,14 @@ jobs:
         id: collect
         env:
           PREVIEW: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish }}
+          COLLECT_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.collect_only }}
+          RESEARCH_GITHUB_TOKEN: ${{ github.token }}
         run: |
           mkdir -p "$RUNNER_TEMP/ai-miracles-research"
+          if [[ "$COLLECT_ONLY" == true ]]; then
+            python3 scripts/research-updates.py collect --check-sources --state "$RUNNER_TEMP/ai-miracles-research/seen.json" --candidates "$RUNNER_TEMP/candidates.json"
+            exit 0
+          fi
           python3 scripts/research-updates.py collect --state "$RUNNER_TEMP/ai-miracles-research/seen.json" --candidates "$RUNNER_TEMP/candidates.json"
           if [[ "$PREVIEW" == true ]] || python3 -c 'import json,sys; sys.exit(not json.load(open(sys.argv[1])))' "$RUNNER_TEMP/candidates.json"; then
             echo 'need_model=true' >> "$GITHUB_OUTPUT"
@@ -78,6 +88,7 @@ jobs:
           exit 1
       - name: Update and validate proposed catalog
         id: validate
+        if: github.event_name != 'workflow_dispatch' || !inputs.collect_only
         run: |
           python3 scripts/research-updates.py apply --state "$RUNNER_TEMP/ai-miracles-research/seen.json" --candidates "$RUNNER_TEMP/candidates.json"
           node scripts/validate.mjs
@@ -89,7 +100,7 @@ jobs:
             echo 'No publishable catalog changes were found.' >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Verify preview inference
-        if: github.event_name == 'workflow_dispatch' && !inputs.publish
+        if: github.event_name == 'workflow_dispatch' && !inputs.publish && !inputs.collect_only
         run: |
           curl --fail --silent --show-error --max-time 40 -H 'Content-Type: application/json' \
             -d '{"model":"research-editor","messages":[{"role":"user","content":"Reply with OK."}],"max_tokens":12}' \
