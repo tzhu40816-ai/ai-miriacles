@@ -558,7 +558,9 @@ def main():
         print(f"candidates={len(candidates)}")
         return
     changed = update_clay(events)
-    for candidate in json.loads(args.candidates.read_text(encoding="utf-8")):
+    candidates = json.loads(args.candidates.read_text(encoding="utf-8"))
+    reviewed = 0
+    for candidate in candidates:
         related = candidate_matches(candidate, events)
         excerpts = evidence_excerpts(candidate)
         if excerpts:
@@ -575,6 +577,9 @@ def main():
             changed.append(identifier)
         if not disposition.startswith("retry:"):
             seen.append(fingerprint(candidate))
+            reviewed += 1
+    if candidates and not reviewed and not changed:
+        raise RuntimeError("No candidate completed review; leave the schedule window open for a retry")
     if changed:
         save_catalog(old, events)
     args.state.parent.mkdir(parents=True, exist_ok=True)
