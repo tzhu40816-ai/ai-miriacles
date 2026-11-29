@@ -248,7 +248,7 @@ def repository_publications(repository, branch, directory, publisher):
         if not title:
             return None
         original = re.split(r"^## (?:Manuscript files|License|Citation|How to check|Build)", raw, 1, flags=re.M | re.I)[0]
-        heading = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"", title[1])
+        heading = re.sub(r"\[([^]]+)\]\([^)]+\)", lambda match: match[1], title[1])
         title = plain(heading)
         evidence = plain(original)[:4600]
         if not RESULT.search(title + " " + evidence) or SENSITIVE.search(title + " " + evidence):
