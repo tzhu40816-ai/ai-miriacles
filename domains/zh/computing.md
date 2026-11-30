@@ -2,7 +2,7 @@
 
 # 算法与软件：AI 解决的问题
 
-共 28 条 · [← 返回 README](../../README.md)
+共 29 条 · [← 返回 README](../../README.md)
 
 #### 1959｜能不能写出一个与具体领域无关、通用的解题程序？
 
@@ -199,6 +199,14 @@ OpenAI：对于足够大的面数 $n$，存在一个具有恰好 $n$ 个面的�
 > **边界：** 该结果基于特定构造的多面体，其维度和面数关系未被进一步优化，且未提供对所有维度下均成立的通用上界。形式化证明在特定设定下成立，但未涵盖所有可能的多面体结构或边界条件。
 
 *OpenAI*　来源：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/README.md) (官方)
+
+#### 2026-11-24｜整数乘法在磁带上对数指数是否可以达到 (1+log n)^{1/2+o(1)}？
+
+OpenAI：OpenAI 证明了一个确定性多磁带图灵机在最坏情况下，对两个 n 位整数进行完整乘法运算的时间为 n(1+log n)^{1/2+o(1)}，且仅访问 O(n) 个磁带单元。该结果同时为整数除法和平方根运算提供了匹配的指数界。
+
+> **边界：** 该结果基于特定的计算模型（多磁带图灵机），其时间复杂度是渐近的，未提供具体常数。下界依赖于弱 ETH 假设，且上界通过有限傅里叶变换的短变换构造得出，尚未在所有输入上被验证。
+
+*OpenAI*　来源：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/README.md) (官方)
 
 #### 2026-11-24｜线性规划能否用强多项式时间求解？（斯梅尔第九问题）
 

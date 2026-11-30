@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-253 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+254 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1783,6 +1783,14 @@ OpenAI reports: For a finite abelian group of order N, the minimum number of bin
 > **Limits：** The result depends on domain conditions: the field must contain a primitive root of unity of order equal to the group exponent, and N must be invertible in the field. The bound is asymptotic and does not provide explicit constants. The result has not been verified for all finite abelian groups.
 
 *Mathematics · OpenAI*　Sources：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/README.md) (Official)
+
+#### 2026-11-24｜Can the logarithmic exponent of integer multiplication on tapes reach (1+log n)^{1/2+o(1)}?
+
+OpenAI reports: OpenAI proves that a deterministic multitape Turing machine computes the full product of two n-bit integers in worst-case time n(1+log n)^{1/2+o(1)} and visits O(n) tape cells. This result also yields matching exponents for exact division and integer square root.
+
+> **Limits：** The result is within a specific computational model (multitape Turing machine), and the time complexity is asymptotic without explicit constants. The upper bound relies on short transforms from finite Fourier transforms and is conditional on the Weak ETH hypothesis. The lower bound under Weak ETH is also conditional and not universally verified across all inputs.
+
+*Algorithms & software · OpenAI*　Sources：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/README.md) (Official)
 
 #### 2026-11-24｜Can general linear programs be solved in strongly polynomial time? (Smale’s ninth problem)
 

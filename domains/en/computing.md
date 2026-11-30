@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-28 entries · [← Back to README](../../README.md)
+29 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -199,6 +199,14 @@ OpenAI reports: For every sufficiently large facet count $n$, there exists a bou
 > **Limits：** The result is specific to a constructed class of polytopes and does not establish a universal upper bound across all dimensions. The formal proof is valid under the given constraints but does not cover all possible polytope configurations or boundary conditions.
 
 *OpenAI*　Sources：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/README.md) (Official)
+
+#### 2026-11-24｜Can the logarithmic exponent of integer multiplication on tapes reach (1+log n)^{1/2+o(1)}?
+
+OpenAI reports: OpenAI proves that a deterministic multitape Turing machine computes the full product of two n-bit integers in worst-case time n(1+log n)^{1/2+o(1)} and visits O(n) tape cells. This result also yields matching exponents for exact division and integer square root.
+
+> **Limits：** The result is within a specific computational model (multitape Turing machine), and the time complexity is asymptotic without explicit constants. The upper bound relies on short transforms from finite Fourier transforms and is conditional on the Weak ETH hypothesis. The lower bound under Weak ETH is also conditional and not universally verified across all inputs.
+
+*OpenAI*　Sources：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/README.md) (Official)
 
 #### 2026-11-24｜Can general linear programs be solved in strongly polynomial time? (Smale’s ninth problem)
 

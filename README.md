@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 253 条，覆盖 1956–2026。Currently 253 entries, 1956–2026.
+当前 254 条，覆盖 1956–2026。Currently 254 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,12 +33,12 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 85 |
+| [2026](TIMELINE.md#2026) | 86 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
 | 数学 / Mathematics | 78 |
-| 算法与软件 / Algorithms & software | 28 |
+| 算法与软件 / Algorithms & software | 29 |
 | 博弈 / Games | 28 |
 | 医学 / Medicine | 23 |
 | 生物 / Biology | 23 |
@@ -63,8 +63,8 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-11-24｜在张量渐近谱中是否存在欧几里得几何结构？
 - 2026-11-24｜是否存在一个有界简单有理多面体，其图直径对阶数呈超多项式增长？
 - 2026-11-24｜有限傅里叶变换的对数指数是否为 O(N(\log N)^{1/2})？
+- 2026-11-24｜整数乘法在磁带上对数指数是否可以达到 (1+log n)^{1/2+o(1)}？
 - 2026-11-24｜线性规划能否用强多项式时间求解？（斯梅尔第九问题）
-- 2026-11-23｜多项式族的验证与计算，是否需要不同规模的算术电路？（VP 与 VNP）
 
 ## 仓库结构 / Structure
 

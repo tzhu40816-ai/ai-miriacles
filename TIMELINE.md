@@ -4,7 +4,7 @@
 
 按时间顺序收录 AI 实际解决或推进了的具体问题。主角是问题，不是模型。
 
-共 253 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
+共 254 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1783,6 +1783,14 @@ OpenAI：对于有限阿贝尔群的阶数为 N，其傅里叶变换所需的最
 > **边界：** 该结果基于特定域条件：域必须包含群阶的本原单位根，且 N 在域中可逆。该界限是渐近的，未给出常数因子的显式值，且未在所有有限群上进行验证。
 
 *数学 · OpenAI*　来源：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/README.md) (官方)
+
+#### 2026-11-24｜整数乘法在磁带上对数指数是否可以达到 (1+log n)^{1/2+o(1)}？
+
+OpenAI：OpenAI 证明了一个确定性多磁带图灵机在最坏情况下，对两个 n 位整数进行完整乘法运算的时间为 n(1+log n)^{1/2+o(1)}，且仅访问 O(n) 个磁带单元。该结果同时为整数除法和平方根运算提供了匹配的指数界。
+
+> **边界：** 该结果基于特定的计算模型（多磁带图灵机），其时间复杂度是渐近的，未提供具体常数。下界依赖于弱 ETH 假设，且上界通过有限傅里叶变换的短变换构造得出，尚未在所有输入上被验证。
+
+*算法与软件 · OpenAI*　来源：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/README.md) (官方)
 
 #### 2026-11-24｜线性规划能否用强多项式时间求解？（斯梅尔第九问题）
 
