@@ -2,7 +2,7 @@
 
 # 博弈：AI 解决的问题
 
-共 27 条 · [← 返回 README](../../README.md)
+共 28 条 · [← 返回 README](../../README.md)
 
 #### 1959｜程序能不能通过自我对弈，学得比编写它的人下得更好？
 
@@ -173,4 +173,12 @@ Google Research：该研究提出了一种确定性算法MaximinKiteNE，能够�
 > **边界：** 该结果仅适用于具有有理支付矩阵的双矩阵博弈，且策略为有理数形式，其编码长度为多项式级别。算法在一般博弈中的实际效率和扩展性仍需进一步验证。
 
 *Cogentic*　来源：[Google Research (2026-11-25)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/bimatrix_nash_equilibrium/README.md) (官方)
+
+#### 2026-11-25｜在固定字典序规则下，虚构博弈收敛速率是否可能慢于 Ω(T^{-1/3})？
+
+Google Research：该研究构造了一类显式有理反对称博弈 A_d，其规模为 N_d = Θ(d²)，在固定字典序规则下，虚构博弈的对偶间隙满足 Gap_{A_d}(x̄_T, ȳ_T) ≥ κ_d T^{-1/(d+1)}，收敛指数 α_d = Θ(N_d^{-1/2})。这表明在维度增长时，收敛速率的指数 α(N) 随着游戏规模 N 的平方根成反比下降，即 α(N) = Θ(N^{-1/2})，从而解决了关于维度依赖性的开放问题。
+
+> **边界：** 该结果仅在固定字典序规则下成立，且依赖于构造的特定博弈结构，未涵盖所有可能的博弈或策略规则。收敛速率的下界是针对特定构造的，不保证对所有零和博弈都成立。
+
+*google-research/google-research*　来源：[Google Research (2026-11-25)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/fictitious_play_convergence/README.md) (官方)
 

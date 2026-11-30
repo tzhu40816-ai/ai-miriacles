@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-26 entries · [← Back to README](../../README.md)
+28 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -192,6 +192,14 @@ OpenAI reports: OpenAI proved the fixed-petal sunflower conjecture on November 2
 
 *OpenAI*　Sources：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/An-exponential-bound-for-sunflowers-November-24-2026/README.md) (Official)
 
+#### 2026-11-24｜Does there exist a bounded simple rational polytope whose graph diameter grows superpolynomially with respect to the number of facets?
+
+OpenAI reports: For every sufficiently large facet count $n$, there exists a bounded simple rational polytope with exactly $n$ facets and subpolynomial dimension whose graph diameter grows faster than every fixed power of $n$. This refutes the polynomial Hirsch conjecture and is formally verified in Lean, showing that even when each step crosses a face of dimension at most $s(n) = n^{o(1)}$, two vertices can remain superpolynomially far apart.
+
+> **Limits：** The result is specific to a constructed class of polytopes and does not establish a universal upper bound across all dimensions. The formal proof is valid under the given constraints but does not cover all possible polytope configurations or boundary conditions.
+
+*OpenAI*　Sources：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/README.md) (Official)
+
 #### 2026-11-24｜Can general linear programs be solved in strongly polynomial time? (Smale’s ninth problem)
 
 OpenAI released a preprint claiming a deterministic linear-programming algorithm whose arithmetic step count is polynomial in the numbers of variables and constraints. It also released a Lean formalization for rational inputs.
@@ -199,4 +207,12 @@ OpenAI released a preprint claiming a deterministic linear-programming algorithm
 > **Limits：** The manuscript claims a result for real coefficients. The public Lean proof covers rational input, and the two scopes warrant separate verification.
 
 *OpenAI research model*　Sources：[OpenAI paper and formalization scope](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md) (Paper) · [OpenAI November release notes](https://github.com/openai/math/blob/main/history.md) (Official)
+
+#### 2026-11-30｜Does every central hyperplane section of a d-dimensional Hanner polytope have at least 3^{d-1} nonempty faces, including the section itself?
+
+Hexagon reports: The study proves that every central hyperplane section of a d-dimensional Hanner polytope contains at least 3^{d-1} nonempty faces, including the section itself. This confirms Kalai's 3^d conjecture for Hanner polytopes. The proof groups faces of the original polytope into triples based on cyclically matched extreme heights, and this grouping is preserved under products and free sums. Criteria for equality are derived in terms of the cutting functional. The bound also holds for projections along a line.
+
+> **Limits：** This result applies only to central hyperplane sections and projections of Hanner polytopes, not to all polytopes or arbitrary cutting directions. The proof relies on constructive height-profile analysis and is formally verified in Lean, but has not undergone peer review.
+
+*Anthropic Claude, OpenAI Codex*　Sources：[Hexagon (2026-11-30)](https://hexagonmath.org/2611.01416v1) (Official)
 

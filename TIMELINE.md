@@ -4,7 +4,7 @@
 
 按时间顺序收录 AI 实际解决或推进了的具体问题。主角是问题，不是模型。
 
-共 248 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
+共 253 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1768,6 +1768,22 @@ OpenAI：在任意域上，研究提出了一种将张量索引置于实希尔�
 
 *数学 · OpenAI*　来源：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/README.md) (官方)
 
+#### 2026-11-24｜是否存在一个有界简单有理多面体，其图直径对阶数呈超多项式增长？
+
+OpenAI：对于足够大的面数 $n$，存在一个具有恰好 $n$ 个面的有界简单有理多面体，其维度为亚多项式，且图直径的增长速度超过任何固定的 $n^k$（$k$ 为常数）。该结果直接否定了多项式 Hirsch 猜想，并通过形式化证明（Lean）验证了在低维面移动下仍存在超多项式距离分离的顶点。
+
+> **边界：** 该结果基于特定构造的多面体，其维度和面数关系未被进一步优化，且未提供对所有维度下均成立的通用上界。形式化证明在特定设定下成立，但未涵盖所有可能的多面体结构或边界条件。
+
+*算法与软件 · OpenAI*　来源：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/README.md) (官方)
+
+#### 2026-11-24｜有限傅里叶变换的对数指数是否为 O(N(\log N)^{1/2})？
+
+OpenAI：对于有限阿贝尔群的阶数为 N，其傅里叶变换所需的最少二元线性门数量被证明为 N(\log N)^{1/2+o(1)}，该结果适用于正向和反向变换，并且在 J 个独立输入的批量变换中，门数量按 J 缩放。该结果也推广到任意域上的形式多项式乘法。
+
+> **边界：** 该结果基于特定域条件：域必须包含群阶的本原单位根，且 N 在域中可逆。该界限是渐近的，未给出常数因子的显式值，且未在所有有限群上进行验证。
+
+*数学 · OpenAI*　来源：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/README.md) (官方)
+
 #### 2026-11-24｜线性规划能否用强多项式时间求解？（斯梅尔第九问题）
 
 OpenAI 公开预印本，称给出了线性规划的确定性算法，算术步骤数由变量数和约束数的多项式控制，并公开了有理数输入的 Lean 形式化。
@@ -1784,6 +1800,14 @@ Google Research：该研究提出了一种确定性算法MaximinKiteNE，能够�
 
 *博弈 · Cogentic*　来源：[Google Research (2026-11-25)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/bimatrix_nash_equilibrium/README.md) (官方)
 
+#### 2026-11-25｜在固定字典序规则下，虚构博弈收敛速率是否可能慢于 Ω(T^{-1/3})？
+
+Google Research：该研究构造了一类显式有理反对称博弈 A_d，其规模为 N_d = Θ(d²)，在固定字典序规则下，虚构博弈的对偶间隙满足 Gap_{A_d}(x̄_T, ȳ_T) ≥ κ_d T^{-1/(d+1)}，收敛指数 α_d = Θ(N_d^{-1/2})。这表明在维度增长时，收敛速率的指数 α(N) 随着游戏规模 N 的平方根成反比下降，即 α(N) = Θ(N^{-1/2})，从而解决了关于维度依赖性的开放问题。
+
+> **边界：** 该结果仅在固定字典序规则下成立，且依赖于构造的特定博弈结构，未涵盖所有可能的博弈或策略规则。收敛速率的下界是针对特定构造的，不保证对所有零和博弈都成立。
+
+*博弈 · google-research/google-research*　来源：[Google Research (2026-11-25)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/fictitious_play_convergence/README.md) (官方)
+
 #### 2026-11-25｜只看逐条删边后的图，能否重建一个边数与顶点数成线性关系的图？
 
 Google Research 发布一篇由 Gemini 4 驱动的 Cogentic 生成的论文，称对边数至少为顶点数 1,000 倍的简单图，可从逐条删边后的无标号子图唯一重建原图。论文把适用阈值从约 n log₂ n 推进到与 n 成正比。
@@ -1799,4 +1823,20 @@ Valen Venkatesh 的 AI 辅助工作报告构造了一个 14 维有界简单多�
 > **边界：** Santos 已在 2010 年反驳有界 Hirsch 猜想。此次推进的是反例的维数，论文仍是预印本。
 
 *数学 · Claude Fable 5.2 + GPT-6.2 Astra*　来源：[Venkatesh’s preprint and verification scope](https://hexagonmath.org/pdf/2611.01335v1) (论文)
+
+#### 2026-11-30｜Hanner多面体的中心超平面截面是否至少有3^{d-1}个非空面？
+
+Hexagon：该研究证明了，对于任意d维Hanner多面体，其任意一个中心超平面截面至少包含3^{d-1}个非空面（包括截面本身）。这一结果验证了Kalai的3^d猜想在Hanner多面体上的成立，并通过将原多面体的面按循环匹配的极值高度分组，建立了与截面面数之间的关系。该结论在投影方向上也成立，且在自由和与乘积构造下保持不变，提供了等号成立的判据。
+
+> **边界：** 该结果基于对Hanner多面体的特定结构分析，仅适用于中心超平面截面和投影情形，未涵盖所有类型的多面体或截面方向。证明依赖于对高度配置的构造性分析，其形式化验证由Lean完成，但未经过同行评审。
+
+*算法与软件 · Anthropic Claude, OpenAI Codex*　来源：[Hexagon (2026-11-30)](https://hexagonmath.org/2611.01416v1) (官方)
+
+#### 2026-11-30｜康威子质数闭包的黄金比例增长是否成立？
+
+Hexagon：已证明Caragiu、Vicol和Zaki提出的猜想：当n趋于无穷时，|C_{n+1}|/|C_n|的极限为(1+√5)/2，即黄金比例。该结果的数学证明部分借助了GPT-6 Astra的算法辅助，并通过Lean 4形式化验证了其正确性。
+
+> **边界：** 该证明依赖于GPT-6 Astra的辅助生成，其核心逻辑仍由人类数学家验证和确认，且形式化验证仅确认了证明结构的正确性，未排除潜在的算法偏差或逻辑漏洞。
+
+*数学 · GPT-6 Astra*　来源：[Hexagon (2026-11-30)](https://hexagonmath.org/2611.01402v1) (官方)
 

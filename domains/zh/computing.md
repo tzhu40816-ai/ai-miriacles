@@ -2,7 +2,7 @@
 
 # 算法与软件：AI 解决的问题
 
-共 26 条 · [← 返回 README](../../README.md)
+共 28 条 · [← 返回 README](../../README.md)
 
 #### 1959｜能不能写出一个与具体领域无关、通用的解题程序？
 
@@ -192,6 +192,14 @@ OpenAI：OpenAI在2026年11月24日证明了固定花瓣的sunflower猜想，即
 
 *OpenAI*　来源：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/An-exponential-bound-for-sunflowers-November-24-2026/README.md) (官方)
 
+#### 2026-11-24｜是否存在一个有界简单有理多面体，其图直径对阶数呈超多项式增长？
+
+OpenAI：对于足够大的面数 $n$，存在一个具有恰好 $n$ 个面的有界简单有理多面体，其维度为亚多项式，且图直径的增长速度超过任何固定的 $n^k$（$k$ 为常数）。该结果直接否定了多项式 Hirsch 猜想，并通过形式化证明（Lean）验证了在低维面移动下仍存在超多项式距离分离的顶点。
+
+> **边界：** 该结果基于特定构造的多面体，其维度和面数关系未被进一步优化，且未提供对所有维度下均成立的通用上界。形式化证明在特定设定下成立，但未涵盖所有可能的多面体结构或边界条件。
+
+*OpenAI*　来源：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/README.md) (官方)
+
 #### 2026-11-24｜线性规划能否用强多项式时间求解？（斯梅尔第九问题）
 
 OpenAI 公开预印本，称给出了线性规划的确定性算法，算术步骤数由变量数和约束数的多项式控制，并公开了有理数输入的 Lean 形式化。
@@ -199,4 +207,12 @@ OpenAI 公开预印本，称给出了线性规划的确定性算法，算术步�
 > **边界：** 预印本主张覆盖实数系数，公开 Lean 证明的范围是有理数输入。两个范围应分别核验。
 
 *OpenAI research model*　来源：[OpenAI paper and formalization scope](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md) (论文) · [OpenAI November release notes](https://github.com/openai/math/blob/main/history.md) (官方)
+
+#### 2026-11-30｜Hanner多面体的中心超平面截面是否至少有3^{d-1}个非空面？
+
+Hexagon：该研究证明了，对于任意d维Hanner多面体，其任意一个中心超平面截面至少包含3^{d-1}个非空面（包括截面本身）。这一结果验证了Kalai的3^d猜想在Hanner多面体上的成立，并通过将原多面体的面按循环匹配的极值高度分组，建立了与截面面数之间的关系。该结论在投影方向上也成立，且在自由和与乘积构造下保持不变，提供了等号成立的判据。
+
+> **边界：** 该结果基于对Hanner多面体的特定结构分析，仅适用于中心超平面截面和投影情形，未涵盖所有类型的多面体或截面方向。证明依赖于对高度配置的构造性分析，其形式化验证由Lean完成，但未经过同行评审。
+
+*Anthropic Claude, OpenAI Codex*　来源：[Hexagon (2026-11-30)](https://hexagonmath.org/2611.01416v1) (官方)
 

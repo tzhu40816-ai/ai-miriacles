@@ -2,7 +2,7 @@
 
 # Games: problems AI has solved
 
-27 entries · [← Back to README](../../README.md)
+28 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can a program learn, by playing itself, to play better than the person who wrote it?
 
@@ -173,4 +173,12 @@ Google Research reports: The research presents a deterministic algorithm, Maximi
 > **Limits：** The result applies only to bimatrix games with rational payoff matrices and rational strategies of polynomial binary encoding length. The practical efficiency and generalizability to broader classes of games remain to be verified.
 
 *Cogentic*　Sources：[Google Research (2026-11-25)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/bimatrix_nash_equilibrium/README.md) (Official)
+
+#### 2026-11-25｜Can simultaneous fictitious play under fixed lexicographic tie-breaking converge slower than Ω(T^{-1/3})?
+
+Google Research reports: This work constructs explicit rational skew-symmetric games A_d of size N_d = Θ(d²) under fixed lexicographic tie-breaking, where the duality gap satisfies Gap_{A_d}(x̄_T, ȳ_T) ≥ κ_d T^{-1/(d+1)} for all T ≥ T_0(d), yielding a convergence exponent α_d = Θ(N_d^{-1/2}). This establishes the polynomial dimension dependence of fictitious play convergence, showing that α(N) scales as Θ(N^{-1/2}) with game size N, resolving the open question on dimension dependence.
+
+> **Limits：** This result holds only under fixed lexicographic tie-breaking and relies on a specific game construction; it does not guarantee validity for all zero-sum games or strategy rules. The lower bound on convergence rate is derived for a class of constructed games and not universally applicable.
+
+*google-research/google-research*　Sources：[Google Research (2026-11-25)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/fictitious_play_convergence/README.md) (Official)
 

@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 76 条 · [← 返回 README](../../README.md)
+共 78 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -560,6 +560,14 @@ OpenAI：在任意域上，研究提出了一种将张量索引置于实希尔�
 
 *OpenAI*　来源：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/README.md) (官方)
 
+#### 2026-11-24｜有限傅里叶变换的对数指数是否为 O(N(\log N)^{1/2})？
+
+OpenAI：对于有限阿贝尔群的阶数为 N，其傅里叶变换所需的最少二元线性门数量被证明为 N(\log N)^{1/2+o(1)}，该结果适用于正向和反向变换，并且在 J 个独立输入的批量变换中，门数量按 J 缩放。该结果也推广到任意域上的形式多项式乘法。
+
+> **边界：** 该结果基于特定域条件：域必须包含群阶的本原单位根，且 N 在域中可逆。该界限是渐近的，未给出常数因子的显式值，且未在所有有限群上进行验证。
+
+*OpenAI*　来源：[OpenAI (2026-11-24)](https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/README.md) (官方)
+
 #### 2026-11-25｜只看逐条删边后的图，能否重建一个边数与顶点数成线性关系的图？
 
 Google Research 发布一篇由 Gemini 4 驱动的 Cogentic 生成的论文，称对边数至少为顶点数 1,000 倍的简单图，可从逐条删边后的无标号子图唯一重建原图。论文把适用阈值从约 n log₂ n 推进到与 n 成正比。
@@ -575,4 +583,12 @@ Valen Venkatesh 的 AI 辅助工作报告构造了一个 14 维有界简单多�
 > **边界：** Santos 已在 2010 年反驳有界 Hirsch 猜想。此次推进的是反例的维数，论文仍是预印本。
 
 *Claude Fable 5.2 + GPT-6.2 Astra*　来源：[Venkatesh’s preprint and verification scope](https://hexagonmath.org/pdf/2611.01335v1) (论文)
+
+#### 2026-11-30｜康威子质数闭包的黄金比例增长是否成立？
+
+Hexagon：已证明Caragiu、Vicol和Zaki提出的猜想：当n趋于无穷时，|C_{n+1}|/|C_n|的极限为(1+√5)/2，即黄金比例。该结果的数学证明部分借助了GPT-6 Astra的算法辅助，并通过Lean 4形式化验证了其正确性。
+
+> **边界：** 该证明依赖于GPT-6 Astra的辅助生成，其核心逻辑仍由人类数学家验证和确认，且形式化验证仅确认了证明结构的正确性，未排除潜在的算法偏差或逻辑漏洞。
+
+*GPT-6 Astra*　来源：[Hexagon (2026-11-30)](https://hexagonmath.org/2611.01402v1) (官方)
 
