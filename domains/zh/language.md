@@ -2,7 +2,7 @@
 
 # 感知与语言：AI 解决的问题
 
-共 19 条 · [← 返回 README](../../README.md)
+共 20 条 · [← 返回 README](../../README.md)
 
 #### 1957｜机器能不能从例子中学会区分简单图形？
 
@@ -129,4 +129,12 @@ Jones 与 Bergen 的实验中，GPT-4.5 在被指示扮演某种人设时，被�
 > **边界：** 图灵测试是否衡量智能存在争议。
 
 *GPT-4.5*　来源：[arXiv](https://arxiv.org/abs/2503.23674) (论文)
+
+#### 2026-11-30｜AI是否通过内部研究模型发现了关于格问题的四个论文中的核心定理？
+
+Anthropic：Anthropic的内部研究Claude模型被证实发现了关于格问题的四篇论文中的核心定理，这些定理被正式化为Lean 4代码。该发现基于明确的内部声明，且所有结果均在无假设前提下被形式化，包括引用的中间定理和证明。
+
+> **边界：** 该结果依赖于Anthropic内部声明，未经过外部同行评审或独立验证；且论文中部分辅助性陈述（如Remark 7.17）未被形式化，存在开放性问题。
+
+*Anthropic*　来源：[Anthropic (2026-11-30)](https://github.com/anthropics/formal-math/blob/main/lattices/README.md) (官方)
 

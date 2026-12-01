@@ -4,7 +4,7 @@
 
 按时间顺序收录 AI 实际解决或推进了的具体问题。主角是问题，不是模型。
 
-共 254 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
+共 257 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1808,6 +1808,14 @@ Google Research：该研究提出了一种确定性算法MaximinKiteNE，能够�
 
 *博弈 · Cogentic*　来源：[Google Research (2026-11-25)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/bimatrix_nash_equilibrium/README.md) (官方)
 
+#### 2026-11-25｜是否在对数秩猜想中打破了平方根障碍？
+
+Google Research：该研究证明了对数秩猜想中通信复杂度与单调分区数之间的关系，首次在 Lovett 的 $O(\sqrt{r} \log r)$ 上实现了多项式改进，提出新的上界 $D^{\mathrm{cc}}(M) \le C'\ r^{1/2 - \varepsilon}$，其中 $\varepsilon = 5 \times 10^{-6}$，$C' = 750 \cdot 2^{38}$，且该结果在所有实秩 $r \ge 1$ 的布尔矩阵上成立。证明方法基于高斯超平面截断与箱约束偏置，通过构造反例来反驳存在性，从而建立更紧的上界。
+
+> **边界：** 该结果依赖于对特定类型矩阵的构造性反例的排除，且未在所有参数下进行独立验证；其有效性在实数秩 $r \ge 2$ 范围内成立，但对 $r=1$ 的边界情况未明确说明；证明过程完全由 Cogentic 框架在无任何人类干预下生成，其逻辑完整性尚未经过独立同行评审。
+
+*算法与软件 · Cogentic with Gemini 4*　来源：[Google Research (2026-11-25)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/logrank_conjecture/README.md) (官方)
+
 #### 2026-11-25｜在固定字典序规则下，虚构博弈收敛速率是否可能慢于 Ω(T^{-1/3})？
 
 Google Research：该研究构造了一类显式有理反对称博弈 A_d，其规模为 N_d = Θ(d²)，在固定字典序规则下，虚构博弈的对偶间隙满足 Gap_{A_d}(x̄_T, ȳ_T) ≥ κ_d T^{-1/(d+1)}，收敛指数 α_d = Θ(N_d^{-1/2})。这表明在维度增长时，收敛速率的指数 α(N) 随着游戏规模 N 的平方根成反比下降，即 α(N) = Θ(N^{-1/2})，从而解决了关于维度依赖性的开放问题。
@@ -1840,6 +1848,14 @@ Hexagon：该研究证明了，对于任意d维Hanner多面体，其任意一个
 
 *算法与软件 · Anthropic Claude, OpenAI Codex*　来源：[Hexagon (2026-11-30)](https://hexagonmath.org/2611.01416v1) (官方)
 
+#### 2026-11-30｜AI是否通过内部研究模型发现了关于格问题的四个论文中的核心定理？
+
+Anthropic：Anthropic的内部研究Claude模型被证实发现了关于格问题的四篇论文中的核心定理，这些定理被正式化为Lean 4代码。该发现基于明确的内部声明，且所有结果均在无假设前提下被形式化，包括引用的中间定理和证明。
+
+> **边界：** 该结果依赖于Anthropic内部声明，未经过外部同行评审或独立验证；且论文中部分辅助性陈述（如Remark 7.17）未被形式化，存在开放性问题。
+
+*感知与语言 · Anthropic*　来源：[Anthropic (2026-11-30)](https://github.com/anthropics/formal-math/blob/main/lattices/README.md) (官方)
+
 #### 2026-11-30｜康威子质数闭包的黄金比例增长是否成立？
 
 Hexagon：已证明Caragiu、Vicol和Zaki提出的猜想：当n趋于无穷时，|C_{n+1}|/|C_n|的极限为(1+√5)/2，即黄金比例。该结果的数学证明部分借助了GPT-6 Astra的算法辅助，并通过Lean 4形式化验证了其正确性。
@@ -1847,4 +1863,12 @@ Hexagon：已证明Caragiu、Vicol和Zaki提出的猜想：当n趋于无穷时�
 > **边界：** 该证明依赖于GPT-6 Astra的辅助生成，其核心逻辑仍由人类数学家验证和确认，且形式化验证仅确认了证明结构的正确性，未排除潜在的算法偏差或逻辑漏洞。
 
 *数学 · GPT-6 Astra*　来源：[Hexagon (2026-11-30)](https://hexagonmath.org/2611.01402v1) (官方)
+
+#### 2026-12-01｜在圆单位酉集合（CUE）中，导数定律是否具有精确的状态递推关系？
+
+Hexagon：该研究基于Killip和Nenciu对哈亚尔酉特征多项式的Verblunsky系数表示，推导出在单位圆固定点处平方导数的精确状态递推关系，并构造了一个其终端分布为弧线测度的概率核。在秩为三的情况下，得到了一个紧支撑测度、关于复共轭的精确商以及所有阶整数矩的多项式下降公式。
+
+> **边界：** 该结果未经过人类独立验证，未进行形式化证明，且所有数学推导由AI生成，其正确性依赖于AI运行过程中的内部一致性检查，而非数学界公认的同行评审或形式化验证。
+
+*数学 · GPT-6 Astra (OpenAI), Claude Opus 5.5 (Anthropic)*　来源：[Hexagon (2026-12-01)](https://hexagonmath.org/2612.00029v1) (官方)
 

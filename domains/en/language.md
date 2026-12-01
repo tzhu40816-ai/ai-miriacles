@@ -2,7 +2,7 @@
 
 # Perception & language: problems AI has solved
 
-19 entries · [← Back to README](../../README.md)
+20 entries · [← Back to README](../../README.md)
 
 #### 1957｜Can a machine learn to tell simple shapes apart from examples?
 
@@ -129,4 +129,12 @@ In Jones and Bergen's experiment, GPT-4.5 prompted with a persona was judged to 
 > **Limits：** Whether the Turing test measures intelligence is disputed.
 
 *GPT-4.5*　Sources：[arXiv](https://arxiv.org/abs/2503.23674) (Paper)
+
+#### 2026-11-30｜Did an internal research Claude model discover the core theorems in the four lattice papers?
+
+Anthropic reports: An internal research Claude model at Anthropic has been confirmed to have discovered the core theorems in the four lattice papers, which have been formally verified in Lean 4. The discovery is explicitly attributed and all results are formalized without relying on unproven conjectures or external theorems.
+
+> **Limits：** This result relies on an internal Anthropic declaration and has not undergone external peer review or independent verification. Additionally, some auxiliary statements (e.g., Remark 7.17) in the papers remain unformalized and are conditional on open questions.
+
+*Anthropic*　Sources：[Anthropic (2026-11-30)](https://github.com/anthropics/formal-math/blob/main/lattices/README.md) (Official)
 

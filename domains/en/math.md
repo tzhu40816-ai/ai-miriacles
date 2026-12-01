@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-78 entries · [← Back to README](../../README.md)
+79 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -591,4 +591,12 @@ Hexagon reports: The conjecture by Caragiu, Vicol, and Zaki is proven: the limit
 > **Limits：** The proof relies on algorithmic assistance from GPT-6 Astra; the core logical structure is still validated by human mathematicians. Formal verification in Lean 4 confirms correctness but does not rule out potential algorithmic bias or logical errors.
 
 *GPT-6 Astra*　Sources：[Hexagon (2026-11-30)](https://hexagonmath.org/2611.01402v1) (Official)
+
+#### 2026-12-01｜Do derivative laws in the Circular Unitary Ensemble (CUE) admit an exact state recursion?
+
+Hexagon reports: This work, building on Killip and Nenciu's representation of Haar unitary characteristic polynomials via Verblunsky coefficients, derives an exact state recursion for the squared derivative at a fixed point on the unit circle, along with a probability kernel whose terminal distribution is an arcsine measure. In rank three, it yields an explicit compactly supported measure, an exact quotient under complex conjugation, and a polynomial descent of its conditional integer moments at all orders.
+
+> **Limits：** No human has verified the results, and no formalization is provided. The correctness relies solely on internal consistency checks performed by AI systems (GPT-6 Astra and Claude Opus 5.5), not on peer review or formal mathematical proof.
+
+*GPT-6 Astra (OpenAI), Claude Opus 5.5 (Anthropic)*　Sources：[Hexagon (2026-12-01)](https://hexagonmath.org/2612.00029v1) (Official)
 

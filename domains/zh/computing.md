@@ -2,7 +2,7 @@
 
 # 算法与软件：AI 解决的问题
 
-共 29 条 · [← 返回 README](../../README.md)
+共 30 条 · [← 返回 README](../../README.md)
 
 #### 1959｜能不能写出一个与具体领域无关、通用的解题程序？
 
@@ -215,6 +215,14 @@ OpenAI 公开预印本，称给出了线性规划的确定性算法，算术步�
 > **边界：** 预印本主张覆盖实数系数，公开 Lean 证明的范围是有理数输入。两个范围应分别核验。
 
 *OpenAI research model*　来源：[OpenAI paper and formalization scope](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md) (论文) · [OpenAI November release notes](https://github.com/openai/math/blob/main/history.md) (官方)
+
+#### 2026-11-25｜是否在对数秩猜想中打破了平方根障碍？
+
+Google Research：该研究证明了对数秩猜想中通信复杂度与单调分区数之间的关系，首次在 Lovett 的 $O(\sqrt{r} \log r)$ 上实现了多项式改进，提出新的上界 $D^{\mathrm{cc}}(M) \le C'\ r^{1/2 - \varepsilon}$，其中 $\varepsilon = 5 \times 10^{-6}$，$C' = 750 \cdot 2^{38}$，且该结果在所有实秩 $r \ge 1$ 的布尔矩阵上成立。证明方法基于高斯超平面截断与箱约束偏置，通过构造反例来反驳存在性，从而建立更紧的上界。
+
+> **边界：** 该结果依赖于对特定类型矩阵的构造性反例的排除，且未在所有参数下进行独立验证；其有效性在实数秩 $r \ge 2$ 范围内成立，但对 $r=1$ 的边界情况未明确说明；证明过程完全由 Cogentic 框架在无任何人类干预下生成，其逻辑完整性尚未经过独立同行评审。
+
+*Cogentic with Gemini 4*　来源：[Google Research (2026-11-25)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/logrank_conjecture/README.md) (官方)
 
 #### 2026-11-30｜Hanner多面体的中心超平面截面是否至少有3^{d-1}个非空面？
 

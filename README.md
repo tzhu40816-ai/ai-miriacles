@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 254 条，覆盖 1956–2026。Currently 254 entries, 1956–2026.
+当前 257 条，覆盖 1956–2026。Currently 257 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,16 +33,16 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 86 |
+| [2026](TIMELINE.md#2026) | 89 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 78 |
-| 算法与软件 / Algorithms & software | 29 |
+| 数学 / Mathematics | 79 |
+| 算法与软件 / Algorithms & software | 30 |
 | 博弈 / Games | 28 |
 | 医学 / Medicine | 23 |
 | 生物 / Biology | 23 |
-| 感知与语言 / Perception & language | 19 |
+| 感知与语言 / Perception & language | 20 |
 | 物理 / Physics | 18 |
 | 机器人与自主系统 / Robotics & autonomy | 11 |
 | 地球与气候 / Earth & climate | 8 |
@@ -53,18 +53,18 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 ## 最近新增 / Most recent
 
+- 2026-12-01｜在圆单位酉集合（CUE）中，导数定律是否具有精确的状态递推关系？
 - 2026-11-30｜Hanner多面体的中心超平面截面是否至少有3^{d-1}个非空面？
+- 2026-11-30｜AI是否通过内部研究模型发现了关于格问题的四个论文中的核心定理？
 - 2026-11-30｜康威子质数闭包的黄金比例增长是否成立？
 - 2026-11-28｜有界 Hirsch 猜想的反例，能降到 14 维吗？
 - 2026-11-25｜是否存在一个精确的多项式时间算法，用于求解双矩阵博弈中的1/5近似纳什均衡？
+- 2026-11-25｜是否在对数秩猜想中打破了平方根障碍？
 - 2026-11-25｜在固定字典序规则下，虚构博弈收敛速率是否可能慢于 Ω(T^{-1/3})？
 - 2026-11-25｜只看逐条删边后的图，能否重建一个边数与顶点数成线性关系的图？
 - 2026-11-24｜是否存在对sunflower结构的指数界？
 - 2026-11-24｜在张量渐近谱中是否存在欧几里得几何结构？
 - 2026-11-24｜是否存在一个有界简单有理多面体，其图直径对阶数呈超多项式增长？
-- 2026-11-24｜有限傅里叶变换的对数指数是否为 O(N(\log N)^{1/2})？
-- 2026-11-24｜整数乘法在磁带上对数指数是否可以达到 (1+log n)^{1/2+o(1)}？
-- 2026-11-24｜线性规划能否用强多项式时间求解？（斯梅尔第九问题）
 
 ## 仓库结构 / Structure
 
