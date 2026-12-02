@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-257 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+260 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1871,4 +1871,28 @@ Hexagon reports: This work, building on Killip and Nenciu's representation of Ha
 > **Limits：** No human has verified the results, and no formalization is provided. The correctness relies solely on internal consistency checks performed by AI systems (GPT-6 Astra and Claude Opus 5.5), not on peer review or formal mathematical proof.
 
 *Mathematics · GPT-6 Astra (OpenAI), Claude Opus 5.5 (Anthropic)*　Sources：[Hexagon (2026-12-01)](https://hexagonmath.org/2612.00029v1) (Official)
+
+#### 2026-12-02｜Does there exist a bounded operator on ℓ² with no non-trivial closed invariant subspace?
+
+Anthropic reports: There exists a bounded linear operator T on the Hilbert space ℓ²(ℕ, ℂ) whose only closed invariant subspaces are {0} and ℓ². This provides a negative answer to the invariant subspace problem (ISP), which asks whether every bounded operator on a separable infinite-dimensional complex Hilbert space has a non-trivial closed invariant subspace. The operator is constructed as a norm limit of extensions of nilpotent operators on finite-dimensional spaces K₀ ⊂ K₁ ⊂ ⋯, where each K_{n+1} is an orthogonal sum of copies of K_n and T_{n+1} is a small perturbation of T_n acting on each copy.
+
+> **Limits：** The result was discovered by an internal Claude research model and confirmed by Anthropic researchers. It is not peer-reviewed. The formal proof is in Lean 4, and discrepancies between the Lean development and the paper are documented in DEVIATIONS.md; readers are advised to verify these manually.
+
+*Mathematics · Anthropic*　Sources：[Anthropic (2026-12-02)](https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/README.md) (Official)
+
+#### 2026-12-02｜Does every pair of vertices connected by a trek have a unique shortest path, and does preserving the term of that path maintain all polynomial identities?
+
+Hexagon reports: The study proves that in Gaussian directed acyclic graphs, when every pair of vertices connected by a trek has a unique shortest path and preserving the term of that path maintains all polynomial identities, the covariance ideal is toric. This verifies Conjecture 6.1 by Pratik Misra and Seth Sullivant, providing key theoretical support for the algebraic structure of Gaussian networks.
+
+> **Limits：** The proof relies on AI-generated derivations, and the author notes that they do not fully understand all proof steps, so the rigor of the result still requires independent expert verification.
+
+*Mathematics · Hexagon*　Sources：[Hexagon (2026-12-02)](https://hexagonmath.org/2612.00248v1) (Official)
+
+#### 2026-12-02｜Is intentional AI use associated with user well-being?
+
+Anthropic reports: The study found that intentionality in AI use—defined as deliberate, goal-directed use—is significantly positively correlated with well-being. Users who intentionally used AI reported higher life satisfaction, self-knowledge, perceived capabilities, and relationship quality. Older users were more likely to exhibit high intentionality and higher well-being. In contrast, usage volume (e.g., active minutes, number of conversations) showed no discernible link to well-being, indicating that the depth and purpose of AI use matter more than the quantity.
+
+> **Limits：** This study is observational and cannot establish causality—whether AI use affects well-being or vice versa. Additionally, the sample is limited to Claude users and relies on self-reported data, which may introduce bias.
+
+*Algorithms & software · Anthropic Claude*　Sources：[Anthropic (2026-12-02)](https://www.anthropic.com/research/wellbeing-ai-use) (Official)
 

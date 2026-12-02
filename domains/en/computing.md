@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-30 entries · [← Back to README](../../README.md)
+31 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -231,4 +231,12 @@ Hexagon reports: The study proves that every central hyperplane section of a d-d
 > **Limits：** This result applies only to central hyperplane sections and projections of Hanner polytopes, not to all polytopes or arbitrary cutting directions. The proof relies on constructive height-profile analysis and is formally verified in Lean, but has not undergone peer review.
 
 *Anthropic Claude, OpenAI Codex*　Sources：[Hexagon (2026-11-30)](https://hexagonmath.org/2611.01416v1) (Official)
+
+#### 2026-12-02｜Is intentional AI use associated with user well-being?
+
+Anthropic reports: The study found that intentionality in AI use—defined as deliberate, goal-directed use—is significantly positively correlated with well-being. Users who intentionally used AI reported higher life satisfaction, self-knowledge, perceived capabilities, and relationship quality. Older users were more likely to exhibit high intentionality and higher well-being. In contrast, usage volume (e.g., active minutes, number of conversations) showed no discernible link to well-being, indicating that the depth and purpose of AI use matter more than the quantity.
+
+> **Limits：** This study is observational and cannot establish causality—whether AI use affects well-being or vice versa. Additionally, the sample is limited to Claude users and relies on self-reported data, which may introduce bias.
+
+*Anthropic Claude*　Sources：[Anthropic (2026-12-02)](https://www.anthropic.com/research/wellbeing-ai-use) (Official)
 

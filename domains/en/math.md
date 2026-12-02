@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-79 entries · [← Back to README](../../README.md)
+81 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -599,4 +599,20 @@ Hexagon reports: This work, building on Killip and Nenciu's representation of Ha
 > **Limits：** No human has verified the results, and no formalization is provided. The correctness relies solely on internal consistency checks performed by AI systems (GPT-6 Astra and Claude Opus 5.5), not on peer review or formal mathematical proof.
 
 *GPT-6 Astra (OpenAI), Claude Opus 5.5 (Anthropic)*　Sources：[Hexagon (2026-12-01)](https://hexagonmath.org/2612.00029v1) (Official)
+
+#### 2026-12-02｜Does there exist a bounded operator on ℓ² with no non-trivial closed invariant subspace?
+
+Anthropic reports: There exists a bounded linear operator T on the Hilbert space ℓ²(ℕ, ℂ) whose only closed invariant subspaces are {0} and ℓ². This provides a negative answer to the invariant subspace problem (ISP), which asks whether every bounded operator on a separable infinite-dimensional complex Hilbert space has a non-trivial closed invariant subspace. The operator is constructed as a norm limit of extensions of nilpotent operators on finite-dimensional spaces K₀ ⊂ K₁ ⊂ ⋯, where each K_{n+1} is an orthogonal sum of copies of K_n and T_{n+1} is a small perturbation of T_n acting on each copy.
+
+> **Limits：** The result was discovered by an internal Claude research model and confirmed by Anthropic researchers. It is not peer-reviewed. The formal proof is in Lean 4, and discrepancies between the Lean development and the paper are documented in DEVIATIONS.md; readers are advised to verify these manually.
+
+*Anthropic*　Sources：[Anthropic (2026-12-02)](https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/README.md) (Official)
+
+#### 2026-12-02｜Does every pair of vertices connected by a trek have a unique shortest path, and does preserving the term of that path maintain all polynomial identities?
+
+Hexagon reports: The study proves that in Gaussian directed acyclic graphs, when every pair of vertices connected by a trek has a unique shortest path and preserving the term of that path maintains all polynomial identities, the covariance ideal is toric. This verifies Conjecture 6.1 by Pratik Misra and Seth Sullivant, providing key theoretical support for the algebraic structure of Gaussian networks.
+
+> **Limits：** The proof relies on AI-generated derivations, and the author notes that they do not fully understand all proof steps, so the rigor of the result still requires independent expert verification.
+
+*Hexagon*　Sources：[Hexagon (2026-12-02)](https://hexagonmath.org/2612.00248v1) (Official)
 
