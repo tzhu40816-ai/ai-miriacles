@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-81 entries · [← Back to README](../../README.md)
+83 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -615,4 +615,20 @@ Hexagon reports: The study proves that in Gaussian directed acyclic graphs, when
 > **Limits：** The proof relies on AI-generated derivations, and the author notes that they do not fully understand all proof steps, so the rigor of the result still requires independent expert verification.
 
 *Hexagon*　Sources：[Hexagon (2026-12-02)](https://hexagonmath.org/2612.00248v1) (Official)
+
+#### 2026-12-03｜Does the average size of the 5-torsion subgroup in class groups of imaginary quadratic fields equal 2?
+
+Google Research reports: The average size of the 5-torsion subgroup in class groups of imaginary quadratic fields is proven to be 2, consistent with the Cohen–Lenstra heuristics. This result was achieved by the Cogentic system under the guidance of Carlo Pagano and verified through formal mathematical proof.
+
+> **Limits：** This result applies only to class groups of imaginary quadratic fields and is based on specific number-theoretic assumptions; it does not extend to all quadratic fields or higher-order torsion subgroups.
+
+*Gemini 4*　Sources：[Google Research (2026-12-03)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/cohen_lenstra/README.md) (Official)
+
+#### 2026-12-03｜Can partial observations of species discovery rates recover population quantities with sharp bounds under shape constraints?
+
+Hexagon reports: The study uses convex moment geometry to provide sharp relaxed bounds and contact certificates for recovering population quantities from partial observations. Two canonical measures bound the entire discovery-rate curve from normalization, a rate, and its derivative, under conditions of higher-order envelopes, exceptional Hill orders, and integer realizability.
+
+> **Limits：** These bounds are theoretically derived under shape constraints and have not been validated on real ecological data. Their applicability may be limited by assumptions within the convex moment geometry framework.
+
+*OpenAI Codex*　Sources：[Hexagon (2026-12-03)](https://hexagonmath.org/2612.00348v1) (Official)
 

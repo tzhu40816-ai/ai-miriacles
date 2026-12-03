@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-260 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+263 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1895,4 +1895,28 @@ Anthropic reports: The study found that intentionality in AI use—defined as de
 > **Limits：** This study is observational and cannot establish causality—whether AI use affects well-being or vice versa. Additionally, the sample is limited to Claude users and relies on self-reported data, which may introduce bias.
 
 *Algorithms & software · Anthropic Claude*　Sources：[Anthropic (2026-12-02)](https://www.anthropic.com/research/wellbeing-ai-use) (Official)
+
+#### 2026-12-03｜Does the average size of the 5-torsion subgroup in class groups of imaginary quadratic fields equal 2?
+
+Google Research reports: The average size of the 5-torsion subgroup in class groups of imaginary quadratic fields is proven to be 2, consistent with the Cohen–Lenstra heuristics. This result was achieved by the Cogentic system under the guidance of Carlo Pagano and verified through formal mathematical proof.
+
+> **Limits：** This result applies only to class groups of imaginary quadratic fields and is based on specific number-theoretic assumptions; it does not extend to all quadratic fields or higher-order torsion subgroups.
+
+*Mathematics · Gemini 4*　Sources：[Google Research (2026-12-03)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/cohen_lenstra/README.md) (Official)
+
+#### 2026-12-03｜Does Bermond's conjecture on Hamilton cycle decomposition of Cartesian products hold at large rank?
+
+Hexagon reports: For sufficiently large ranks $r$ and $s$, the Cartesian product of two graphs whose edges decompose into Hamilton cycles can be decomposed into $r + s$ edge-disjoint Hamilton cycles. This holds uniformly regardless of the individual graph orders or the smaller rank, and requires only simplicity. The result closes all remaining large-rank cases left open by Stong's (1991) theorem, particularly when the smaller-rank factor has odd order and rank 1 or 2, and the larger-rank factor has order below his linear bound in the rank ratio.
+
+> **Limits：** The result holds only for sufficiently large ranks, with an absolute constant $s_0$ such that when $ ext{max}(r, s) \ o ext{large}$, the decomposition exists. The exact value of $s_0$ is not provided. The proof was developed with AI assistance (Claude, ChatGPT, Gemini), guided and critically reviewed by the author, but the core mathematical construction is attributed to AI-generated reasoning.
+
+*Algorithms & software · Claude, ChatGPT, Gemini*　Sources：[Hexagon (2026-12-03)](https://hexagonmath.org/2612.00351v1) (Official)
+
+#### 2026-12-03｜Can partial observations of species discovery rates recover population quantities with sharp bounds under shape constraints?
+
+Hexagon reports: The study uses convex moment geometry to provide sharp relaxed bounds and contact certificates for recovering population quantities from partial observations. Two canonical measures bound the entire discovery-rate curve from normalization, a rate, and its derivative, under conditions of higher-order envelopes, exceptional Hill orders, and integer realizability.
+
+> **Limits：** These bounds are theoretically derived under shape constraints and have not been validated on real ecological data. Their applicability may be limited by assumptions within the convex moment geometry framework.
+
+*Mathematics · OpenAI Codex*　Sources：[Hexagon (2026-12-03)](https://hexagonmath.org/2612.00348v1) (Official)
 

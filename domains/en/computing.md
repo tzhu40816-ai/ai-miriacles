@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-31 entries · [← Back to README](../../README.md)
+32 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -239,4 +239,12 @@ Anthropic reports: The study found that intentionality in AI use—defined as de
 > **Limits：** This study is observational and cannot establish causality—whether AI use affects well-being or vice versa. Additionally, the sample is limited to Claude users and relies on self-reported data, which may introduce bias.
 
 *Anthropic Claude*　Sources：[Anthropic (2026-12-02)](https://www.anthropic.com/research/wellbeing-ai-use) (Official)
+
+#### 2026-12-03｜Does Bermond's conjecture on Hamilton cycle decomposition of Cartesian products hold at large rank?
+
+Hexagon reports: For sufficiently large ranks $r$ and $s$, the Cartesian product of two graphs whose edges decompose into Hamilton cycles can be decomposed into $r + s$ edge-disjoint Hamilton cycles. This holds uniformly regardless of the individual graph orders or the smaller rank, and requires only simplicity. The result closes all remaining large-rank cases left open by Stong's (1991) theorem, particularly when the smaller-rank factor has odd order and rank 1 or 2, and the larger-rank factor has order below his linear bound in the rank ratio.
+
+> **Limits：** The result holds only for sufficiently large ranks, with an absolute constant $s_0$ such that when $ ext{max}(r, s) \ o ext{large}$, the decomposition exists. The exact value of $s_0$ is not provided. The proof was developed with AI assistance (Claude, ChatGPT, Gemini), guided and critically reviewed by the author, but the core mathematical construction is attributed to AI-generated reasoning.
+
+*Claude, ChatGPT, Gemini*　Sources：[Hexagon (2026-12-03)](https://hexagonmath.org/2612.00351v1) (Official)
 

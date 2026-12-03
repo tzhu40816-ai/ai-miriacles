@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 81 条 · [← 返回 README](../../README.md)
+共 83 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -615,4 +615,20 @@ Hexagon：该研究证明了在高斯有向无环图中，当每对通过 trek �
 > **边界：** 该证明依赖于 AI 模型生成的完整推导，且作者表示其仅理解陈述内容，未完全理解所有证明步骤，因此结果的严谨性仍需专家独立验证。
 
 *Hexagon*　来源：[Hexagon (2026-12-02)](https://hexagonmath.org/2612.00248v1) (官方)
+
+#### 2026-12-03｜5- torsion子群在虚二次域类群中的平均大小是否等于2？
+
+Google Research：在虚二次域的类群中，5- torsion子群的平均大小被证明为2，这与Cohen–Lenstra猜想的预测一致。该结果由Cogentic系统在Carlo Pagano的指导下完成，并通过正式数学证明验证。
+
+> **边界：** 该结果仅针对虚二次域的类群，且基于特定的数论假设，未涵盖所有二次域或更高阶的torsion子群。
+
+*Gemini 4*　来源：[Google Research (2026-12-03)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/cohen_lenstra/README.md) (官方)
+
+#### 2026-12-03｜部分物种发现率观测能否在形状约束下恢复种群数量并给出精确边界？
+
+Hexagon：该研究通过凸矩几何方法，为种群数量的恢复提供了精确的放松边界和接触证书。两个标准测度从归一化、速率及其导数出发，对整个发现率曲线进行边界约束，且结果在整数可实现性、高阶包络和异常Hill阶数条件下得到验证。
+
+> **边界：** 这些边界是基于形状约束的理论推导，未在真实生态数据中验证；且依赖于凸矩几何框架，其适用范围可能受限于特定分布假设。
+
+*OpenAI Codex*　来源：[Hexagon (2026-12-03)](https://hexagonmath.org/2612.00348v1) (官方)
 

@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 260 条，覆盖 1956–2026。Currently 260 entries, 1956–2026.
+当前 263 条，覆盖 1956–2026。Currently 263 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,12 +33,12 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 92 |
+| [2026](TIMELINE.md#2026) | 95 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 81 |
-| 算法与软件 / Algorithms & software | 31 |
+| 数学 / Mathematics | 83 |
+| 算法与软件 / Algorithms & software | 32 |
 | 博弈 / Games | 28 |
 | 医学 / Medicine | 23 |
 | 生物 / Biology | 23 |
@@ -53,6 +53,9 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 ## 最近新增 / Most recent
 
+- 2026-12-03｜5- torsion子群在虚二次域类群中的平均大小是否等于2？
+- 2026-12-03｜在高阶情况下，伯蒙德关于笛卡尔积图的哈密顿圈分解猜想是否成立？
+- 2026-12-03｜部分物种发现率观测能否在形状约束下恢复种群数量并给出精确边界？
 - 2026-12-02｜是否存在一个有界算子在ℓ²空间中没有非平凡闭不变子空间？
 - 2026-12-02｜是否在所有由 trek 连接的顶点对中，存在唯一的最短路径，且保留该路径项能保持所有多项式恒等式？
 - 2026-12-02｜AI 使用的意图性是否与用户福祉相关？
@@ -62,9 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-11-30｜康威子质数闭包的黄金比例增长是否成立？
 - 2026-11-28｜有界 Hirsch 猜想的反例，能降到 14 维吗？
 - 2026-11-25｜是否存在一个精确的多项式时间算法，用于求解双矩阵博弈中的1/5近似纳什均衡？
-- 2026-11-25｜是否在对数秩猜想中打破了平方根障碍？
-- 2026-11-25｜在固定字典序规则下，虚构博弈收敛速率是否可能慢于 Ω(T^{-1/3})？
-- 2026-11-25｜只看逐条删边后的图，能否重建一个边数与顶点数成线性关系的图？
 
 ## 仓库结构 / Structure
 
