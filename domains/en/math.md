@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-83 entries · [← Back to README](../../README.md)
+84 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -631,4 +631,12 @@ Hexagon reports: The study uses convex moment geometry to provide sharp relaxed 
 > **Limits：** These bounds are theoretically derived under shape constraints and have not been validated on real ecological data. Their applicability may be limited by assumptions within the convex moment geometry framework.
 
 *OpenAI Codex*　Sources：[Hexagon (2026-12-03)](https://hexagonmath.org/2612.00348v1) (Official)
+
+#### 2026-12-04｜Does the theta divisor of a genus-two curve avoid nonzero points of odd prime order for generic curves of positive p-rank?
+
+Hexagon reports: On generic genus-two curves of positive p-rank, the theta divisor avoids nonzero points of prime order different from p. This result, based on Ozman and Pries, shows that in characteristic not equal to p, the theta divisor contains no nonzero torsion points of odd prime order. Furthermore, for any finite set of odd primes, a proportion tending to one of the finite-field fibers in each framed family avoids all nonzero geometric torsion supported at those primes with arbitrary exponents.
+
+> **Limits：** This result applies only to generic genus-two curves of positive p-rank and does not extend to characteristic two, where all odd orders must be treated separately. The argument relies on the distribution of Frobenius eigenvalues and does not cover all combinations of odd primes or all characteristics.
+
+*GPT-6 Astra (OpenAI)*　Sources：[Hexagon (2026-12-04)](https://hexagonmath.org/2612.00380v2) (Official)
 
