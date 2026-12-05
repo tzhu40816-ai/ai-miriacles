@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 84 条 · [← 返回 README](../../README.md)
+共 86 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -631,6 +631,22 @@ Hexagon：该研究通过凸矩几何方法，为种群数量的恢复提供了�
 > **边界：** 这些边界是基于形状约束的理论推导，未在真实生态数据中验证；且依赖于凸矩几何框架，其适用范围可能受限于特定分布假设。
 
 *OpenAI Codex*　来源：[Hexagon (2026-12-03)](https://hexagonmath.org/2612.00348v1) (官方)
+
+#### 2026-12-04｜是否存在一个光滑嵌入的二维球面，其结群为无限循环群？
+
+OpenAI：OpenAI 在 2026 年 12 月 4 日发表论文，构造了一个在标准四维球面 $S^4$ 中的光滑嵌入二维球面，其结群为无限循环群，且该球面在拓扑上等价于赤道，但不包围任何光滑嵌入的三维球体，从而否定了关于二维结的光滑解结猜想。
+
+> **边界：** 该结果仅针对二维球面的结群结构，未涉及更一般的光滑四维流形或拓扑分类问题；其构造依赖于高维拓扑中的胶合公式和环形 Khovanov 同调工具，目前尚未被广泛验证或独立复现。
+
+*OpenAI*　来源：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/README.md) (官方)
+
+#### 2026-12-04｜四维紧致定向流形边界非空时，其填充空间在(0,0)双度下的 skein 宽度是否有限？
+
+OpenAI：在四维紧致定向流形且边界非空的情况下，其填充空间在双度(0,0)中被证明属于有限维子空间，这表明 skein 宽度是有限的，从而为四维流形的结构提供了新的约束。
+
+> **边界：** 该结果基于特定的 skein 理论框架，其适用范围限于具有非空边界的紧致定向四维流形，且未涵盖所有可能的拓扑结构或边界类型。
+
+*OpenAI*　来源：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/README.md) (官方)
 
 #### 2026-12-04｜奇数阶 torsion 点是否被双曲曲线的雷纳德 θ 分割所避开？
 

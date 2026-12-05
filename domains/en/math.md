@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-84 entries · [← Back to README](../../README.md)
+86 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -631,6 +631,22 @@ Hexagon reports: The study uses convex moment geometry to provide sharp relaxed 
 > **Limits：** These bounds are theoretically derived under shape constraints and have not been validated on real ecological data. Their applicability may be limited by assumptions within the convex moment geometry framework.
 
 *OpenAI Codex*　Sources：[Hexagon (2026-12-03)](https://hexagonmath.org/2612.00348v1) (Official)
+
+#### 2026-12-04｜Does there exist a smoothly embedded two-sphere whose knot group is infinite cyclic?
+
+OpenAI reports: OpenAI published a paper on December 4, 2026, constructing a smoothly embedded two-sphere in the standard $S^4$ whose knot group is infinite cyclic. The sphere is topologically isotopic to the equator but bounds no smoothly embedded three-ball, disproving the smooth unknotting conjecture for two-knots.
+
+> **Limits：** This result is specific to the knot group of two-spheres and does not extend to general smooth four-manifolds or topological classification. The construction relies on gluing formulas and annular Khovanov homology, and has not been independently verified or replicated to date.
+
+*OpenAI*　Sources：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/README.md) (Official)
+
+#### 2026-12-04｜For a compact connected oriented four-manifold with nonempty boundary, does its filling space in bidegree (0,0) have finite skein width?
+
+OpenAI reports: For a compact connected oriented four-manifold with nonempty boundary, the space of fillings of bounded skein width spans a finite-dimensional subspace in bidegree (0,0) of the unlifted evaluation. This establishes a finite bound on skein width, providing a structural constraint on four-dimensional manifolds.
+
+> **Limits：** This result is within a specific skein theory framework and applies only to compact connected oriented four-manifolds with nonempty boundary. It does not cover all possible topological structures or boundary types.
+
+*OpenAI*　Sources：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/README.md) (Official)
 
 #### 2026-12-04｜Does the theta divisor of a genus-two curve avoid nonzero points of odd prime order for generic curves of positive p-rank?
 
