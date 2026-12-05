@@ -4,7 +4,7 @@
 
 按时间顺序收录 AI 实际解决或推进了的具体问题。主角是问题，不是模型。
 
-共 270 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
+共 271 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1967,6 +1967,14 @@ OpenAI：OpenAI 于 2026 年 12 月 4 日证明，光滑同伦四维球体在连
 > **边界：** 该结论基于对单调群结构的代数分析，依赖于对光滑四维球体连通和的构造性研究，尚未经过独立验证或广泛接受。
 
 *数学 · OpenAI*　来源：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/README.md) (官方)
+
+#### 2026-12-04｜是否存在一个光滑的四维球面，其 Yamabe 不变量恰好为 -8√2 π？
+
+OpenAI：OpenAI 在 2026 年 12 月 4 日证明，存在一个光滑同伦四维球面，其 Yamabe 不变量为 $-8\sqrt{2}\,\pi$。该构造基于一个完整的 Kähler–Einstein 度量在开曲面上的序列，且通过非阿贝尔单极计数与联络论方法得到了严格上界。这一结果直接反驳了光滑四维庞加莱猜想，因为标准四维球面的 Yamabe 不变量为正，而该例子的不变量为负。
+
+> **边界：** 该结果仅针对特定光滑结构，且未经过独立同行评审。其证明依赖于单极理论和拓扑不变量，尚未被数学界广泛接受。
+
+*数学 · OpenAI*　来源：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/README.md) (官方)
 
 #### 2026-12-05｜是否存在一种构造，使得零和博弈中所有起始标签下的Lemke–Howson路径都呈指数级长度？
 

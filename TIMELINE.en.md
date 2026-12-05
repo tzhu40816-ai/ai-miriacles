@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-270 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+271 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1967,6 +1967,14 @@ OpenAI reports: OpenAI proves on December 4, 2026, that the monoid of oriented s
 > **Limits：** This conclusion relies on algebraic analysis of the monoid structure and is based on constructive studies of connected sums of smooth four-spheres; it has not been independently verified or widely accepted.
 
 *Mathematics · OpenAI*　Sources：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/README.md) (Official)
+
+#### 2026-12-04｜Does there exist a smooth four-dimensional sphere with Yamabe invariant exactly $-8\sqrt{2}\,\pi$?
+
+OpenAI reports: OpenAI proved on December 4, 2026, that there exists a smooth homotopy four-sphere with Yamabe invariant exactly $-8\sqrt{2}\,\pi$. This construction is built from a sequence of metrics derived from a complete Kähler–Einstein metric on an open surface, and the strict upper bound is established via a non-abelian monopole count and a holonomy argument. This result refutes the smooth four-dimensional Poincaré conjecture, since the standard four-sphere has a positive Yamabe invariant while this example has a negative one.
+
+> **Limits：** This result applies only to a specific class of smoothings and has not undergone independent peer review. The proof relies on monopole theory and topological invariants and remains unverified by the broader mathematical community.
+
+*Mathematics · OpenAI*　Sources：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/README.md) (Official)
 
 #### 2026-12-05｜Does there exist a construction that makes the Lemke–Howson paths exponentially long from every starting label in zero-sum games?
 

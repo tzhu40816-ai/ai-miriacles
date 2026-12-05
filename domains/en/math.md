@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-89 entries · [← Back to README](../../README.md)
+90 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -679,4 +679,12 @@ OpenAI reports: OpenAI proves on December 4, 2026, that the monoid of oriented s
 > **Limits：** This conclusion relies on algebraic analysis of the monoid structure and is based on constructive studies of connected sums of smooth four-spheres; it has not been independently verified or widely accepted.
 
 *OpenAI*　Sources：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/README.md) (Official)
+
+#### 2026-12-04｜Does there exist a smooth four-dimensional sphere with Yamabe invariant exactly $-8\sqrt{2}\,\pi$?
+
+OpenAI reports: OpenAI proved on December 4, 2026, that there exists a smooth homotopy four-sphere with Yamabe invariant exactly $-8\sqrt{2}\,\pi$. This construction is built from a sequence of metrics derived from a complete Kähler–Einstein metric on an open surface, and the strict upper bound is established via a non-abelian monopole count and a holonomy argument. This result refutes the smooth four-dimensional Poincaré conjecture, since the standard four-sphere has a positive Yamabe invariant while this example has a negative one.
+
+> **Limits：** This result applies only to a specific class of smoothings and has not undergone independent peer review. The proof relies on monopole theory and topological invariants and remains unverified by the broader mathematical community.
+
+*OpenAI*　Sources：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/README.md) (Official)
 
