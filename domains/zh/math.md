@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 86 条 · [← 返回 README](../../README.md)
+共 89 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -640,6 +640,14 @@ OpenAI：OpenAI 在 2026 年 12 月 4 日发表论文，构造了一个在标准
 
 *OpenAI*　来源：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/README.md) (官方)
 
+#### 2026-12-04｜是否存在光滑四维庞加莱猜想的反例？
+
+OpenAI：OpenAI 在 2026 年 12 月 4 日发表的研究表明，通过 Khovanov 同调理论构造出了一系列光滑同伦四维球面，这些球面在光滑结构上与标准四维球面不同，从而否定了光滑四维庞加莱猜想。研究指出，这些球面在任意柄分解中均需包含一柄和三柄，且移除一个开坐标球后得到的四维紧致球体无法光滑嵌入标准四维球面中，且该性质在与任意光滑同伦四维球面的连通和下仍保持不变。
+
+> **边界：** 该结果基于 Khovanov 同调的构造和柄分解理论，目前尚未被广泛验证或独立复现，且其结论依赖于特定的 skein 模块线性无关性假设，需进一步数学验证。
+
+*OpenAI*　来源：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md) (官方)
+
 #### 2026-12-04｜四维紧致定向流形边界非空时，其填充空间在(0,0)双度下的 skein 宽度是否有限？
 
 OpenAI：在四维紧致定向流形且边界非空的情况下，其填充空间在双度(0,0)中被证明属于有限维子空间，这表明 skein 宽度是有限的，从而为四维流形的结构提供了新的约束。
@@ -655,4 +663,20 @@ Hexagon：在正 p-秩的通用双曲曲线中，雷纳德 θ 分割被证明避
 > **边界：** 该结论仅适用于正 p-秩的通用双曲曲线，且在特征为 2 的情况下需单独处理。此外，该结果依赖于对 Frobenius 特征值分布的分析，且未涵盖所有特征为 2 的情况或所有奇素数的组合。
 
 *GPT-6 Astra (OpenAI)*　来源：[Hexagon (2026-12-04)](https://hexagonmath.org/2612.00380v2) (官方)
+
+#### 2026-12-04｜是否存在无穷多个非微分等价的光滑四维球面？
+
+OpenAI：OpenAI 于2026年12月4日证明，四维球面存在无穷多个互不微分等价的光滑结构，其Yamabe不变量不超过 -8√2 π。该结果基于单调子（monopole）度的多项式依赖关系，从一个具有非零单调子度的球面出发，构造出无限多个光滑结构。
+
+> **边界：** 该结果仅针对Yamabe不变量不超过 -8√2 π 的光滑结构，未覆盖所有光滑结构。其证明依赖于单调子理论和拓扑不变量的构造，尚未经过独立同行评审。
+
+*OpenAI*　来源：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/README.md) (官方)
+
+#### 2026-12-04｜光滑同伦四维球体的连通和单调群是否是有限生成的？
+
+OpenAI：OpenAI 于 2026 年 12 月 4 日证明，光滑同伦四维球体在连通和运算下构成的单调群包含一个自由循环子单调群，且该群不是有限生成的。这一结果表明，该单调群具有无限复杂性，无法通过有限个生成元完全描述。
+
+> **边界：** 该结论基于对单调群结构的代数分析，依赖于对光滑四维球体连通和的构造性研究，尚未经过独立验证或广泛接受。
+
+*OpenAI*　来源：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/README.md) (官方)
 

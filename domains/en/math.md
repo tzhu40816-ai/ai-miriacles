@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-86 entries · [← Back to README](../../README.md)
+89 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -640,6 +640,14 @@ OpenAI reports: OpenAI published a paper on December 4, 2026, constructing a smo
 
 *OpenAI*　Sources：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/README.md) (Official)
 
+#### 2026-12-04｜Do smooth four-dimensional Poincaré conjectures have counterexamples?
+
+OpenAI reports: OpenAI's research from December 4, 2026, constructs a family of smooth homotopy four-spheres using Khovanov homology that disprove the smooth four-dimensional Poincaré conjecture. The surfaces are shown to require both one-handles and three-handles in any handle decomposition. Removing an open coordinate ball yields an exotic compact four-ball that cannot smoothly embed into the standard four-sphere, and this obstruction persists under connected sum with any smooth homotopy four-sphere.
+
+> **Limits：** This result relies on specific constructions in Khovanov homology and handle decomposition theory and has not been independently verified or widely replicated. The conclusion depends on assumptions about linear independence in the rational skein lasagna module, which require further mathematical validation.
+
+*OpenAI*　Sources：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md) (Official)
+
 #### 2026-12-04｜For a compact connected oriented four-manifold with nonempty boundary, does its filling space in bidegree (0,0) have finite skein width?
 
 OpenAI reports: For a compact connected oriented four-manifold with nonempty boundary, the space of fillings of bounded skein width spans a finite-dimensional subspace in bidegree (0,0) of the unlifted evaluation. This establishes a finite bound on skein width, providing a structural constraint on four-dimensional manifolds.
@@ -655,4 +663,20 @@ Hexagon reports: On generic genus-two curves of positive p-rank, the theta divis
 > **Limits：** This result applies only to generic genus-two curves of positive p-rank and does not extend to characteristic two, where all odd orders must be treated separately. The argument relies on the distribution of Frobenius eigenvalues and does not cover all combinations of odd primes or all characteristics.
 
 *GPT-6 Astra (OpenAI)*　Sources：[Hexagon (2026-12-04)](https://hexagonmath.org/2612.00380v2) (Official)
+
+#### 2026-12-04｜Do infinitely many pairwise non-diffeomorphic smoothings of the four-sphere exist?
+
+OpenAI reports: OpenAI proved on December 4, 2026, that the four-sphere admits infinitely many pairwise non-diffeomorphic smoothings with Yamabe invariant at most $-8\sqrt{2}\,\pi$. This result arises from a polynomial dependence of the signed monopole count on the multiplicities of added homotopy four-spheres, starting from a single sphere with nonzero monopole degree.
+
+> **Limits：** The result applies only to smoothings with Yamabe invariant at most $-8\sqrt{2}\,\pi$, and does not cover all smooth structures. The proof relies on monopole theory and topological invariants and has not undergone independent peer review.
+
+*OpenAI*　Sources：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/README.md) (Official)
+
+#### 2026-12-04｜Is the connected-sum monoid of smooth homotopy four-spheres finitely generated?
+
+OpenAI reports: OpenAI proves on December 4, 2026, that the monoid of oriented smooth homotopy four-spheres under connected sum contains a free cyclic submonoid and is not finitely generated. This demonstrates the infinite complexity of the monoid structure, which cannot be fully described by a finite set of generators.
+
+> **Limits：** This conclusion relies on algebraic analysis of the monoid structure and is based on constructive studies of connected sums of smooth four-spheres; it has not been independently verified or widely accepted.
+
+*OpenAI*　Sources：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/README.md) (Official)
 

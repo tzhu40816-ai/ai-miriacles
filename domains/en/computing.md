@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-32 entries · [← Back to README](../../README.md)
+33 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -247,4 +247,12 @@ Hexagon reports: For sufficiently large ranks $r$ and $s$, the Cartesian product
 > **Limits：** The result holds only for sufficiently large ranks, with an absolute constant $s_0$ such that when $ ext{max}(r, s) \ o ext{large}$, the decomposition exists. The exact value of $s_0$ is not provided. The proof was developed with AI assistance (Claude, ChatGPT, Gemini), guided and critically reviewed by the author, but the core mathematical construction is attributed to AI-generated reasoning.
 
 *Claude, ChatGPT, Gemini*　Sources：[Hexagon (2026-12-03)](https://hexagonmath.org/2612.00351v1) (Official)
+
+#### 2026-12-05｜Does there exist a construction that makes the Lemke–Howson paths exponentially long from every starting label in zero-sum games?
+
+Hexagon reports: This work presents a 'doubling construction' that, given a parametrized zero-sum game with ℓ linear pieces for t≥2, constructs a larger zero-sum game of size 2n×2n such that every Lemke–Howson path—over any missing label and tie-breaking rule—has at least ℓ−2 pivots. Applied to von Stengel's rank-1 games with 2^n−1 equilibria, it yields explicit integer-payoff games with O(n) bits of payoff and at least 2^n−3 pivots from each of 4n labels. Path lengths are empirically between 2^{n+1} and 3·2^n−1, and the games remain solvable in polynomial time via linear programming.
+
+> **Limits：** The result relies on AI-assisted step-by-step verification and has not undergone peer review or formal machine checking. While the lower bound on path length is explicit, the scalability and universality across all starting labels remain subject to further scrutiny.
+
+*Claude (Anthropic)*　Sources：[Hexagon (2026-12-05)](https://hexagonmath.org/2612.00487v1) (Official)
 
