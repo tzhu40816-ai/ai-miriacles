@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-90 entries · [← Back to README](../../README.md)
+91 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -687,4 +687,12 @@ OpenAI reports: OpenAI proved on December 4, 2026, that there exists a smooth ho
 > **Limits：** This result applies only to a specific class of smoothings and has not undergone independent peer review. The proof relies on monopole theory and topological invariants and remains unverified by the broader mathematical community.
 
 *OpenAI*　Sources：[OpenAI (2026-12-04)](https://github.com/openai/math/blob/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/README.md) (Official)
+
+#### 2026-12-05｜Are counterexamples to Happel's summand conjecture known?
+
+Hexagon reports: In representation theory, Happel (1995) conjectured that a selforthogonal module of finite projective dimension has at most as many pairwise nonisomorphic indecomposable summands as the algebra has isomorphism classes of simple modules. This paper constructs counterexamples using AI tools (GPT-6-Pro and Codex), proving the conjecture false. It demonstrates the existence of selforthogonal modules with more pairwise nonisomorphic indecomposable summands than the number of isomorphism classes of simple modules, thus disproving the conjecture.
+
+> **Limits：** This result is based on AI-generated mathematical text and has not undergone peer review. No formal verification (e.g., in Lean) or complete proof path is provided. Its mathematical rigor depends on the AI's ability to reason through complex algebraic structures, and remains unverified independently.
+
+*GPT-6-Pro, Codex*　Sources：[Hexagon (2026-12-05)](https://hexagonmath.org/2612.00528v1) (Official)
 

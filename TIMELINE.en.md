@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-271 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+272 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1983,4 +1983,12 @@ Hexagon reports: This work presents a 'doubling construction' that, given a para
 > **Limits：** The result relies on AI-assisted step-by-step verification and has not undergone peer review or formal machine checking. While the lower bound on path length is explicit, the scalability and universality across all starting labels remain subject to further scrutiny.
 
 *Algorithms & software · Claude (Anthropic)*　Sources：[Hexagon (2026-12-05)](https://hexagonmath.org/2612.00487v1) (Official)
+
+#### 2026-12-05｜Are counterexamples to Happel's summand conjecture known?
+
+Hexagon reports: In representation theory, Happel (1995) conjectured that a selforthogonal module of finite projective dimension has at most as many pairwise nonisomorphic indecomposable summands as the algebra has isomorphism classes of simple modules. This paper constructs counterexamples using AI tools (GPT-6-Pro and Codex), proving the conjecture false. It demonstrates the existence of selforthogonal modules with more pairwise nonisomorphic indecomposable summands than the number of isomorphism classes of simple modules, thus disproving the conjecture.
+
+> **Limits：** This result is based on AI-generated mathematical text and has not undergone peer review. No formal verification (e.g., in Lean) or complete proof path is provided. Its mathematical rigor depends on the AI's ability to reason through complex algebraic structures, and remains unverified independently.
+
+*Mathematics · GPT-6-Pro, Codex*　Sources：[Hexagon (2026-12-05)](https://hexagonmath.org/2612.00528v1) (Official)
 
