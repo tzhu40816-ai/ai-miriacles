@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-33 entries · [← Back to README](../../README.md)
+34 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -255,4 +255,12 @@ Hexagon reports: This work presents a 'doubling construction' that, given a para
 > **Limits：** The result relies on AI-assisted step-by-step verification and has not undergone peer review or formal machine checking. While the lower bound on path length is explicit, the scalability and universality across all starting labels remain subject to further scrutiny.
 
 *Claude (Anthropic)*　Sources：[Hexagon (2026-12-05)](https://hexagonmath.org/2612.00487v1) (Official)
+
+#### 2026-12-05｜Does Conway's Thrackle Conjecture hold for n ≤ 14?
+
+Hexagon reports: By complete enumeration of all 40 minimal 13-vertex bicycles and 48 minimal 14-vertex bicycles, the paper proves that Conway's Thrackle Conjecture holds for all n ≤ 14: every thrackleable graph on n vertices has at most n edges.
+
+> **Limits：** This result is limited to n ≤ 14 and does not establish the conjecture for all n. It relies on exhaustive enumeration of bicycle graphs and does not provide a general constructive proof.
+
+*Hexagon*　Sources：[Hexagon (2026-12-05)](https://hexagonmath.org/2612.00533v1) (Official)
 
