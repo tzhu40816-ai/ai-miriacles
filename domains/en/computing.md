@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-34 entries · [← Back to README](../../README.md)
+36 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -263,4 +263,20 @@ Hexagon reports: By complete enumeration of all 40 minimal 13-vertex bicycles an
 > **Limits：** This result is limited to n ≤ 14 and does not establish the conjecture for all n. It relies on exhaustive enumeration of bicycle graphs and does not provide a general constructive proof.
 
 *Hexagon*　Sources：[Hexagon (2026-12-05)](https://hexagonmath.org/2612.00533v1) (Official)
+
+#### 2026-12-06｜Is finding a winning committee NP-hard under consistency and two-party agreement?
+
+Hexagon reports: This work proves that finding a winning committee is NP-hard for every consistent approval-based committee rule that satisfies two-party agreement. The result is established via a reduction from Exact Cover by 3-Sets, and verified using a Lean formalization that checks whether any returned committee encodes an exact cover precisely when one exists. The analysis applies to elections with as many voters as seats, at least two seats, and two parties each fielding enough candidates to fill all seats. The rule does not need to be anonymous or neutral.
+
+> **Limits：** The result is based on formalized proofs and has not undergone external expert peer review. The full proof details may not be widely verified. Additionally, the paper explicitly states that the proofs, computations, formalization, and code were produced by AI models under the author's direction, raising questions about the extent of human oversight and independent validation, though no independent verification is provided.
+
+*Hexagon*　Sources：[Hexagon (2026-12-06)](https://hexagonmath.org/2612.00555v1) (Official)
+
+#### 2026-12-06｜Does a linear upper bound on shares exist in secret sharing schemes under bounded-arity and fixed-depth copy lemma relaxations?
+
+Hexagon reports: For any access structure and fixed depth $k$, a normalized polymatroid is constructed that extends along any prescribed history of at most $k$ tuple copies. The maximum share at the root is shown to be $2^k b_k n$, where $b_0 = 1$ and $b_k = (5 \cdot 3^{k-1} + 1)/2$ for $k \geq 1$. This implies that even the intersection of all depth-$k$ relaxations has a linear ceiling for fixed $k$, though the bound grows exponentially with $k$.
+
+> **Limits：** This result applies only to fixed-depth copy lemma relaxations and relies on a specific polymatroid construction. The bound is on the root share and does not cover all possible access structures or more complex sharing schemes. Furthermore, the result does not establish universality across all depths $k$, and higher-depth nonlinear behavior remains unexcluded.
+
+*Codex, Antigravity, Lean 4*　Sources：[Hexagon (2026-12-06)](https://hexagonmath.org/2612.00562v1) (Official)
 

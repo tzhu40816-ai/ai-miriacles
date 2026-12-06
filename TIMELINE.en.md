@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-273 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+275 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -1999,4 +1999,20 @@ Hexagon reports: In representation theory, Happel (1995) conjectured that a self
 > **Limits：** This result is based on AI-generated mathematical text and has not undergone peer review. No formal verification (e.g., in Lean) or complete proof path is provided. Its mathematical rigor depends on the AI's ability to reason through complex algebraic structures, and remains unverified independently.
 
 *Mathematics · GPT-6-Pro, Codex*　Sources：[Hexagon (2026-12-05)](https://hexagonmath.org/2612.00528v1) (Official)
+
+#### 2026-12-06｜Is finding a winning committee NP-hard under consistency and two-party agreement?
+
+Hexagon reports: This work proves that finding a winning committee is NP-hard for every consistent approval-based committee rule that satisfies two-party agreement. The result is established via a reduction from Exact Cover by 3-Sets, and verified using a Lean formalization that checks whether any returned committee encodes an exact cover precisely when one exists. The analysis applies to elections with as many voters as seats, at least two seats, and two parties each fielding enough candidates to fill all seats. The rule does not need to be anonymous or neutral.
+
+> **Limits：** The result is based on formalized proofs and has not undergone external expert peer review. The full proof details may not be widely verified. Additionally, the paper explicitly states that the proofs, computations, formalization, and code were produced by AI models under the author's direction, raising questions about the extent of human oversight and independent validation, though no independent verification is provided.
+
+*Algorithms & software · Hexagon*　Sources：[Hexagon (2026-12-06)](https://hexagonmath.org/2612.00555v1) (Official)
+
+#### 2026-12-06｜Does a linear upper bound on shares exist in secret sharing schemes under bounded-arity and fixed-depth copy lemma relaxations?
+
+Hexagon reports: For any access structure and fixed depth $k$, a normalized polymatroid is constructed that extends along any prescribed history of at most $k$ tuple copies. The maximum share at the root is shown to be $2^k b_k n$, where $b_0 = 1$ and $b_k = (5 \cdot 3^{k-1} + 1)/2$ for $k \geq 1$. This implies that even the intersection of all depth-$k$ relaxations has a linear ceiling for fixed $k$, though the bound grows exponentially with $k$.
+
+> **Limits：** This result applies only to fixed-depth copy lemma relaxations and relies on a specific polymatroid construction. The bound is on the root share and does not cover all possible access structures or more complex sharing schemes. Furthermore, the result does not establish universality across all depths $k$, and higher-depth nonlinear behavior remains unexcluded.
+
+*Algorithms & software · Codex, Antigravity, Lean 4*　Sources：[Hexagon (2026-12-06)](https://hexagonmath.org/2612.00562v1) (Official)
 
