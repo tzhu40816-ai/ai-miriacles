@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 275 条，覆盖 1956–2026。Currently 275 entries, 1956–2026.
+当前 277 条，覆盖 1956–2026。Currently 277 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,11 +33,11 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 107 |
+| [2026](TIMELINE.md#2026) | 109 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 91 |
+| 数学 / Mathematics | 93 |
 | 算法与软件 / Algorithms & software | 36 |
 | 博弈 / Games | 28 |
 | 医学 / Medicine | 23 |
@@ -53,6 +53,8 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 ## 最近新增 / Most recent
 
+- 2026-12-06｜是否存在一个保守网络，其多稳态区域不单连通？
+- 2026-12-06｜在负基本判别式中正比例的三次域上，椭圆曲线19a3的二次扭曲是否具有零秩和一秩？
 - 2026-12-06｜在一致性与两党协议条件下，寻找获胜委员会是否为NP难问题？
 - 2026-12-06｜固定深度复制引理松弛下秘密共享方案中份额的线性上界是否成立？
 - 2026-12-05｜是否存在一种构造，使得零和博弈中所有起始标签下的Lemke–Howson路径都呈指数级长度？
@@ -63,8 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-04｜四维紧致定向流形边界非空时，其填充空间在(0,0)双度下的 skein 宽度是否有限？
 - 2026-12-04｜奇数阶 torsion 点是否被双曲曲线的雷纳德 θ 分割所避开？
 - 2026-12-04｜是否存在无穷多个非微分等价的光滑四维球面？
-- 2026-12-04｜光滑同伦四维球体的连通和单调群是否是有限生成的？
-- 2026-12-04｜是否存在一个光滑的四维球面，其 Yamabe 不变量恰好为 -8√2 π？
 
 ## 仓库结构 / Structure
 

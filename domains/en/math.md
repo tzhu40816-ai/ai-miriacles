@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-91 entries · [← Back to README](../../README.md)
+93 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -695,4 +695,20 @@ Hexagon reports: In representation theory, Happel (1995) conjectured that a self
 > **Limits：** This result is based on AI-generated mathematical text and has not undergone peer review. No formal verification (e.g., in Lean) or complete proof path is provided. Its mathematical rigor depends on the AI's ability to reason through complex algebraic structures, and remains unverified independently.
 
 *GPT-6-Pro, Codex*　Sources：[Hexagon (2026-12-05)](https://hexagonmath.org/2612.00528v1) (Official)
+
+#### 2026-12-06｜Does there exist a conservative network whose multistationarity region is not simply connected?
+
+Hexagon reports: This work presents a conservative network with three species and five reactions that satisfies all the hypotheses of Telek and Feliu—such as the existence of a strict separating hyperplane for the support of its critical polynomial—but whose multistationarity region is not simply connected, refuting their conjecture that such regions are contractible. The non-simply-connected nature is demonstrated by an explicit polygonal loop of multistationary parameters with winding number one, and the non-contractibility is formally verified in Lean 4.
+
+> **Limits：** The result relies on AI-generated text and formal verification, with Lean 4 statements verified by Palomar but without independent peer review. AI tools (e.g., GPT 6.2, Fable 5.2, Gemini Neon) were used in drafting and formalization, though the extent of their involvement in the logical derivation remains unspecified, raising questions about the mathematical rigor of the result.
+
+*Hexagon*　Sources：[Hexagon (2026-12-06)](https://hexagonmath.org/2612.00581v2) (Official)
+
+#### 2026-12-06｜Do quadratic twists of the elliptic curve 19a3 have rank zero and rank one over positive proportions of non-Galois cubic fields of negative discriminant?
+
+Hexagon reports: For a positive proportion of negative fundamental discriminants $d$, the quadratic twist of the elliptic curve $19\mathrm{a}3$ has rank zero over a positive proportion of non-Galois cubic fields of negative discriminant and rank one over another. Both analytic and algebraic ranks take these values. The proportions have positive lower limits when ordered by absolute discriminant. The full 3-Selmer group vanishes in the rank-zero family, providing a cubic analogue of Goldfeld's rank question.
+
+> **Limits：** This result is based on AI-generated proofs and computations, and has not yet been reviewed by experts. The author states they understand the statements but not every proof step. AI models were involved in formalization (Lean), computation, and text generation under the author's direction, but the exact scope of AI contribution remains unspecified.
+
+*OpenAI; Anthropic*　Sources：[Hexagon (2026-12-06)](https://hexagonmath.org/2612.00556v1) (Official)
 
