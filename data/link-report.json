@@ -1,12 +1,22 @@
 {
-  "checked_at": "2026-11-30T19:27:38.366Z",
-  "total": 341,
-  "unique_urls": 315,
+  "checked_at": "2026-12-07T19:51:50.923Z",
+  "total": 365,
+  "unique_urls": 339,
   "broken": [],
   "blocked_by_site": [
     {
       "id": "2025-icpc-world-finals",
       "url": "https://www.techrepublic.com/article/openai-deepmind-icpc-2025-results/",
+      "status": 403
+    },
+    {
+      "id": "2025-kosmos",
+      "url": "https://www.hpcwire.com/aiwire/2025/11/07/futurehouse-spins-out-edison-scientific-launches-kosmos-ai-for-research/",
+      "status": 403
+    },
+    {
+      "id": "2025-noaa-ai-weather",
+      "url": "https://www.hpcwire.com/aiwire/2025/12/17/noaa-deploys-new-generation-of-ai-driven-global-weather-models/",
       "status": 403
     },
     {
@@ -30,16 +40,5 @@
       "status": 403
     }
   ],
-  "unverified": [
-    {
-      "id": "2026-11-24-the-logarithmic-exponent-of-integer-multiplication-on-tape-eb1d72",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/README.md",
-      "status": 503
-    },
-    {
-      "id": "2026-valiant-vp-vnp-separation-claims",
-      "url": "https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/README.md",
-      "status": 503
-    }
-  ]
+  "unverified": []
 }
