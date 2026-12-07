@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-93 entries · [← Back to README](../../README.md)
+94 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -711,4 +711,12 @@ Hexagon reports: For a positive proportion of negative fundamental discriminants
 > **Limits：** This result is based on AI-generated proofs and computations, and has not yet been reviewed by experts. The author states they understand the statements but not every proof step. AI models were involved in formalization (Lean), computation, and text generation under the author's direction, but the exact scope of AI contribution remains unspecified.
 
 *OpenAI; Anthropic*　Sources：[Hexagon (2026-12-06)](https://hexagonmath.org/2612.00556v1) (Official)
+
+#### 2026-12-07｜Does the ReLU and Softplus neural network Shapley–Bellman equation exhibit exact critical phase transitions?
+
+Hexagon reports: In the depth-flow renormalization group (RG) analysis, closed-form critical MDP trajectories are derived in three benchmark classes. An exact period-doubling (Néel) phase boundary is found in alternating Max–Min games, and an exact β-function ζ(3) governs algebraic self-cooling at the critical Gaussian ReLU fixed point (σ_w = √2), with cooling rate ∼ t^{-1/3}. This provides a mathematically rigorous description of critical behavior in deep network dynamics.
+
+> **Limits：** The result is derived under specific network architectures and weight distributions (σ_w = √2), and its universality has not been verified across broader network designs or training regimes. Stability of the critical point beyond this regime remains unproven.
+
+*hexagon*　Sources：[Hexagon (2026-12-07)](https://hexagonmath.org/2612.00683v1) (Official)
 

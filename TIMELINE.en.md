@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-277 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+278 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2031,4 +2031,12 @@ Hexagon reports: For any access structure and fixed depth $k$, a normalized poly
 > **Limits：** This result applies only to fixed-depth copy lemma relaxations and relies on a specific polymatroid construction. The bound is on the root share and does not cover all possible access structures or more complex sharing schemes. Furthermore, the result does not establish universality across all depths $k$, and higher-depth nonlinear behavior remains unexcluded.
 
 *Algorithms & software · Codex, Antigravity, Lean 4*　Sources：[Hexagon (2026-12-06)](https://hexagonmath.org/2612.00562v1) (Official)
+
+#### 2026-12-07｜Does the ReLU and Softplus neural network Shapley–Bellman equation exhibit exact critical phase transitions?
+
+Hexagon reports: In the depth-flow renormalization group (RG) analysis, closed-form critical MDP trajectories are derived in three benchmark classes. An exact period-doubling (Néel) phase boundary is found in alternating Max–Min games, and an exact β-function ζ(3) governs algebraic self-cooling at the critical Gaussian ReLU fixed point (σ_w = √2), with cooling rate ∼ t^{-1/3}. This provides a mathematically rigorous description of critical behavior in deep network dynamics.
+
+> **Limits：** The result is derived under specific network architectures and weight distributions (σ_w = √2), and its universality has not been verified across broader network designs or training regimes. Stability of the critical point beyond this regime remains unproven.
+
+*Mathematics · hexagon*　Sources：[Hexagon (2026-12-07)](https://hexagonmath.org/2612.00683v1) (Official)
 
