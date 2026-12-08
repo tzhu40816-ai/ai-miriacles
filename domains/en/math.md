@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-94 entries · [← Back to README](../../README.md)
+95 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -719,4 +719,12 @@ Hexagon reports: In the depth-flow renormalization group (RG) analysis, closed-f
 > **Limits：** The result is derived under specific network architectures and weight distributions (σ_w = √2), and its universality has not been verified across broader network designs or training regimes. Stability of the critical point beyond this regime remains unproven.
 
 *hexagon*　Sources：[Hexagon (2026-12-07)](https://hexagonmath.org/2612.00683v1) (Official)
+
+#### 2026-12-08｜Does any rectangle exist that is tiled by exactly five congruent copies of a non-rectangular polyomino?
+
+Hexagon reports: This work proves that no rectangle can be tiled by exactly five congruent copies of a non-rectangular polyomino, allowing rotations and reflections. The proof relies on an analysis of corner cell configurations within the rectangle and a case-by-case exclusion of configurations where corner cells are distributed across different tiles. The result is formally verified in pure-kernel Lean 4 + Mathlib without relying on search methods, and all key claims are unconditionally verified.
+
+> **Limits：** This result only addresses the case of exactly five congruent non-rectangular polyominoes. It does not address whether any polyomino has an odd order greater than 5. The open question of whether a polyomino of odd order greater than 5 exists remains unresolved.
+
+*Anthropic Claude, Google Gemini, OpenAI GPT*　Sources：[Hexagon (2026-12-08)](https://hexagonmath.org/2612.00732v1) (Official)
 

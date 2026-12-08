@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 278 条，覆盖 1956–2026。Currently 278 entries, 1956–2026.
+当前 281 条，覆盖 1956–2026。Currently 281 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,12 +33,12 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 110 |
+| [2026](TIMELINE.md#2026) | 113 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 94 |
-| 算法与软件 / Algorithms & software | 36 |
+| 数学 / Mathematics | 95 |
+| 算法与软件 / Algorithms & software | 38 |
 | 博弈 / Games | 28 |
 | 医学 / Medicine | 23 |
 | 生物 / Biology | 23 |
@@ -53,6 +53,9 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 ## 最近新增 / Most recent
 
+- 2026-12-08｜是否存在至少 n - O(n^{3/4}) 个在 {-1,1}^n 中正交的向量？
+- 2026-12-08｜是否存在对谱Chvátal猜想H的反例？
+- 2026-12-08｜是否存在由五个全等非矩形多米诺骨牌覆盖的矩形？
 - 2026-12-07｜ReLU 和 Softplus 网络的谢泼-贝尔曼方程中是否存在精确的临界相变点？
 - 2026-12-06｜是否存在一个保守网络，其多稳态区域不单连通？
 - 2026-12-06｜在负基本判别式中正比例的三次域上，椭圆曲线19a3的二次扭曲是否具有零秩和一秩？
@@ -62,9 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-05｜n ≤ 14 时，康威图论猜想是否成立？
 - 2026-12-05｜Happel的和数猜想是否被反例推翻？
 - 2026-12-04｜是否存在一个光滑嵌入的二维球面，其结群为无限循环群？
-- 2026-12-04｜是否存在光滑四维庞加莱猜想的反例？
-- 2026-12-04｜四维紧致定向流形边界非空时，其填充空间在(0,0)双度下的 skein 宽度是否有限？
-- 2026-12-04｜奇数阶 torsion 点是否被双曲曲线的雷纳德 θ 分割所避开？
 
 ## 仓库结构 / Structure
 

@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-36 entries · [← Back to README](../../README.md)
+38 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -279,4 +279,20 @@ Hexagon reports: For any access structure and fixed depth $k$, a normalized poly
 > **Limits：** This result applies only to fixed-depth copy lemma relaxations and relies on a specific polymatroid construction. The bound is on the root share and does not cover all possible access structures or more complex sharing schemes. Furthermore, the result does not establish universality across all depths $k$, and higher-depth nonlinear behavior remains unexcluded.
 
 *Codex, Antigravity, Lean 4*　Sources：[Hexagon (2026-12-06)](https://hexagonmath.org/2612.00562v1) (Official)
+
+#### 2026-12-08｜Does there exist at least n - O(n^{3/4}) pairwise orthogonal vectors in {-1,1}^n for every positive multiple n of four?
+
+Hexagon reports: For every positive multiple n of four, the study proves the existence of at least n - O(n^{3/4}) pairwise orthogonal vectors in {-1,1}^n. This provides an asymptotic lower bound for the Hadamard conjecture, showing that a partial Hadamard matrix with a prescribed number of columns can have asymptotically as many rows as columns, advancing understanding of orthogonal vector structures in combinatorial design theory.
+
+> **Limits：** This result is asymptotic and does not prove the existence of Hadamard matrices for all multiples of four. The error term O(n^{3/4}) remains unrefined, so it does not constitute a full resolution of the Hadamard conjecture.
+
+*OpenAI ChatGPT and Codex*　Sources：[Hexagon (2026-12-08)](https://hexagonmath.org/2612.00752v1) (Official)
+
+#### 2026-12-08｜Do counterexamples exist to the spectral Chvátal conjecture H?
+
+Hexagon reports: This work constructs a counterexample using a 92-element ground set, with a positive semidefinite, trace-one matrix whose entries vanish on disjoint pairs and whose objective exceeds the largest star. This refutes Ellis, Filmus and Friedgut's spectral Chvátal conjecture H, showing that the optimized weighted Hoffman bound is not tight for the disjointness graph of every hereditary set family. The counterexample is verified and formalized in Lean, demonstrating that the bound is not tight in general.
+
+> **Limits：** The result relies on AI-generated mathematical reasoning, and although formally verified in Lean, the overall mathematical rigor depends on independent validation. The paper explicitly states that AI agents (e.g., ChatGPT and Gemini) contributed to construction, simplification, and verification, but does not provide a fully independent, reproducible proof path.
+
+*Hexagon*　Sources：[Hexagon (2026-12-08)](https://hexagonmath.org/2612.00756v1) (Official)
 
