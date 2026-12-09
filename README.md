@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 281 条，覆盖 1956–2026。Currently 281 entries, 1956–2026.
+当前 282 条，覆盖 1956–2026。Currently 282 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,7 +33,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 113 |
+| [2026](TIMELINE.md#2026) | 114 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
@@ -47,12 +47,13 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 机器人与自主系统 / Robotics & autonomy | 11 |
 | 地球与气候 / Earth & climate | 8 |
 | 化学 / Chemistry | 6 |
-| 天文 / Astronomy | 5 |
+| 天文 / Astronomy | 6 |
 | 材料 / Materials | 5 |
 | 其他 / Other | 1 |
 
 ## 最近新增 / Most recent
 
+- 2026-12-08｜AI能否在公开天文数据中发现新的矮行星候选体？
 - 2026-12-08｜是否存在至少 n - O(n^{3/4}) 个在 {-1,1}^n 中正交的向量？
 - 2026-12-08｜是否存在对谱Chvátal猜想H的反例？
 - 2026-12-08｜是否存在由五个全等非矩形多米诺骨牌覆盖的矩形？
@@ -64,7 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-05｜是否存在一种构造，使得零和博弈中所有起始标签下的Lemke–Howson路径都呈指数级长度？
 - 2026-12-05｜n ≤ 14 时，康威图论猜想是否成立？
 - 2026-12-05｜Happel的和数猜想是否被反例推翻？
-- 2026-12-04｜是否存在一个光滑嵌入的二维球面，其结群为无限循环群？
 
 ## 仓库结构 / Structure
 

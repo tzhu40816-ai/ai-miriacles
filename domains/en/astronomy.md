@@ -2,7 +2,7 @@
 
 # Astronomy: problems AI has solved
 
-5 entries · [← Back to README](../../README.md)
+6 entries · [← Back to README](../../README.md)
 
 #### 2017-12-14｜Are there undiscovered planets hiding in existing telescope data?
 
@@ -39,4 +39,12 @@ Brice Ménard reports working with Claude Science to combine and calibrate UV su
 > **Limits：** About a third of the sky is filled by predictions rather than new UV observations; the researcher guided, checked and corrected the work.
 
 *Claude Science + Brice Ménard*　Sources：[Anthropic / Brice Ménard](https://www.anthropic.com/research/the-missing-map-of-the-sky) (Official)
+
+#### 2026-12-08｜Can AI discover new dwarf planet candidates in public astronomical data?
+
+Anthropic reports: After systematic searches across multiple astronomical archives—including TESS, Zwicky Transient Facility, and Pan-STARRS—Claude identified a bright new dwarf planet candidate in under five hours, and confirmed its presence across multiple time periods and fields. The object was independently detected in 2022–2023 TESS data and 2010–2014 Pan-STARRS data. The discovery was validated by experts Matt Holman and Mario Jurić and submitted to the Minor Planet Center, forming a reproducible and independent observational record.
+
+> **Limits：** This discovery remains a candidate and has not yet been formally confirmed by the International Astronomical Union (IAU), and full orbital parameters or clear distinctions from known bodies have not been established.
+
+*Claude*　Sources：[Anthropic (2026-12-08)](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) (Official)
 

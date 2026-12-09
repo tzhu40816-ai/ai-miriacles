@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-281 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+282 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2039,6 +2039,14 @@ Hexagon reports: In the depth-flow renormalization group (RG) analysis, closed-f
 > **Limits：** The result is derived under specific network architectures and weight distributions (σ_w = √2), and its universality has not been verified across broader network designs or training regimes. Stability of the critical point beyond this regime remains unproven.
 
 *Mathematics · hexagon*　Sources：[Hexagon (2026-12-07)](https://hexagonmath.org/2612.00683v1) (Official)
+
+#### 2026-12-08｜Can AI discover new dwarf planet candidates in public astronomical data?
+
+Anthropic reports: After systematic searches across multiple astronomical archives—including TESS, Zwicky Transient Facility, and Pan-STARRS—Claude identified a bright new dwarf planet candidate in under five hours, and confirmed its presence across multiple time periods and fields. The object was independently detected in 2022–2023 TESS data and 2010–2014 Pan-STARRS data. The discovery was validated by experts Matt Holman and Mario Jurić and submitted to the Minor Planet Center, forming a reproducible and independent observational record.
+
+> **Limits：** This discovery remains a candidate and has not yet been formally confirmed by the International Astronomical Union (IAU), and full orbital parameters or clear distinctions from known bodies have not been established.
+
+*Astronomy · Claude*　Sources：[Anthropic (2026-12-08)](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) (Official)
 
 #### 2026-12-08｜Does there exist at least n - O(n^{3/4}) pairwise orthogonal vectors in {-1,1}^n for every positive multiple n of four?
 

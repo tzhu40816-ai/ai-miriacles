@@ -2,7 +2,7 @@
 
 # 天文：AI 解决的问题
 
-共 5 条 · [← 返回 README](../../README.md)
+共 6 条 · [← 返回 README](../../README.md)
 
 #### 2017-12-14｜已有的望远镜数据里，还藏着没被发现的行星吗？
 
@@ -39,4 +39,12 @@ Brice Ménard 报告，他与 Claude Science 整合、校准多组紫外巡天�
 > **边界：** 约三分之一天区由模型预测补全，不是新获得的紫外观测；研究者参与规划、检查和纠错。
 
 *Claude Science + Brice Ménard*　来源：[Anthropic / Brice Ménard](https://www.anthropic.com/research/the-missing-map-of-the-sky) (官方)
+
+#### 2026-12-08｜AI能否在公开天文数据中发现新的矮行星候选体？
+
+Anthropic：在对多个天文档案（如TESS、Zwicky Transient Facility和Pan-STARRS）进行系统性搜索后，Claude在不到五小时内识别出一个异常明亮的矮行星候选体，并在多个时间点和观测场中重复验证其存在，包括2022至2023年的TESS数据和2010至2014年的Pan-STARRS数据。该发现经两位专家（Matt Holman和Mario Jurić）验证，并提交至国际小行星中心（Minor Planet Center），构成独立且可重复的观测证据。
+
+> **边界：** 该发现仍被列为候选体，尚未经过国际天文学联合会（IAU）的正式确认，且未提供完整的轨道参数或与其他已知天体的明确区别。
+
+*Claude*　来源：[Anthropic (2026-12-08)](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) (官方)
 
