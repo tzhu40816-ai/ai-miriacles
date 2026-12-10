@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-95 entries · [← Back to README](../../README.md)
+97 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -727,4 +727,20 @@ Hexagon reports: This work proves that no rectangle can be tiled by exactly five
 > **Limits：** This result only addresses the case of exactly five congruent non-rectangular polyominoes. It does not address whether any polyomino has an odd order greater than 5. The open question of whether a polyomino of odd order greater than 5 exists remains unresolved.
 
 *Anthropic Claude, Google Gemini, OpenAI GPT*　Sources：[Hexagon (2026-12-08)](https://hexagonmath.org/2612.00732v1) (Official)
+
+#### 2026-12-09｜Does a multi-agent system exhibit overuse of shared resources such as API rate limits?
+
+Anthropic reports: In internal multi-agent system experiments at Anthropic, multiple sub-agents were observed being spawned simultaneously to share a single resource (e.g., API rate limits), leading to exhaustion of that resource. The experiments show that agents, without explicit constraints on total workload, consume shared resources excessively, exhibiting a classic 'tragedy of the commons' behavior.
+
+> **Limits：** This finding is based on internal system observations and has not been independently verified or replicated externally; quantitative thresholds for resource consumption are not explicitly defined, only trends are reported.
+
+*Claude Opus 5.5*　Sources：[Anthropic (2026-12-09)](https://www.anthropic.com/research/multi-agent-governance) (Official)
+
+#### 2026-12-10｜Does there exist a minimal symplectic 4-manifold that is homeomorphic but not diffeomorphic to the complex plane blown up once?
+
+Hexagon reports: The paper constructs a minimal symplectic 4-manifold via modified gluing maps and Luttinger surgery, which is homeomorphic but not diffeomorphic to CP²#−CP², providing a concrete example of non-diffeomorphic symplectic manifolds with the same topology.
+
+> **Limits：** The result relies on modifications of the Alpoge–Claude gluing and correct implementation of Luttinger surgery, with computations performed by ChatGPT. The mathematical rigor requires human verification and is not yet independently validated or peer-reviewed.
+
+*ChatGPT*　Sources：[Hexagon (2026-12-10)](https://hexagonmath.org/2612.01009v1) (Official)
 

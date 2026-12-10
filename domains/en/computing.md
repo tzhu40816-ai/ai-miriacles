@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-38 entries · [← Back to README](../../README.md)
+41 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -295,4 +295,28 @@ Hexagon reports: This work constructs a counterexample using a 92-element ground
 > **Limits：** The result relies on AI-generated mathematical reasoning, and although formally verified in Lean, the overall mathematical rigor depends on independent validation. The paper explicitly states that AI agents (e.g., ChatGPT and Gemini) contributed to construction, simplification, and verification, but does not provide a fully independent, reproducible proof path.
 
 *Hexagon*　Sources：[Hexagon (2026-12-08)](https://hexagonmath.org/2612.00756v1) (Official)
+
+#### 2026-12-09｜How much water and electricity does it actually take to answer an AI query?
+
+OpenAI reports: OpenAI released a study based on real user requests and data center records, providing the first industry-wide estimate of both water and electricity consumption for answering queries in ChatGPT and Codex. The results show that the energy and water usage vary significantly depending on the query, with a large gap between median and average usage due to a small fraction of long, computationally intensive tasks.
+
+> **Limits：** This study is based on data from July 2026 and does not cover all query types or long-term usage patterns. It does not provide exact formulas for individual queries, only statistical distributions and trends.
+
+*OpenAI*　Sources：[OpenAI (2026-12-09)](https://openai.com/index/how-much-water-and-electricity-does-ai-use) (Official)
+
+#### 2026-12-10｜Does the 510-vertex unit-distance graph have chromatic number five?
+
+Hexagon reports: The study verifies that the 510-vertex unit-distance graph from Heule's CNP-SAT archive has chromatic number five. A Lean-based check confirms a five-coloring on all 2,504 edges and refutes the four-coloring formula with 10,529 clauses via 41,633 additions. All checks are based on three standard Lean axioms and compose into a finite-graph theorem.
+
+> **Limits：** This verification is a re-verification of a known benchmark and does not improve the known upper bound for the chromatic number of the plane.
+
+*Lean*　Sources：[Hexagon (2026-12-10)](https://hexagonmath.org/2612.01004v1) (Official)
+
+#### 2026-12-10｜Can four CZ gates achieve exact measurement-free three-qubit recovery on any connectivity graph?
+
+Hexagon reports: On the complete-graph connectivity (K₃), the maximum fidelity ceiling for four CZ gates is proven analytically to be cos²(π/8) ≈ 0.853553 across all 81 ordered four-CZ circuits. This establishes that four CZ gates are insufficient for exact recovery on any connectivity graph, while five CZ gates are both necessary and sufficient. The result is derived under fixed repetition encoding, uniform four-sector mean, and no ancillas or reset, and extends to local unital CPTP maps via Kümmerer–Maassen/Landau–Streater decomposition.
+
+> **Limits：** This bound holds only under ideal conditions: no ancillas, no noise, fixed repetition encoding, and complete-graph connectivity. Local non-unital entanglement-breaking channels or persistent auxiliary qubits can lift the ceiling, suggesting the bound may not hold under broader noise or resource conditions.
+
+*Hexagon*　Sources：[Hexagon (2026-12-10)](https://hexagonmath.org/2612.01016v1) (Official)
 

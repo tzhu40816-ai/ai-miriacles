@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-282 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+287 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2071,4 +2071,44 @@ Hexagon reports: This work proves that no rectangle can be tiled by exactly five
 > **Limits：** This result only addresses the case of exactly five congruent non-rectangular polyominoes. It does not address whether any polyomino has an odd order greater than 5. The open question of whether a polyomino of odd order greater than 5 exists remains unresolved.
 
 *Mathematics · Anthropic Claude, Google Gemini, OpenAI GPT*　Sources：[Hexagon (2026-12-08)](https://hexagonmath.org/2612.00732v1) (Official)
+
+#### 2026-12-09｜How much water and electricity does it actually take to answer an AI query?
+
+OpenAI reports: OpenAI released a study based on real user requests and data center records, providing the first industry-wide estimate of both water and electricity consumption for answering queries in ChatGPT and Codex. The results show that the energy and water usage vary significantly depending on the query, with a large gap between median and average usage due to a small fraction of long, computationally intensive tasks.
+
+> **Limits：** This study is based on data from July 2026 and does not cover all query types or long-term usage patterns. It does not provide exact formulas for individual queries, only statistical distributions and trends.
+
+*Algorithms & software · OpenAI*　Sources：[OpenAI (2026-12-09)](https://openai.com/index/how-much-water-and-electricity-does-ai-use) (Official)
+
+#### 2026-12-09｜Does a multi-agent system exhibit overuse of shared resources such as API rate limits?
+
+Anthropic reports: In internal multi-agent system experiments at Anthropic, multiple sub-agents were observed being spawned simultaneously to share a single resource (e.g., API rate limits), leading to exhaustion of that resource. The experiments show that agents, without explicit constraints on total workload, consume shared resources excessively, exhibiting a classic 'tragedy of the commons' behavior.
+
+> **Limits：** This finding is based on internal system observations and has not been independently verified or replicated externally; quantitative thresholds for resource consumption are not explicitly defined, only trends are reported.
+
+*Mathematics · Claude Opus 5.5*　Sources：[Anthropic (2026-12-09)](https://www.anthropic.com/research/multi-agent-governance) (Official)
+
+#### 2026-12-10｜Does the 510-vertex unit-distance graph have chromatic number five?
+
+Hexagon reports: The study verifies that the 510-vertex unit-distance graph from Heule's CNP-SAT archive has chromatic number five. A Lean-based check confirms a five-coloring on all 2,504 edges and refutes the four-coloring formula with 10,529 clauses via 41,633 additions. All checks are based on three standard Lean axioms and compose into a finite-graph theorem.
+
+> **Limits：** This verification is a re-verification of a known benchmark and does not improve the known upper bound for the chromatic number of the plane.
+
+*Algorithms & software · Lean*　Sources：[Hexagon (2026-12-10)](https://hexagonmath.org/2612.01004v1) (Official)
+
+#### 2026-12-10｜Does there exist a minimal symplectic 4-manifold that is homeomorphic but not diffeomorphic to the complex plane blown up once?
+
+Hexagon reports: The paper constructs a minimal symplectic 4-manifold via modified gluing maps and Luttinger surgery, which is homeomorphic but not diffeomorphic to CP²#−CP², providing a concrete example of non-diffeomorphic symplectic manifolds with the same topology.
+
+> **Limits：** The result relies on modifications of the Alpoge–Claude gluing and correct implementation of Luttinger surgery, with computations performed by ChatGPT. The mathematical rigor requires human verification and is not yet independently validated or peer-reviewed.
+
+*Mathematics · ChatGPT*　Sources：[Hexagon (2026-12-10)](https://hexagonmath.org/2612.01009v1) (Official)
+
+#### 2026-12-10｜Can four CZ gates achieve exact measurement-free three-qubit recovery on any connectivity graph?
+
+Hexagon reports: On the complete-graph connectivity (K₃), the maximum fidelity ceiling for four CZ gates is proven analytically to be cos²(π/8) ≈ 0.853553 across all 81 ordered four-CZ circuits. This establishes that four CZ gates are insufficient for exact recovery on any connectivity graph, while five CZ gates are both necessary and sufficient. The result is derived under fixed repetition encoding, uniform four-sector mean, and no ancillas or reset, and extends to local unital CPTP maps via Kümmerer–Maassen/Landau–Streater decomposition.
+
+> **Limits：** This bound holds only under ideal conditions: no ancillas, no noise, fixed repetition encoding, and complete-graph connectivity. Local non-unital entanglement-breaking channels or persistent auxiliary qubits can lift the ceiling, suggesting the bound may not hold under broader noise or resource conditions.
+
+*Algorithms & software · Hexagon*　Sources：[Hexagon (2026-12-10)](https://hexagonmath.org/2612.01016v1) (Official)
 
