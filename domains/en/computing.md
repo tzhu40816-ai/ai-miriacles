@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-41 entries · [← Back to README](../../README.md)
+43 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -319,4 +319,20 @@ Hexagon reports: On the complete-graph connectivity (K₃), the maximum fidelity
 > **Limits：** This bound holds only under ideal conditions: no ancillas, no noise, fixed repetition encoding, and complete-graph connectivity. Local non-unital entanglement-breaking channels or persistent auxiliary qubits can lift the ceiling, suggesting the bound may not hold under broader noise or resource conditions.
 
 *Hexagon*　Sources：[Hexagon (2026-12-10)](https://hexagonmath.org/2612.01016v1) (Official)
+
+#### 2026-12-10｜Can small language models generate verified OpenQASM state preparation programs?
+
+arXiv reports: In two independent tests, three specialized 124-million-parameter language models, each focused on a different family of quantum states, generated 383 correct initial circuits for 384 exact-format requests via deterministic routing and simulator verification. On a public panel, both the specialist and deterministic pipelines solved all 24 cases with identical instruction counts, holding six off-contract requests. All ten assisted prompts that reached a specialist yielded correct first circuits.
+
+> **Limits：** Success was limited to specific format requests and constrained inputs; no end-to-end formal verification of circuit correctness was performed, only post-hoc simulation checks.
+
+*small language models*　Sources：[arXiv (2026-12-10)](https://arxiv.org/abs/2612.16559v1) (Paper)
+
+#### 2026-12-11｜Does every finite rank-five matroid have a pure O-sequence h-vector?
+
+Hexagon reports: The paper proves that the h-vector of the independence complex of every finite rank-five matroid is a pure O-sequence. This result is achieved through a combination of finite enumerations, circuit decompositions, and shadow estimates, implemented in the Lean 4 formalization system, without relying on a catalog or classification. A direct construction replaces prior fiber-based enumerations, enhancing the proof's clarity and efficiency.
+
+> **Limits：** The result is limited to rank-five finite matroids and does not extend to higher ranks or general cases. The proof relies on specific finite enumerations and combinatorial structures, and its scalability remains an open question.
+
+*Hexagon*　Sources：[Hexagon (2026-12-11)](https://hexagonmath.org/2612.01255v1) (Official)
 
