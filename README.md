@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 289 条，覆盖 1956–2026。Currently 289 entries, 1956–2026.
+当前 291 条，覆盖 1956–2026。Currently 291 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,12 +33,12 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 121 |
+| [2026](TIMELINE.md#2026) | 123 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 97 |
-| 算法与软件 / Algorithms & software | 43 |
+| 数学 / Mathematics | 98 |
+| 算法与软件 / Algorithms & software | 44 |
 | 博弈 / Games | 28 |
 | 医学 / Medicine | 23 |
 | 生物 / Biology | 23 |
@@ -53,9 +53,11 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 ## 最近新增 / Most recent
 
+- 2026-12-11｜GPT-6 Cyber 是否能在三周内发现 Firefox 浏览器中的 146 个漏洞？
 - 2026-12-11｜所有有限秩五的矩阵是否具有纯O序列的h-向量？
 - 2026-12-10｜510个顶点的单位距离图是否具有五色数？
 - 2026-12-10｜是否存在一个最小的辛4维流形，它在拓扑上等价于一次吹胀的复平面，但在微分结构上是奇异的？
+- 2026-12-10｜AI在Fukaya范畴的有理结构研究中是否发挥了关键作用？
 - 2026-12-10｜四步CZ门能否在任意连通图上实现精确无测量三量子比特恢复？
 - 2026-12-10｜小语言模型能否生成经过验证的OpenQASM状态制备程序？
 - 2026-12-09｜AI生成一个查询实际消耗的水量和电力是多少？
@@ -63,8 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-08｜AI能否在公开天文数据中发现新的矮行星候选体？
 - 2026-12-08｜是否存在至少 n - O(n^{3/4}) 个在 {-1,1}^n 中正交的向量？
 - 2026-12-08｜是否存在对谱Chvátal猜想H的反例？
-- 2026-12-08｜是否存在由五个全等非矩形多米诺骨牌覆盖的矩形？
-- 2026-12-07｜ReLU 和 Softplus 网络的谢泼-贝尔曼方程中是否存在精确的临界相变点？
 
 ## 仓库结构 / Structure
 

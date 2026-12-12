@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-43 entries · [← Back to README](../../README.md)
+44 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -327,6 +327,14 @@ arXiv reports: In two independent tests, three specialized 124-million-parameter
 > **Limits：** Success was limited to specific format requests and constrained inputs; no end-to-end formal verification of circuit correctness was performed, only post-hoc simulation checks.
 
 *small language models*　Sources：[arXiv (2026-12-10)](https://arxiv.org/abs/2612.16559v1) (Paper)
+
+#### 2026-12-11｜Can GPT-6 Cyber find 146 Firefox bugs within three weeks?
+
+OpenAI reports: Mozilla used an agentic workflow based on GPT-6 Cyber to identify 146 Firefox bugs within about three weeks, including 17 high-severity vulnerabilities. The workflow integrated code inspection, fuzzing tools, and reproducible test case generation, with findings reviewed and validated by browser engineers before patching. This demonstrates AI's capability to efficiently detect security vulnerabilities in real-world software.
+
+> **Limits：** This result is based on Mozilla's internal reporting and has not been independently verified. GPT-6 Cyber's effectiveness depends on its training data and workflow design, and vulnerability validation still requires human engineer involvement, so it cannot fully replace human security review.
+
+*GPT-6 Cyber*　Sources：[OpenAI (2026-12-11)](https://openai.com/business/customer-stories/mozilla-firefox-security) (Official)
 
 #### 2026-12-11｜Does every finite rank-five matroid have a pure O-sequence h-vector?
 

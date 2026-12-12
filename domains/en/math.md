@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-97 entries · [← Back to README](../../README.md)
+98 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -743,4 +743,12 @@ Hexagon reports: The paper constructs a minimal symplectic 4-manifold via modifi
 > **Limits：** The result relies on modifications of the Alpoge–Claude gluing and correct implementation of Luttinger surgery, with computations performed by ChatGPT. The mathematical rigor requires human verification and is not yet independently validated or peer-reviewed.
 
 *ChatGPT*　Sources：[Hexagon (2026-12-10)](https://hexagonmath.org/2612.01009v1) (Official)
+
+#### 2026-12-10｜Did AI play a key role in the study of rational structures in Fukaya categories?
+
+arXiv reports: The paper explicitly states that the AI system Claude (Anthropic) was used in completing the paper, particularly in handling complex geometric constructions and algebraic structures, such as the replacement of de Rham cohomology with smooth simplicial cycles in the Fukaya category. This indicates that AI has already demonstrated practical involvement in high-level mathematical theory development and formulation.
+
+> **Limits：** This usage is limited to writing assistance and does not prove independent mathematical contribution by AI; its role remains auxiliary in text generation, not in substantive mathematical discovery or proof.
+
+*Claude (Anthropic)*　Sources：[arXiv (2026-12-10)](https://arxiv.org/abs/2612.16486v1) (Paper)
 

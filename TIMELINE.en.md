@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-289 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+291 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2104,6 +2104,14 @@ Hexagon reports: The paper constructs a minimal symplectic 4-manifold via modifi
 
 *Mathematics · ChatGPT*　Sources：[Hexagon (2026-12-10)](https://hexagonmath.org/2612.01009v1) (Official)
 
+#### 2026-12-10｜Did AI play a key role in the study of rational structures in Fukaya categories?
+
+arXiv reports: The paper explicitly states that the AI system Claude (Anthropic) was used in completing the paper, particularly in handling complex geometric constructions and algebraic structures, such as the replacement of de Rham cohomology with smooth simplicial cycles in the Fukaya category. This indicates that AI has already demonstrated practical involvement in high-level mathematical theory development and formulation.
+
+> **Limits：** This usage is limited to writing assistance and does not prove independent mathematical contribution by AI; its role remains auxiliary in text generation, not in substantive mathematical discovery or proof.
+
+*Mathematics · Claude (Anthropic)*　Sources：[arXiv (2026-12-10)](https://arxiv.org/abs/2612.16486v1) (Paper)
+
 #### 2026-12-10｜Can four CZ gates achieve exact measurement-free three-qubit recovery on any connectivity graph?
 
 Hexagon reports: On the complete-graph connectivity (K₃), the maximum fidelity ceiling for four CZ gates is proven analytically to be cos²(π/8) ≈ 0.853553 across all 81 ordered four-CZ circuits. This establishes that four CZ gates are insufficient for exact recovery on any connectivity graph, while five CZ gates are both necessary and sufficient. The result is derived under fixed repetition encoding, uniform four-sector mean, and no ancillas or reset, and extends to local unital CPTP maps via Kümmerer–Maassen/Landau–Streater decomposition.
@@ -2119,6 +2127,14 @@ arXiv reports: In two independent tests, three specialized 124-million-parameter
 > **Limits：** Success was limited to specific format requests and constrained inputs; no end-to-end formal verification of circuit correctness was performed, only post-hoc simulation checks.
 
 *Algorithms & software · small language models*　Sources：[arXiv (2026-12-10)](https://arxiv.org/abs/2612.16559v1) (Paper)
+
+#### 2026-12-11｜Can GPT-6 Cyber find 146 Firefox bugs within three weeks?
+
+OpenAI reports: Mozilla used an agentic workflow based on GPT-6 Cyber to identify 146 Firefox bugs within about three weeks, including 17 high-severity vulnerabilities. The workflow integrated code inspection, fuzzing tools, and reproducible test case generation, with findings reviewed and validated by browser engineers before patching. This demonstrates AI's capability to efficiently detect security vulnerabilities in real-world software.
+
+> **Limits：** This result is based on Mozilla's internal reporting and has not been independently verified. GPT-6 Cyber's effectiveness depends on its training data and workflow design, and vulnerability validation still requires human engineer involvement, so it cannot fully replace human security review.
+
+*Algorithms & software · GPT-6 Cyber*　Sources：[OpenAI (2026-12-11)](https://openai.com/business/customer-stories/mozilla-firefox-security) (Official)
 
 #### 2026-12-11｜Does every finite rank-five matroid have a pure O-sequence h-vector?
 
