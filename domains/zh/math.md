@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 98 条 · [← 返回 README](../../README.md)
+共 100 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -751,4 +751,20 @@ arXiv：该论文明确指出，AI系统Claude（Anthropic）被用于完成论�
 > **边界：** 该使用仅限于论文撰写辅助，未证明AI在数学推导或证明逻辑上的独立贡献，其作用仍属于辅助性文本生成，而非数学发现或证明的实质参与。
 
 *Claude (Anthropic)*　来源：[arXiv (2026-12-10)](https://arxiv.org/abs/2612.16486v1) (论文)
+
+#### 2026-12-11｜张量在代数数域上的阿德利克比较间隙是否有上界？
+
+OpenAI：该研究证明，对于定义在完全虚数数域上的张量，其加权局部比较间隙的总和可以被张量的高度所控制，从而建立了张量在代数几何中的比较理论的定量上界。
+
+> **边界：** 该结果仅针对完全虚数数域上的张量，且依赖于特定的阿德利克比较框架，尚未推广到更一般的数域或张量结构。
+
+*OpenAI*　来源：[OpenAI (2026-12-11)](https://github.com/openai/math/blob/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/README.md) (官方)
+
+#### 2026-12-11｜奇数ζ值是否在代数上独立？
+
+OpenAI：OpenAI在2026年12月11日证明了π、ζ(3)、ζ(5)等奇数ζ值在代数数域上是代数独立的。该结果基于周期的单连通轨道定理（monodromy orbit theorem for periods），并表明这些值之间不存在非平凡的代数关系。
+
+> **边界：** 该结果仅针对奇数ζ值（如ζ(3), ζ(5)）与π的代数独立性，未涉及偶数ζ值或更广泛的L函数。其证明依赖于周期理论中的单连通轨道定理，目前尚未被广泛验证或发表于主流数学期刊。
+
+*OpenAI*　来源：[OpenAI (2026-12-11)](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/README.md) (官方)
 

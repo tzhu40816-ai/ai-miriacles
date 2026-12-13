@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-98 entries · [← Back to README](../../README.md)
+100 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -751,4 +751,20 @@ arXiv reports: The paper explicitly states that the AI system Claude (Anthropic)
 > **Limits：** This usage is limited to writing assistance and does not prove independent mathematical contribution by AI; its role remains auxiliary in text generation, not in substantive mathematical discovery or proof.
 
 *Claude (Anthropic)*　Sources：[arXiv (2026-12-10)](https://arxiv.org/abs/2612.16486v1) (Paper)
+
+#### 2026-12-11｜Does the weighted sum of local comparison gaps for tensors over a totally imaginary number field have an upper bound in terms of the tensor's height?
+
+OpenAI reports: The paper establishes a quantitative upper bound for the weighted sum of local comparison gaps of tensors over a totally imaginary number field, expressed in terms of the tensor's height, providing a foundational result in arithmetic tensor geometry.
+
+> **Limits：** This result is restricted to tensors over totally imaginary number fields and relies on a specific adelic comparison framework; it has not been extended to general number fields or broader tensor classes.
+
+*OpenAI*　Sources：[OpenAI (2026-12-11)](https://github.com/openai/math/blob/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/README.md) (Official)
+
+#### 2026-12-11｜Are the odd zeta values algebraically independent?
+
+OpenAI reports: OpenAI proved on December 11, 2026, that π, ζ(3), ζ(5), and similar odd zeta values are algebraically independent over the algebraic numbers. This result is based on the monodromy orbit theorem for periods and establishes that no nontrivial algebraic relations exist among these values.
+
+> **Limits：** This result applies only to the algebraic independence of odd zeta values such as ζ(3), ζ(5), and π. It does not extend to even zeta values or broader L-functions. The proof relies on the monodromy orbit theorem for periods and has not yet been independently verified or published in a mainstream mathematical journal.
+
+*OpenAI*　Sources：[OpenAI (2026-12-11)](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/README.md) (Official)
 
