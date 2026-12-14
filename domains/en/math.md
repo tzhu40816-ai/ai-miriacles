@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-100 entries · [← Back to README](../../README.md)
+101 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -767,4 +767,12 @@ OpenAI reports: OpenAI proved on December 11, 2026, that π, ζ(3), ζ(5), and s
 > **Limits：** This result applies only to the algebraic independence of odd zeta values such as ζ(3), ζ(5), and π. It does not extend to even zeta values or broader L-functions. The proof relies on the monodromy orbit theorem for periods and has not yet been independently verified or published in a mainstream mathematical journal.
 
 *OpenAI*　Sources：[OpenAI (2026-12-11)](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/README.md) (Official)
+
+#### 2026-12-14｜Does there exist a four-element algebra of finite signature whose variety has no finite identity basis, although every subdirectly irreducible member has at most four elements?
+
+Hexagon reports: The paper constructs a four-element algebra of finite signature whose variety lacks a finite identity basis, despite every subdirectly irreducible member having at most four elements. This serves as a counterexample to Park's conjecture and answers a question posed by Ham and Jackson regarding the recognition of finite members via first-order sentences.
+
+> **Limits：** The result relies on AI-assisted mathematical reasoning, with significant contributions from AI tools (GPT-6.3, Gemini 4 Neon, Claude Opus 5.5), though human author Mingchang Liu is credited. The work lacks peer review and formal independent verification, and the AI involvement in the core construction is not fully transparent or certified.
+
+*GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.5*　Sources：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01838v1) (Official)
 

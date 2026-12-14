@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 100 条 · [← 返回 README](../../README.md)
+共 101 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -767,4 +767,12 @@ OpenAI：OpenAI在2026年12月11日证明了π、ζ(3)、ζ(5)等奇数ζ值在�
 > **边界：** 该结果仅针对奇数ζ值（如ζ(3), ζ(5)）与π的代数独立性，未涉及偶数ζ值或更广泛的L函数。其证明依赖于周期理论中的单连通轨道定理，目前尚未被广泛验证或发表于主流数学期刊。
 
 *OpenAI*　来源：[OpenAI (2026-12-11)](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/README.md) (官方)
+
+#### 2026-12-14｜是否存在一个四元代数，其变体没有有限恒等式基，但每个子直接不可约成员最多只有四个元素？
+
+Hexagon：该研究构造了一个四元代数，其变体没有有限恒等式基，但所有子直接不可约成员的大小不超过四个元素，从而提供了对Park猜想的反例。这一结果解决了Ham和Jackson提出的问题：是否存在一个一阶句子能识别该变体中的有限成员。
+
+> **边界：** 该结果依赖于AI辅助的数学推导，尽管明确标注了人类作者Mingchang Liu的贡献，但AI工具（如GPT-6.3、Gemini 4 Neon、Claude Opus 5.5）在文本生成和结构构建中发挥了显著作用，且未经过同行评审。研究未提供独立于AI的完整形式化验证。
+
+*GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.5*　来源：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01838v1) (官方)
 
