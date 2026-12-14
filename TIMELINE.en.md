@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-297 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+299 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2176,6 +2176,14 @@ Hexagon reports: The paper constructs a four-element algebra of finite signature
 
 *Mathematics · GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.5*　Sources：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01838v1) (Official)
 
+#### 2026-12-14｜Can GRH for Dirichlet L-functions and ERH for abelian fields be derived from a subset-sum ceiling on arcs via Alpöge's bound?
+
+Hexagon reports: The work proves that from a subset-sum ceiling on arcs defined over the circle, combined with Alpöge's bound, one can derive the Generalized Riemann Hypothesis (GRH) for all Dirichlet L-functions and the Extended Riemann Hypothesis (ERH) for all abelian number fields, under the assumption of the Kronecker-Weber theorem. This result is formally verified in Lean 4, and matches term-by-term with Alpöge's original archive, using only the three standard axioms.
+
+> **Limits：** The result depends on Alpöge's original bound and assumes the validity of the Kronecker-Weber theorem. While the formal proof is verified in Lean, it has not undergone peer review in mainstream mathematical journals, and the full logical chain remains subject to human verification.
+
+*Mathematics · Alpöge's bound via subset-sum ceiling on arcs*　Sources：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01290v1) (Official)
+
 #### 2026-12-14｜Do there exist multigraphs of width n−2 whose edges can be partitioned into b spanning trees and n color classes, each a forest of size b?
 
 Hexagon reports: For all n ≥ 4 and 2 ≤ b ≤ n − 2, the paper constructs multigraphs whose edges can be partitioned into b spanning trees and n color classes, each a forest of size b. This shows that Chow's rectangular basis conjecture fails at width n−2, providing explicit counterexamples with structural details.
@@ -2183,6 +2191,14 @@ Hexagon reports: For all n ≥ 4 and 2 ≤ b ≤ n − 2, the paper constructs m
 > **Limits：** The result relies on AI-assisted mathematical construction and formal verification in Lean; although the structure is formally verified, its mathematical rigor depends on independent validation and is not peer-reviewed.
 
 *Algorithms & software · GPT-series and Gemini*　Sources：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01864v1) (Official)
+
+#### 2026-12-14｜Do new constructive lower bounds exist for the Hadamard maximal determinant problem at orders n ≡ 1 (mod 4)?
+
+Hexagon reports: For orders n ≡ 1 (mod 4), new constructive lower bounds have been established for n ∈ {81, 89, 93, 97, 105, 109, 117} via explicit 3-normalized Hadamard matrices and the Orrick–Solomon rank-1 bordering construction. At n = 109, the bound improves by +22.18% over Orrick's previous record, reaching 0.7920 B₁₀₉. At n = 81, 97, and 109, the effective excess m + ν(Nₘ) strictly exceeds Best's absolute bordered-Hadamard ceiling m√m. All results are end-to-end formally verified in Lean 4.36.0 + Mathlib, and independently cross-verified using Python Bareiss and C99 CRT solvers.
+
+> **Limits：** These lower bounds are based on specific constructions and do not prove the existence of Hadamard matrices at these orders. Thus, the full solution to the Hadamard conjecture remains open. AI assistance was used in search and formalization, but the core mathematical construction was carried out by Ivan Bešević; AI acted as a tool, not a primary contributor to the mathematical insight.
+
+*Algorithms & software · Google Gemini*　Sources：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.02071v1) (Official)
 
 #### 2026-12-14｜Does Rota's basis conjecture have a linear upper bound on the excess of parallel classes?
 

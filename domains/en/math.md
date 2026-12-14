@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-101 entries · [← Back to README](../../README.md)
+102 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -775,4 +775,12 @@ Hexagon reports: The paper constructs a four-element algebra of finite signature
 > **Limits：** The result relies on AI-assisted mathematical reasoning, with significant contributions from AI tools (GPT-6.3, Gemini 4 Neon, Claude Opus 5.5), though human author Mingchang Liu is credited. The work lacks peer review and formal independent verification, and the AI involvement in the core construction is not fully transparent or certified.
 
 *GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.5*　Sources：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01838v1) (Official)
+
+#### 2026-12-14｜Can GRH for Dirichlet L-functions and ERH for abelian fields be derived from a subset-sum ceiling on arcs via Alpöge's bound?
+
+Hexagon reports: The work proves that from a subset-sum ceiling on arcs defined over the circle, combined with Alpöge's bound, one can derive the Generalized Riemann Hypothesis (GRH) for all Dirichlet L-functions and the Extended Riemann Hypothesis (ERH) for all abelian number fields, under the assumption of the Kronecker-Weber theorem. This result is formally verified in Lean 4, and matches term-by-term with Alpöge's original archive, using only the three standard axioms.
+
+> **Limits：** The result depends on Alpöge's original bound and assumes the validity of the Kronecker-Weber theorem. While the formal proof is verified in Lean, it has not undergone peer review in mainstream mathematical journals, and the full logical chain remains subject to human verification.
+
+*Alpöge's bound via subset-sum ceiling on arcs*　Sources：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01290v1) (Official)
 

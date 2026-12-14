@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-47 entries · [← Back to README](../../README.md)
+48 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -359,6 +359,14 @@ Hexagon reports: For all n ≥ 4 and 2 ≤ b ≤ n − 2, the paper constructs m
 > **Limits：** The result relies on AI-assisted mathematical construction and formal verification in Lean; although the structure is formally verified, its mathematical rigor depends on independent validation and is not peer-reviewed.
 
 *GPT-series and Gemini*　Sources：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01864v1) (Official)
+
+#### 2026-12-14｜Do new constructive lower bounds exist for the Hadamard maximal determinant problem at orders n ≡ 1 (mod 4)?
+
+Hexagon reports: For orders n ≡ 1 (mod 4), new constructive lower bounds have been established for n ∈ {81, 89, 93, 97, 105, 109, 117} via explicit 3-normalized Hadamard matrices and the Orrick–Solomon rank-1 bordering construction. At n = 109, the bound improves by +22.18% over Orrick's previous record, reaching 0.7920 B₁₀₉. At n = 81, 97, and 109, the effective excess m + ν(Nₘ) strictly exceeds Best's absolute bordered-Hadamard ceiling m√m. All results are end-to-end formally verified in Lean 4.36.0 + Mathlib, and independently cross-verified using Python Bareiss and C99 CRT solvers.
+
+> **Limits：** These lower bounds are based on specific constructions and do not prove the existence of Hadamard matrices at these orders. Thus, the full solution to the Hadamard conjecture remains open. AI assistance was used in search and formalization, but the core mathematical construction was carried out by Ivan Bešević; AI acted as a tool, not a primary contributor to the mathematical insight.
+
+*Google Gemini*　Sources：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.02071v1) (Official)
 
 #### 2026-12-14｜Does Rota's basis conjecture have a linear upper bound on the excess of parallel classes?
 

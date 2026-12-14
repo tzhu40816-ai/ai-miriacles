@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 101 条 · [← 返回 README](../../README.md)
+共 102 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -775,4 +775,12 @@ Hexagon：该研究构造了一个四元代数，其变体没有有限恒等式�
 > **边界：** 该结果依赖于AI辅助的数学推导，尽管明确标注了人类作者Mingchang Liu的贡献，但AI工具（如GPT-6.3、Gemini 4 Neon、Claude Opus 5.5）在文本生成和结构构建中发挥了显著作用，且未经过同行评审。研究未提供独立于AI的完整形式化验证。
 
 *GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.5*　来源：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01838v1) (官方)
+
+#### 2026-12-14｜是否可以从弧上的子集和上界推导出Dirichlet L函数的广义黎曼猜想和阿贝尔域的广义埃尔米特猜想？
+
+Hexagon：该研究证明，通过在圆周上定义的子集和乘积的弧高度，结合L. Alpöge的上界，可以推导出广义黎曼猜想（GRH）对所有Dirichlet特征，以及广义埃尔米特猜想（ERH）对所有阿贝尔数域（基于Kronecker-Weber定理）。该结果在形式化证明中通过Lean 4验证，且与Alpöge原始档案中的陈述一致，使用了标准公理进行验证。
+
+> **边界：** 该结果依赖于Alpöge原始工作的上界，且其有效性基于Kronecker-Weber定理的成立。尽管形式化证明在Lean中被验证，但尚未经过主流数学期刊的同行评审，其完整逻辑链仍需进一步人类审查。
+
+*Alpöge's bound via subset-sum ceiling on arcs*　来源：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01290v1) (官方)
 
