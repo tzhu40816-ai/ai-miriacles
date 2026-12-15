@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 102 条 · [← 返回 README](../../README.md)
+共 105 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -776,6 +776,14 @@ Hexagon：该研究构造了一个四元代数，其变体没有有限恒等式�
 
 *GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.5*　来源：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01838v1) (官方)
 
+#### 2026-12-14｜在射影线上，代数点如何接近有理目标？是否有明确的界限？
+
+OpenAI：该研究在射影线上建立了代数点接近有理目标的绝对谱高度不等式。在满足平衡条件的情况下，定理2.1给出了一个与点的次数无关的误差界。定理3.3进一步消除了对非有理点的限制，提供了更广泛的适用性。证明基于频率区间上的乘积公式，为算术几何中的逼近问题提供了新的工具。
+
+> **边界：** 该结果依赖于特定的平衡条件，且目前仅在有限多个有限位置上成立，尚未推广到所有位置或更一般的代数曲线。
+
+*OpenAI*　来源：[OpenAI (2026-12-14)](https://github.com/openai/math/blob/main/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/README.md) (官方)
+
 #### 2026-12-14｜是否可以从弧上的子集和上界推导出Dirichlet L函数的广义黎曼猜想和阿贝尔域的广义埃尔米特猜想？
 
 Hexagon：该研究证明，通过在圆周上定义的子集和乘积的弧高度，结合L. Alpöge的上界，可以推导出广义黎曼猜想（GRH）对所有Dirichlet特征，以及广义埃尔米特猜想（ERH）对所有阿贝尔数域（基于Kronecker-Weber定理）。该结果在形式化证明中通过Lean 4验证，且与Alpöge原始档案中的陈述一致，使用了标准公理进行验证。
@@ -783,4 +791,20 @@ Hexagon：该研究证明，通过在圆周上定义的子集和乘积的弧高�
 > **边界：** 该结果依赖于Alpöge原始工作的上界，且其有效性基于Kronecker-Weber定理的成立。尽管形式化证明在Lean中被验证，但尚未经过主流数学期刊的同行评审，其完整逻辑链仍需进一步人类审查。
 
 *Alpöge's bound via subset-sum ceiling on arcs*　来源：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01290v1) (官方)
+
+#### 2026-12-14｜Beal猜想是否成立？
+
+OpenAI：OpenAI在2026年12月14日发布论文，证明了Beal猜想：对于正整数a、b、c和正整数m、n、k，若a^m + b^n = c^k且m、n、k均大于2，则a、b、c必有公因数。该证明独立于对‘幂等对’的枚举，并基于绝对谱高度不等式和频域测量乘积公式。论文包含Lean形式化验证，且对有限搜索进行了独立复现和校验。
+
+> **边界：** 该证明依赖于高度不等式和频域测量公式，未在完全初等数论框架下从头验证；其形式化验证基于已有假设，尚未被完全独立验证。
+
+*OpenAI research model*　来源：[OpenAI (2026-12-14)](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md) (官方)
+
+#### 2026-12-15｜平面Pólya–Szegő屈曲猜想是否成立？
+
+Hexagon：研究者证明了平面Pólya–Szegő屈曲猜想，通过建立第一类夹紧屈曲特征值与第一类Dirichlet特征值之间的精确比较关系，给出了一个严格的数学界限。该结果在Lean 4中形式化并注册于Palomar注册表（PALOMAR-2026-10-18-000008，版本1），并经过机器验证。研究中，作者在探索技术论证和撰写论文过程中使用了ChatGPT辅助，而Harmonic's Aristotle和OpenAI的Codex参与了Lean 4形式化工作，但最终形式化版本并非对原始证明的逐行复现。
+
+> **边界：** 该证明依赖于作者的原始数学思路，AI工具仅用于辅助论证探索和形式化过程，未参与核心数学构造。形式化版本未完全复现原始证明的每一步，且未经过独立同行评审。
+
+*ChatGPT, OpenAI Codex, Harmonic Aristotle*　来源：[Hexagon (2026-12-15)](https://hexagonmath.org/2612.02392v1) (官方)
 

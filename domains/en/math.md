@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-102 entries · [← Back to README](../../README.md)
+105 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -776,6 +776,14 @@ Hexagon reports: The paper constructs a four-element algebra of finite signature
 
 *GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.5*　Sources：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01838v1) (Official)
 
+#### 2026-12-14｜What are the bounds on how closely algebraic points on the projective line can approach rational targets at several finite places?
+
+OpenAI reports: The paper establishes absolute spectral height inequalities for algebraic points on the projective line approaching rational targets at several finite places. Under a balance condition, Theorem 2.1 provides a bound independent of the degrees of the points. Theorem 3.3 removes the condition for nonrational points, broadening the applicability. The proof relies on the product formula for measurements on frequency intervals, offering a new tool for approximation problems in arithmetic geometry.
+
+> **Limits：** The result depends on a specific balance condition and is currently valid only at several finite places, not extended to all places or more general algebraic curves.
+
+*OpenAI*　Sources：[OpenAI (2026-12-14)](https://github.com/openai/math/blob/main/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/README.md) (Official)
+
 #### 2026-12-14｜Can GRH for Dirichlet L-functions and ERH for abelian fields be derived from a subset-sum ceiling on arcs via Alpöge's bound?
 
 Hexagon reports: The work proves that from a subset-sum ceiling on arcs defined over the circle, combined with Alpöge's bound, one can derive the Generalized Riemann Hypothesis (GRH) for all Dirichlet L-functions and the Extended Riemann Hypothesis (ERH) for all abelian number fields, under the assumption of the Kronecker-Weber theorem. This result is formally verified in Lean 4, and matches term-by-term with Alpöge's original archive, using only the three standard axioms.
@@ -783,4 +791,20 @@ Hexagon reports: The work proves that from a subset-sum ceiling on arcs defined 
 > **Limits：** The result depends on Alpöge's original bound and assumes the validity of the Kronecker-Weber theorem. While the formal proof is verified in Lean, it has not undergone peer review in mainstream mathematical journals, and the full logical chain remains subject to human verification.
 
 *Alpöge's bound via subset-sum ceiling on arcs*　Sources：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01290v1) (Official)
+
+#### 2026-12-14｜Does Beal's conjecture hold?
+
+OpenAI reports: OpenAI published a paper on December 14, 2026, proving Beal's conjecture: for positive integers a, b, c and exponents m, n, k all greater than 2, if a^m + b^n = c^k, then a, b, c share a common factor. The proof is independent of enumeration of powerful pairs and relies on absolute spectral height inequalities and product formulas for frequency interval measurements. The paper includes a Lean formalization and independently verifies finite searches in Sections 2 and 7, including a bounded two-cube case check.
+
+> **Limits：** The proof relies on spectral height inequalities and frequency interval product formulas, and does not fully verify the result from first principles. The formalization assumes certain known bounds and inequalities, and has not been independently verified from scratch.
+
+*OpenAI research model*　Sources：[OpenAI (2026-12-14)](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md) (Official)
+
+#### 2026-12-15｜Is the Planar Pólya–Szegő Buckling Conjecture True?
+
+Hexagon reports: The planar Pólya–Szegő buckling conjecture is proven by establishing a sharp comparison between the first clamped buckling eigenvalue and the first Dirichlet eigenvalue. This result is formally verified in Lean 4 and registered in the Palomar Registry (PALOMAR-2026-10-18-000008, version 1). The authors used ChatGPT to assist in exploring technical arguments and preparing the manuscript. Harmonic's Aristotle and OpenAI's Codex contributed to the Lean 4 formalization, though the final formalization is not a line-by-line translation of the informal proof.
+
+> **Limits：** The proof relies on the authors' original mathematical insight; AI tools were used only for argument exploration and manuscript preparation, not for core mathematical construction. The formalization does not fully reproduce the informal proof step-by-step and has not undergone independent peer review.
+
+*ChatGPT, OpenAI Codex, Harmonic Aristotle*　Sources：[Hexagon (2026-12-15)](https://hexagonmath.org/2612.02392v1) (Official)
 
