@@ -1,14 +1,9 @@
 {
-  "checked_at": "2026-12-07T19:51:50.923Z",
-  "total": 365,
-  "unique_urls": 339,
+  "checked_at": "2026-12-15T02:04:53.957Z",
+  "total": 386,
+  "unique_urls": 360,
   "broken": [],
   "blocked_by_site": [
-    {
-      "id": "2025-icpc-world-finals",
-      "url": "https://www.techrepublic.com/article/openai-deepmind-icpc-2025-results/",
-      "status": 403
-    },
     {
       "id": "2025-kosmos",
       "url": "https://www.hpcwire.com/aiwire/2025/11/07/futurehouse-spins-out-edison-scientific-launches-kosmos-ai-for-research/",
