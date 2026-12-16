@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-108 entries · [← Back to README](../../README.md)
+109 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -823,6 +823,14 @@ Hexagon reports: Under the truncated Vojta conjecture in dimension three, the fi
 > **Limits：** This result depends on the truncated Vojta conjecture in dimension three and applies only to signed sums of factorials with positive indices. It does not extend to higher dimensions or broader classes of factorial combinations.
 
 *OpenAI Codex and ChatGPT*　Sources：[Hexagon (2026-12-16)](https://hexagonmath.org/2612.02765v1) (Official)
+
+#### 2026-12-16｜What is the minimum number of values required for a reliable external tag to recover an identifier after one digit is deleted or inserted under periodic checksums?
+
+Hexagon reports: For all decimal strings satisfying the GTIN-13 check equation, a tag with 20 values is constructed without altering the identifier. A computer-assisted proof establishes a minimum of 20 values and exactly 16 optimal partitions on the even digits. This result applies to arbitrary functions of individual adjacent differences modulo five and the last residue modulo five, with the output group being any finite abelian group.
+
+> **Limits：** This result is derived under specific periodic weight and function constructions and applies only to the GTIN-13 check rule with constrained conditions. It does not generalize to broader deletion correction problems or non-periodic weight schemes.
+
+*OpenAI Codex 6.3 Astra Persistent*　Sources：[Hexagon (2026-12-16)](https://hexagonmath.org/2612.02969v1) (Official)
 
 #### 2026-12-16｜Can the second-order finite-sample correction in Robbins' expected-rank problem be precisely expressed?
 
