@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 302 条，覆盖 1956–2026。Currently 302 entries, 1956–2026.
+当前 306 条，覆盖 1956–2026。Currently 306 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,11 +33,11 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 134 |
+| [2026](TIMELINE.md#2026) | 138 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 105 |
+| 数学 / Mathematics | 108 |
 | 算法与软件 / Algorithms & software | 48 |
 | 博弈 / Games | 28 |
 | 医学 / Medicine | 23 |
@@ -45,7 +45,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 感知与语言 / Perception & language | 20 |
 | 物理 / Physics | 18 |
 | 机器人与自主系统 / Robotics & autonomy | 11 |
-| 地球与气候 / Earth & climate | 8 |
+| 地球与气候 / Earth & climate | 9 |
 | 化学 / Chemistry | 6 |
 | 天文 / Astronomy | 6 |
 | 材料 / Materials | 5 |
@@ -53,6 +53,10 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 ## 最近新增 / Most recent
 
+- 2026-12-16｜在六维辛旗中，伽马猜想II是否对所有63种非空类型成立？
+- 2026-12-16｜在截断Vojta猜想下，最多四个不同正索引阶乘的带符号和在强大绝对值下是否有限？
+- 2026-12-16｜在Robbins期望秩问题中，二阶有限样本校正项是否可精确表达？
+- 2026-12-15｜AI使用与收入水平之间是否存在可量化的关系？
 - 2026-12-15｜平面Pólya–Szegő屈曲猜想是否成立？
 - 2026-12-14｜是否存在一个四元代数，其变体没有有限恒等式基，但每个子直接不可约成员最多只有四个元素？
 - 2026-12-14｜在射影线上，代数点如何接近有理目标？是否有明确的界限？
@@ -61,10 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-14｜是否存在宽度为 n−2 时的图，其边可被划分为 b 个生成树和 n 个森林色类？
 - 2026-12-14｜在模4余1的阶数下，哈达玛最大行列式问题是否有新的构造性下界？
 - 2026-12-14｜Rota's 基础猜想中并行类超额的线性上界是否存在？
-- 2026-12-12｜是否存在一个最小群阶，使得n元子集的和具有唯一的多重集合表示？
-- 2026-12-11｜张量在代数数域上的阿德利克比较间隙是否有上界？
-- 2026-12-11｜奇数ζ值是否在代数上独立？
-- 2026-12-11｜GPT-6 Cyber 是否能在三周内发现 Firefox 浏览器中的 146 个漏洞？
 
 ## 仓库结构 / Structure
 

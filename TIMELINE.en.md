@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-302 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+306 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2224,6 +2224,14 @@ Hexagon reports: For a rank-n matroid with n bases, if their union contains at m
 
 *Algorithms & software · GPT-series, Gemini 4 Neon*　Sources：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01761v1) (Official)
 
+#### 2026-12-15｜Is there a quantifiable relationship between AI usage and income levels?
+
+Anthropic reports: The study finds that since late 2024, there has been a stable relationship between AI usage (measured by the Anthropic AI Usage Index, AUI) and income levels: for every 1% increase in income, a country's share of Claude usage increases by approximately 0.7%. This relationship has persisted across countries, and income's explanatory power for cross-country differences in AI usage is growing.
+
+> **Limits：** This relationship is based on observed usage patterns of Claude and does not include all AI tools or task types. It also does not account for specific occupational or industry effects. Furthermore, this finding reflects usage trends rather than fundamental changes in AI capabilities or economic structures.
+
+*Earth & climate · Anthropic*　Sources：[Anthropic (2026-12-15)](https://www.anthropic.com/research/economic-index-data-release-december-2026) (Official)
+
 #### 2026-12-15｜Is the Planar Pólya–Szegő Buckling Conjecture True?
 
 Hexagon reports: The planar Pólya–Szegő buckling conjecture is proven by establishing a sharp comparison between the first clamped buckling eigenvalue and the first Dirichlet eigenvalue. This result is formally verified in Lean 4 and registered in the Palomar Registry (PALOMAR-2026-10-18-000008, version 1). The authors used ChatGPT to assist in exploring technical arguments and preparing the manuscript. Harmonic's Aristotle and OpenAI's Codex contributed to the Lean 4 formalization, though the final formalization is not a line-by-line translation of the informal proof.
@@ -2231,4 +2239,28 @@ Hexagon reports: The planar Pólya–Szegő buckling conjecture is proven by est
 > **Limits：** The proof relies on the authors' original mathematical insight; AI tools were used only for argument exploration and manuscript preparation, not for core mathematical construction. The formalization does not fully reproduce the informal proof step-by-step and has not undergone independent peer review.
 
 *Mathematics · ChatGPT, OpenAI Codex, Harmonic Aristotle*　Sources：[Hexagon (2026-12-15)](https://hexagonmath.org/2612.02392v1) (Official)
+
+#### 2026-12-16｜Does Gamma Conjecture II hold for all 63 nonempty types of symplectic partial flags in rank six?
+
+Hexagon reports: The study provides a computer-assisted proof confirming Gamma Conjecture II for all 63 nonempty types of symplectic partial flags in rank six. The proof compares asymptotic filtrations of relative Grassmannians, including fibers with repeated Euler values, and links the resulting classes to mutations of full exceptional collections via integer certificates. This result is built upon earlier work on ranks four and five, and is supported by AI-generated reasoning, manuscript drafting, and automated proof checks, with the full proof validated through integration with prior results and small-scale computations.
+
+> **Limits：** The proof relies on AI-generated reasoning, though guided and critically reviewed by the author. The core mathematical construction's originality and logical completeness have not undergone peer review. The role of AI in the derivation and verification process remains partially opaque, and no independent, first-principles validation of the result is provided.
+
+*Mathematics · OpenAI*　Sources：[Hexagon (2026-12-16)](https://hexagonmath.org/2612.02777v1) (Official)
+
+#### 2026-12-16｜Under truncated Vojta conjecture, are signed sums of at most four distinct positive-index factorials with powerful absolute values finite?
+
+Hexagon reports: Under the truncated Vojta conjecture in dimension three, the finiteness of signed sums of at most four distinct positive-index factorials with powerful absolute values is proven. The proof uses a logarithmic Gauss map and Newton polygon to handle exceptional surfaces.
+
+> **Limits：** This result depends on the truncated Vojta conjecture in dimension three and applies only to signed sums of factorials with positive indices. It does not extend to higher dimensions or broader classes of factorial combinations.
+
+*Mathematics · OpenAI Codex and ChatGPT*　Sources：[Hexagon (2026-12-16)](https://hexagonmath.org/2612.02765v1) (Official)
+
+#### 2026-12-16｜Can the second-order finite-sample correction in Robbins' expected-rank problem be precisely expressed?
+
+Hexagon reports: By comparing experiments that reveal two observations simultaneously versus sequentially, we derive the expansion $n(v - v_n) = 2\kappa \log n + D + o(1)$, where $D$ is a constant represented by absolutely convergent integrals and a series. This provides a refined asymptotic analysis of the minimal expected rank in Robbins' problem, establishing the existence and form of the second-order finite-sample correction.
+
+> **Limits：** The value of the constant $D$ and the exact value of the limit $v$ are not computed. The derivation relies on AI-assisted mathematical reasoning and has not undergone external peer review or formal verification.
+
+*Mathematics · OpenAI Codex*　Sources：[Hexagon (2026-12-16)](https://hexagonmath.org/2612.02733v1) (Official)
 

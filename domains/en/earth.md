@@ -2,7 +2,7 @@
 
 # Earth & climate: problems AI has solved
 
-8 entries · [← Back to README](../../README.md)
+9 entries · [← Back to README](../../README.md)
 
 #### 1982-09-03｜Can an expert system predict a hidden ore deposit?
 
@@ -55,4 +55,12 @@ Google, WRI and IIASA released ForTy's global 10-meter forest-typology map and a
 > **Limits：** Classification has errors and regional variation; the annual series is an early release, not definitive compliance evidence for every parcel.
 
 *ForTy + AlphaEarth Foundations*　Sources：[Google DeepMind / WRI / IIASA](https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/) (Official)
+
+#### 2026-12-15｜Is there a quantifiable relationship between AI usage and income levels?
+
+Anthropic reports: The study finds that since late 2024, there has been a stable relationship between AI usage (measured by the Anthropic AI Usage Index, AUI) and income levels: for every 1% increase in income, a country's share of Claude usage increases by approximately 0.7%. This relationship has persisted across countries, and income's explanatory power for cross-country differences in AI usage is growing.
+
+> **Limits：** This relationship is based on observed usage patterns of Claude and does not include all AI tools or task types. It also does not account for specific occupational or industry effects. Furthermore, this finding reflects usage trends rather than fundamental changes in AI capabilities or economic structures.
+
+*Anthropic*　Sources：[Anthropic (2026-12-15)](https://www.anthropic.com/research/economic-index-data-release-december-2026) (Official)
 

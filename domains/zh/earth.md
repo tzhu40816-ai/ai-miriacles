@@ -2,7 +2,7 @@
 
 # 地球与气候：AI 解决的问题
 
-共 8 条 · [← 返回 README](../../README.md)
+共 9 条 · [← 返回 README](../../README.md)
 
 #### 1982-09-03｜专家系统能不能预测出地下隐藏的矿藏？
 
@@ -55,4 +55,12 @@ Google、WRI 与 IIASA 发布 ForTy 全球 10 米森林类型地图，并提供 
 > **边界：** 分类具有误差和地区差异；年度序列为早期发布，地图不能单独充当每块土地合规性的确定证明。
 
 *ForTy + AlphaEarth Foundations*　来源：[Google DeepMind / WRI / IIASA](https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/) (官方)
+
+#### 2026-12-15｜AI使用与收入水平之间是否存在可量化的关系？
+
+Anthropic：研究发现，从2024年底以来，AI使用率（以Anthropic AI Usage Index, AUI衡量）与国家收入水平之间保持稳定关系：每增加1%的收入，该国对Claude的使用比例平均上升0.7%。这一关系在多个国家间持续存在，且收入对跨国家AI使用差异的解释力正在增强。
+
+> **边界：** 该关系基于对Claude使用比例的观察，未涵盖所有AI工具或任务类型，且未排除特定职业或行业的影响。此外，该发现反映的是使用趋势，而非AI能力或经济结构的根本性改变。
+
+*Anthropic*　来源：[Anthropic (2026-12-15)](https://www.anthropic.com/research/economic-index-data-release-december-2026) (官方)
 

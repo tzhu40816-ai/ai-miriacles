@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-105 entries · [← Back to README](../../README.md)
+108 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -807,4 +807,28 @@ Hexagon reports: The planar Pólya–Szegő buckling conjecture is proven by est
 > **Limits：** The proof relies on the authors' original mathematical insight; AI tools were used only for argument exploration and manuscript preparation, not for core mathematical construction. The formalization does not fully reproduce the informal proof step-by-step and has not undergone independent peer review.
 
 *ChatGPT, OpenAI Codex, Harmonic Aristotle*　Sources：[Hexagon (2026-12-15)](https://hexagonmath.org/2612.02392v1) (Official)
+
+#### 2026-12-16｜Does Gamma Conjecture II hold for all 63 nonempty types of symplectic partial flags in rank six?
+
+Hexagon reports: The study provides a computer-assisted proof confirming Gamma Conjecture II for all 63 nonempty types of symplectic partial flags in rank six. The proof compares asymptotic filtrations of relative Grassmannians, including fibers with repeated Euler values, and links the resulting classes to mutations of full exceptional collections via integer certificates. This result is built upon earlier work on ranks four and five, and is supported by AI-generated reasoning, manuscript drafting, and automated proof checks, with the full proof validated through integration with prior results and small-scale computations.
+
+> **Limits：** The proof relies on AI-generated reasoning, though guided and critically reviewed by the author. The core mathematical construction's originality and logical completeness have not undergone peer review. The role of AI in the derivation and verification process remains partially opaque, and no independent, first-principles validation of the result is provided.
+
+*OpenAI*　Sources：[Hexagon (2026-12-16)](https://hexagonmath.org/2612.02777v1) (Official)
+
+#### 2026-12-16｜Under truncated Vojta conjecture, are signed sums of at most four distinct positive-index factorials with powerful absolute values finite?
+
+Hexagon reports: Under the truncated Vojta conjecture in dimension three, the finiteness of signed sums of at most four distinct positive-index factorials with powerful absolute values is proven. The proof uses a logarithmic Gauss map and Newton polygon to handle exceptional surfaces.
+
+> **Limits：** This result depends on the truncated Vojta conjecture in dimension three and applies only to signed sums of factorials with positive indices. It does not extend to higher dimensions or broader classes of factorial combinations.
+
+*OpenAI Codex and ChatGPT*　Sources：[Hexagon (2026-12-16)](https://hexagonmath.org/2612.02765v1) (Official)
+
+#### 2026-12-16｜Can the second-order finite-sample correction in Robbins' expected-rank problem be precisely expressed?
+
+Hexagon reports: By comparing experiments that reveal two observations simultaneously versus sequentially, we derive the expansion $n(v - v_n) = 2\kappa \log n + D + o(1)$, where $D$ is a constant represented by absolutely convergent integrals and a series. This provides a refined asymptotic analysis of the minimal expected rank in Robbins' problem, establishing the existence and form of the second-order finite-sample correction.
+
+> **Limits：** The value of the constant $D$ and the exact value of the limit $v$ are not computed. The derivation relies on AI-assisted mathematical reasoning and has not undergone external peer review or formal verification.
+
+*OpenAI Codex*　Sources：[Hexagon (2026-12-16)](https://hexagonmath.org/2612.02733v1) (Official)
 
