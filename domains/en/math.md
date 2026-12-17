@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-109 entries · [← Back to README](../../README.md)
+110 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -815,6 +815,14 @@ Hexagon reports: The study provides a computer-assisted proof confirming Gamma C
 > **Limits：** The proof relies on AI-generated reasoning, though guided and critically reviewed by the author. The core mathematical construction's originality and logical completeness have not undergone peer review. The role of AI in the derivation and verification process remains partially opaque, and no independent, first-principles validation of the result is provided.
 
 *OpenAI*　Sources：[Hexagon (2026-12-16)](https://hexagonmath.org/2612.02777v1) (Official)
+
+#### 2026-12-16｜In a number field containing 8th roots of unity, is the square of a prime coefficient \tau(p) equal to twice a normalized quartic Gauss sum?
+
+Hexagon reports: In a number field $F$ containing the 8th roots of unity, for a class of quartic theta functions specified by a condition on their constant terms, we prove Patterson's conjecture that the square of a prime coefficient $\tau(p)$ is twice a normalized quartic Gauss sum, at all prime generators congruent to 1 modulo a suitable ideal. This result is further extended to the refined conjecture of Eckhardt and Patterson for $F = \mathbb{Q}(\zeta_8)$ with the trace character, whose formula applies even to indices with prime divisors outside the specified ray class.
+
+> **Limits：** The result holds only for a specific class of quartic theta functions and under certain ideal conditions, and relies on the descent analysis of Eisenstein series residues on the quartic cover of SO₇ to split SO₄. It does not cover all number fields or all prime cases.
+
+*Anthropic Claude Fable 5.2, OpenAI Astra 6.2*　Sources：[Hexagon (2026-12-16)](https://hexagonmath.org/2612.03053v1) (Official)
 
 #### 2026-12-16｜Under truncated Vojta conjecture, are signed sums of at most four distinct positive-index factorials with powerful absolute values finite?
 
