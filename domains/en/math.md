@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-115 entries · [← Back to README](../../README.md)
+116 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -871,6 +871,14 @@ Hexagon reports: An AI system (ChatGPT), under the guidance of mathematician Teo
 > **Limits：** The proof is AI-generated and its mathematical validity depends on the oversight and verification by mathematician Teo Banica. It has not undergone independent peer review. The AI's role is explicitly stated as 'primarily AI-generated,' and its contribution is limited to text generation and structural simplification, not independent mathematical discovery or proof construction.
 
 *ChatGPT*　Sources：[Hexagon (2026-12-17)](https://hexagonmath.org/2612.03213v1) (Official)
+
+#### 2026-12-17｜Do exact coefficient ideals of finite divided-power coefficient rings determine scalar annihilators and lengths over an unramified discrete valuation ring?
+
+Hexagon reports: The study proves that over an unramified discrete valuation ring, the exact coefficient ideals of finite divided-power coefficient rings determine the scalar annihilator and the length. This result provides new tools for crystal structures and deformation theory.
+
+> **Limits：** This result holds only over unramified discrete valuation rings and relies on specific algebraic geometry assumptions; it has not been extended to more general rings or characteristics.
+
+*GPT-6 Astra (OpenAI)*　Sources：[Hexagon (2026-12-17)](https://hexagonmath.org/2612.02921v1) (Official)
 
 #### 2026-12-17｜Does the Erdős–Gyárfás balanced colouring conjecture hold?
 

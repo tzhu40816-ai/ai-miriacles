@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-314 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+315 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2311,6 +2311,14 @@ Hexagon reports: The paper proves that the number of EW-tableaux of size n with 
 > **Limits：** The result only establishes a counting equivalence and does not provide a direct (X,Y) bijection; the proof has not been peer-reviewed by a human mathematician.
 
 *Algorithms & software · Anthropic Claude, Google Gemini, OpenAI GPT*　Sources：[Hexagon (2026-12-17)](https://hexagonmath.org/2612.03263v1) (Official)
+
+#### 2026-12-17｜Do exact coefficient ideals of finite divided-power coefficient rings determine scalar annihilators and lengths over an unramified discrete valuation ring?
+
+Hexagon reports: The study proves that over an unramified discrete valuation ring, the exact coefficient ideals of finite divided-power coefficient rings determine the scalar annihilator and the length. This result provides new tools for crystal structures and deformation theory.
+
+> **Limits：** This result holds only over unramified discrete valuation rings and relies on specific algebraic geometry assumptions; it has not been extended to more general rings or characteristics.
+
+*Mathematics · GPT-6 Astra (OpenAI)*　Sources：[Hexagon (2026-12-17)](https://hexagonmath.org/2612.02921v1) (Official)
 
 #### 2026-12-17｜Does the Erdős–Gyárfás balanced colouring conjecture hold?
 
