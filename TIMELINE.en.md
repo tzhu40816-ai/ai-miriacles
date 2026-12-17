@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-312 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+314 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2239,6 +2239,22 @@ Hexagon reports: The planar Pólya–Szegő buckling conjecture is proven by est
 > **Limits：** The proof relies on the authors' original mathematical insight; AI tools were used only for argument exploration and manuscript preparation, not for core mathematical construction. The formalization does not fully reproduce the informal proof step-by-step and has not undergone independent peer review.
 
 *Mathematics · ChatGPT, OpenAI Codex, Harmonic Aristotle*　Sources：[Hexagon (2026-12-15)](https://hexagonmath.org/2612.02392v1) (Official)
+
+#### 2026-12-15｜Are the Gilbert-Howie groups H(9,4) and H(9,7) finite?
+
+arXiv reports: This work proves that the two Gilbert-Howie groups H(9,4) and H(9,7) are finite, with orders 333 and 86184, respectively. H(9,7) is cyclic of order 37, and H(9,4) is isomorphic to Z₁₉ × PSL(2,8). The proof relies on elementary group theory, with critical steps—such as deriving a decisive relator and computing the group order—formally verified in Lean 4, ensuring logical soundness.
+
+> **Limits：** This result applies only to specific instances of the Gilbert-Howie groups and does not generalize to other cases. While AI assistance was used in the search and derivation of key steps, the mathematical correctness of the final proof rests with the human author, and the AI does not replace human mathematical reasoning.
+
+*Mathematics · Claude Fable 5.2*　Sources：[arXiv (2026-12-15)](https://arxiv.org/abs/2612.24883v1) (Paper)
+
+#### 2026-12-16｜Does every closed twisted curve evolve by curve shortening flow to develop an inflection point strictly before its singular time?
+
+arXiv reports: The paper proves that every closed twisted curve in $\mathbb{R}^3$—defined by positive curvature $\kappa$ and torsion $\tau$ everywhere—develops an inflection point ($\kappa = 0$ at some point) strictly before its singular time under curve shortening flow. The proof relies on curvature-torsion entropy and analysis of complexified curvature in complex arclength, and the mathematical argument has been formalized in Lean 4, assuming standard properties of curve shortening flow.
+
+> **Limits：** The result depends on the curvature-torsion entropy construction and applies only to closed twisted curves; it does not extend to non-smooth or non-closed curves. The formalization assumes standard properties of curve shortening flow and does not verify robustness across all boundary conditions or initial configurations.
+
+*Mathematics · Claude Opus 5.5 (Anthropic)*　Sources：[arXiv (2026-12-16)](https://arxiv.org/abs/2612.26293v1) (Paper)
 
 #### 2026-12-16｜Does Gamma Conjecture II hold for all 63 nonempty types of symplectic partial flags in rank six?
 

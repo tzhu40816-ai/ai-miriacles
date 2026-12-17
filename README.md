@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 312 条，覆盖 1956–2026。Currently 312 entries, 1956–2026.
+当前 314 条，覆盖 1956–2026。Currently 314 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,11 +33,11 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 144 |
+| [2026](TIMELINE.md#2026) | 146 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 113 |
+| 数学 / Mathematics | 115 |
 | 算法与软件 / Algorithms & software | 49 |
 | 博弈 / Games | 28 |
 | 医学 / Medicine | 23 |
@@ -57,6 +57,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-17｜EW表的零列数量是否由欧拉数计数？
 - 2026-12-17｜Erdős和Gyárfás平衡着色猜想是否成立？
 - 2026-12-17｜3D Ising模型中热临界指数是否存在？
+- 2026-12-16｜闭合扭曲曲线在曲线缩短流下是否会在奇点前形成拐点？
 - 2026-12-16｜在六维辛旗中，伽马猜想II是否对所有63种非空类型成立？
 - 2026-12-16｜在包含8次单位根的数域中，四次特征函数的素数系数平方是否等于归一化四次高斯和的两倍？
 - 2026-12-16｜在截断Vojta猜想下，最多四个不同正索引阶乘的带符号和在强大绝对值下是否有限？
@@ -64,7 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-16｜在Robbins期望秩问题中，二阶有限样本校正项是否可精确表达？
 - 2026-12-15｜AI使用与收入水平之间是否存在可量化的关系？
 - 2026-12-15｜平面Pólya–Szegő屈曲猜想是否成立？
-- 2026-12-14｜是否存在一个四元代数，其变体没有有限恒等式基，但每个子直接不可约成员最多只有四个元素？
 
 ## 仓库结构 / Structure
 
