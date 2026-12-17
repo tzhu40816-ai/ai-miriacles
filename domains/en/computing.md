@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-48 entries · [← Back to README](../../README.md)
+49 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -375,4 +375,12 @@ Hexagon reports: For a rank-n matroid with n bases, if their union contains at m
 > **Limits：** The result relies on an explicit assumption of the dense triangle decomposition theorem and was developed with AI assistance; it has not undergone independent peer review or full first-principles verification, and its validity is conditional on the assumed theorem.
 
 *GPT-series, Gemini 4 Neon*　Sources：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01761v1) (Official)
+
+#### 2026-12-17｜Are the number of zero-columns in EW-tableaux counted by Eulerian numbers?
+
+Hexagon reports: The paper proves that the number of EW-tableaux of size n with k columns containing a zero is equal to the Eulerian number A(n,k) for all n ≥ 1. This result confirms a conjecture by Selig, Smith, and Steingrímsson, using structural combinatorial arguments and symmetry, and is formally verified in pure-kernel Lean 4 with no unresolved assumptions or native decidability issues.
+
+> **Limits：** The result only establishes a counting equivalence and does not provide a direct (X,Y) bijection; the proof has not been peer-reviewed by a human mathematician.
+
+*Anthropic Claude, Google Gemini, OpenAI GPT*　Sources：[Hexagon (2026-12-17)](https://hexagonmath.org/2612.03263v1) (Official)
 
