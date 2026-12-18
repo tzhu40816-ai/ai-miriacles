@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-50 entries · [← Back to README](../../README.md)
+51 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -383,6 +383,14 @@ Hexagon reports: The paper proves that the number of EW-tableaux of size n with 
 > **Limits：** The result only establishes a counting equivalence and does not provide a direct (X,Y) bijection; the proof has not been peer-reviewed by a human mathematician.
 
 *Anthropic Claude, Google Gemini, OpenAI GPT*　Sources：[Hexagon (2026-12-17)](https://hexagonmath.org/2612.03263v1) (Official)
+
+#### 2026-12-17｜Does the matrix-free multilevel preconditioning and learned optimization (NePO) achieve zero-shot generalization across unseen real meshes?
+
+arXiv reports: NePO achieves zero-shot generalization across unseen real meshes with stable performance in ARAP distortion and foldover untangling, using an 113.7K-parameter model trained in 823 seconds on synthetic grids (14x14 to 38x38, ≤2.7K faces).
+
+> **Limits：** The generalization is based on training on small synthetic grids; robustness on highly complex or noisy real-world geometries remains unverified, and no quantitative performance bounds under extreme conditions are provided.
+
+*NePO*　Sources：[arXiv (2026-12-17)](https://arxiv.org/abs/2612.29053v1) (Paper)
 
 #### 2026-12-18｜What is the upper bound on the size of subsets in symmetric groups under Ramsey Cayley graphs?
 

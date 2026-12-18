@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-119 entries · [← Back to README](../../README.md)
+121 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -896,6 +896,14 @@ Hexagon reports: For the nearest-neighbor Ising ferromagnet on the cubic lattice
 
 *Hexagon*　Sources：[Hexagon (2026-12-17)](https://hexagonmath.org/2612.03280v1) (Official)
 
+#### 2026-12-18｜Does there exist a plane equation defined over the real cubic subfield of the seventh cyclotomic field whose normalization is a Hurwitz curve of genus 14?
+
+Hexagon reports: The paper provides an explicit plane equation of degree 12 over the real cubic subfield of the seventh cyclotomic field, whose normalization is a Hurwitz curve of genus 14. Exact computations verify the genus is 14 and there are 1092 geometric automorphisms. The curve is identified as Hendriks's R14.1 by computing the rotation at a fixed point of a seven-fold automorphism. The equation has 78 nonzero terms and integer coefficients with absolute values at most 318.
+
+> **Limits：** The result relies on generative AI being used in the search for the initial equation and in the development of verification steps. While the author explicitly states they guided the process, the exact scope and mathematical rigor of AI contributions remain unspecified, and the work has not undergone peer review.
+
+*OpenAI Codex*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03891v1) (Official)
+
 #### 2026-12-18｜Does the real-variable Hardy space $\mathcal{H}^1(\mathbb{R}^2)$ consist of sums of two Jacobians of Sobolev mappings?
 
 Hexagon reports: An AI-generated proof is reported for the claim that the real-variable Hardy space $\mathcal{H}^1(\mathbb{R}^2)$ consists of sums of two Jacobians of Sobolev mappings. The proof was devised by ChatGPT 6.3 Astra under prompting by the human author. The human author understands the high-level strategy but has not verified all technical details.
@@ -903,6 +911,14 @@ Hexagon reports: An AI-generated proof is reported for the claim that the real-v
 > **Limits：** This is a preliminary result; the proof has not been fully verified, and its correctness remains unconfirmed.
 
 *AI-generated proof of a mathematical result*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03643v1) (Official)
+
+#### 2026-12-18｜Does there exist an upper bound for the full-block MSRD conjecture in dimension four over quadratic extensions?
+
+Hexagon reports: For any finite field F = F_q, its quadratic extension K/F, and t two-dimensional F-subspaces U_1, ..., U_t ≤ K^4 satisfying ∑_{i=1}^t dim_F(U_i ∩ H) ≤ 3 for every K-hyperplane H, we prove unconditionally in both odd and even characteristic that t ≤ q - 1. This bound is sharp for all q ≥ 5, while no system with t ≥ 4 full blocks exists for q ∈ {2, 3, 4}.
+
+> **Limits：** This result relies on complete formal verification under specific field and subspace conditions and does not generalize to all possible field extensions or configurations of subspaces.
+
+*Hexagon*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03918v1) (Official)
 
 #### 2026-12-18｜What is the upper bound for the full-block MSRD conjecture in dimension four over quadratic extensions?
 
