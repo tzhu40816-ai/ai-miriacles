@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 116 条 · [← 返回 README](../../README.md)
+共 117 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -895,4 +895,12 @@ Hexagon：在立方晶格上的最近邻Ising铁磁体中，当温度从上方�
 > **边界：** 该结果仅针对立方晶格上的最近邻Ising模型，且基于特定的临界标度极限推导，未涵盖更广泛的模型或维度。
 
 *Hexagon*　来源：[Hexagon (2026-12-17)](https://hexagonmath.org/2612.03280v1) (官方)
+
+#### 2026-12-18｜实变Hardy空间H¹(R²)是否可以表示为两个Sobolev映射的Jacobian之和？
+
+Hexagon：AI生成了关于实变Hardy空间$\mathcal{H}^1(\mathbb{R}^2)$可表示为两个Sobolev映射Jacobian之和的证明。该结果由ChatGPT 6.3 Astra在人类作者提示下生成，人类作者理解了整体策略，但尚未验证所有技术细节。
+
+> **边界：** 该证明仍处于初步阶段，未经过完整技术验证，其正确性尚未被最终确认。
+
+*AI-generated proof of a mathematical result*　来源：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03643v1) (官方)
 

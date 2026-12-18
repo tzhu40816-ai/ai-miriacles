@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-116 entries · [← Back to README](../../README.md)
+117 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -895,4 +895,12 @@ Hexagon reports: For the nearest-neighbor Ising ferromagnet on the cubic lattice
 > **Limits：** This result is specific to the nearest-neighbor Ising model on the cubic lattice and derived under a specific critical scaling limit; it does not extend to broader models or dimensions.
 
 *Hexagon*　Sources：[Hexagon (2026-12-17)](https://hexagonmath.org/2612.03280v1) (Official)
+
+#### 2026-12-18｜Does the real-variable Hardy space $\mathcal{H}^1(\mathbb{R}^2)$ consist of sums of two Jacobians of Sobolev mappings?
+
+Hexagon reports: An AI-generated proof is reported for the claim that the real-variable Hardy space $\mathcal{H}^1(\mathbb{R}^2)$ consists of sums of two Jacobians of Sobolev mappings. The proof was devised by ChatGPT 6.3 Astra under prompting by the human author. The human author understands the high-level strategy but has not verified all technical details.
+
+> **Limits：** This is a preliminary result; the proof has not been fully verified, and its correctness remains unconfirmed.
+
+*AI-generated proof of a mathematical result*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03643v1) (Official)
 

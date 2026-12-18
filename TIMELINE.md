@@ -4,7 +4,7 @@
 
 按时间顺序收录 AI 实际解决或推进了的具体问题。主角是问题，不是模型。
 
-共 315 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
+共 317 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2335,4 +2335,20 @@ Hexagon：在立方晶格上的最近邻Ising铁磁体中，当温度从上方�
 > **边界：** 该结果仅针对立方晶格上的最近邻Ising模型，且基于特定的临界标度极限推导，未涵盖更广泛的模型或维度。
 
 *数学 · Hexagon*　来源：[Hexagon (2026-12-17)](https://hexagonmath.org/2612.03280v1) (官方)
+
+#### 2026-12-18｜实变Hardy空间H¹(R²)是否可以表示为两个Sobolev映射的Jacobian之和？
+
+Hexagon：AI生成了关于实变Hardy空间$\mathcal{H}^1(\mathbb{R}^2)$可表示为两个Sobolev映射Jacobian之和的证明。该结果由ChatGPT 6.3 Astra在人类作者提示下生成，人类作者理解了整体策略，但尚未验证所有技术细节。
+
+> **边界：** 该证明仍处于初步阶段，未经过完整技术验证，其正确性尚未被最终确认。
+
+*数学 · AI-generated proof of a mathematical result*　来源：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03643v1) (官方)
+
+#### 2026-12-18｜在对称群上，Ramsey Cayley 图的子集大小是否有明确的上界？
+
+Hexagon：在对称群 $S_n$ 中，当非平凡差值具有相同颜色时，每个颜色类中的子集大小被证明为 $O(\log(n!))$。该结果解决了 Alon 关于 Ramsey Cayley 图的猜想，是组合数学中关于群上随机染色结构的重要进展。
+
+> **边界：** 该结果依赖于对右平移覆盖中心的计数以及 Gupta 的近似群结构定理，且证明过程部分由 AI 辅助生成，未经过完整的人工逐步验证。
+
+*算法与软件 · GPT-6.3 Astra Pro*　来源：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03640v3) (官方)
 
