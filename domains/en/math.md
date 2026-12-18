@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-117 entries · [← Back to README](../../README.md)
+119 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -903,4 +903,20 @@ Hexagon reports: An AI-generated proof is reported for the claim that the real-v
 > **Limits：** This is a preliminary result; the proof has not been fully verified, and its correctness remains unconfirmed.
 
 *AI-generated proof of a mathematical result*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03643v1) (Official)
+
+#### 2026-12-18｜What is the upper bound for the full-block MSRD conjecture in dimension four over quadratic extensions?
+
+Hexagon reports: For any finite field F = F_q, its quadratic extension K/F, and t two-dimensional F-subspaces U_1, ..., U_t ≤ K^4 satisfying ∑_{i=1}^t dim_F(U_i ∩ H) ≤ 3 for every K-hyperplane H, we prove unconditionally in both odd and even characteristic that t ≤ q - 1. This bound is sharp for all q ≥ 5, while no system with t ≥ 4 full blocks exists for q ∈ {2, 3, 4}.
+
+> **Limits：** This result relies on complete formal verification of a geometric theorem using Lean 4 and is valid under specific field and subspace conditions; it does not generalize to all possible field extensions or configurations of subspaces.
+
+*Hermes Agent (hermes-proof-finder)*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03757v1) (Official)
+
+#### 2026-12-18｜How short can the output shares be in a two-party distributed point function with short keys and nonlinear decoders?
+
+Hexagon reports: The paper proves that for a distributed point function over a domain of size N, with each party sending only a few bits and a nonlinear decoder allowed, output shares can be as short as O(log log N), while key sizes remain O(log N). A scheme is presented with at most r bits per output share and O(w + (w/r) log₂(2w)) bits per key, where w = ⌈log₂(N+1)⌉. Correctness is exact, and either key alone perfectly hides the point and its payload bit. Furthermore, if one party sends only one bit, both keys require at least N bits, even with unbounded output length on the other side.
+
+> **Limits：** The result is based on a specific construction relying on modular score separation, and its validity depends on the balance between output share length and key size. The lower bound when one party sends only one bit is strictly proven, but extreme cases of nonlinear decoders are not fully covered. The construction's practical applicability requires further validation.
+
+*OpenAI Codex (GPT-6)*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03749v1) (Official)
 

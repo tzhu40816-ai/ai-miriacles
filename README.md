@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 317 条，覆盖 1956–2026。Currently 317 entries, 1956–2026.
+当前 319 条，覆盖 1956–2026。Currently 319 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,11 +33,11 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 149 |
+| [2026](TIMELINE.md#2026) | 151 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 117 |
+| 数学 / Mathematics | 119 |
 | 算法与软件 / Algorithms & software | 50 |
 | 博弈 / Games | 28 |
 | 医学 / Medicine | 23 |
@@ -55,6 +55,8 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 - 2026-12-18｜实变Hardy空间H¹(R²)是否可以表示为两个Sobolev映射的Jacobian之和？
 - 2026-12-18｜在对称群上，Ramsey Cayley 图的子集大小是否有明确的上界？
+- 2026-12-18｜在四维空间中，关于二次扩张上的全块MSRD猜想的上界是多少？
+- 2026-12-18｜在两方分布式点函数中，输出共享的位数能否被缩短？
 - 2026-12-17｜AI是否完成了对易量子群分类的完整证明？
 - 2026-12-17｜EW表的零列数量是否由欧拉数计数？
 - 2026-12-17｜在非分式环上，有限除幂系数环的精确系数理想是否能确定标量消去子和长度？
@@ -63,8 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-16｜闭合扭曲曲线在曲线缩短流下是否会在奇点前形成拐点？
 - 2026-12-16｜在六维辛旗中，伽马猜想II是否对所有63种非空类型成立？
 - 2026-12-16｜在包含8次单位根的数域中，四次特征函数的素数系数平方是否等于归一化四次高斯和的两倍？
-- 2026-12-16｜在截断Vojta猜想下，最多四个不同正索引阶乘的带符号和在强大绝对值下是否有限？
-- 2026-12-16｜单删除标签在周期性校验和下的最小值是多少？
 
 ## 仓库结构 / Structure
 
