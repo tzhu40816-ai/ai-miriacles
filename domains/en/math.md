@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-121 entries · [← Back to README](../../README.md)
+124 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -904,6 +904,14 @@ Hexagon reports: The paper provides an explicit plane equation of degree 12 over
 
 *OpenAI Codex*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03891v1) (Official)
 
+#### 2026-12-18｜Is there an asymptotic lower bound for the count of monic integer quartics with Galois group A₄?
+
+Hexagon reports: The study establishes an asymptotic lower bound $H \log^5 H \ll N_{A_4}(H)$ and an upper bound $N_{A_4}(H) \ll_\epsilon H^{1+\epsilon}$ for monic integer quartics with Galois group $A_4$. This result relies on the truncated Vojta height inequality, whose AI-generated proof was recently obtained by Alpöge and OpenAI. The new results in this paper were produced by ChatGPT 6.3 Astra and 6.2 Astra under human guidance and reviewed by Claude Opus 5.5. This represents a significant advancement in the asymptotic counting of integer polynomials with prescribed Galois groups, specifically for the $A_4$ group.
+
+> **Limits：** The result depends on the validity of the truncated Vojta conjecture, and the upper bound relies on an AI-generated proof whose mathematical rigor has not been independently verified. While the content is logically coherent, the correctness of the core argument remains unconfirmed without formal peer review.
+
+*ChatGPT 6.3 Astra and ChatGPT 6.2 Astra*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03965v1) (Official)
+
 #### 2026-12-18｜Does the real-variable Hardy space $\mathcal{H}^1(\mathbb{R}^2)$ consist of sums of two Jacobians of Sobolev mappings?
 
 Hexagon reports: An AI-generated proof is reported for the claim that the real-variable Hardy space $\mathcal{H}^1(\mathbb{R}^2)$ consists of sums of two Jacobians of Sobolev mappings. The proof was devised by ChatGPT 6.3 Astra under prompting by the human author. The human author understands the high-level strategy but has not verified all technical details.
@@ -911,6 +919,14 @@ Hexagon reports: An AI-generated proof is reported for the claim that the real-v
 > **Limits：** This is a preliminary result; the proof has not been fully verified, and its correctness remains unconfirmed.
 
 *AI-generated proof of a mathematical result*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03643v1) (Official)
+
+#### 2026-12-18｜Do non-monogenic number fields arise from binary forms?
+
+Hexagon reports: For every $n \geq 3$, a positive lower proportion of integral binary $n$-ic forms, ordered by height, define maximal orders that are not monogenic, although their index forms represent the same sign, $1$ or $-1$, over $\R$ and over $\Z_p$ for every prime $p$; these orders have no local obstruction to monogenicity.
+
+> **Limits：** This result applies only to integral binary $n$-ic forms with consistent signs over $\R$ and $\Z_p$ for all primes $p$, and does not extend to all number fields or all forms with different sign behaviors.
+
+*AxiomProver*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03999v1) (Official)
 
 #### 2026-12-18｜Does there exist an upper bound for the full-block MSRD conjecture in dimension four over quadratic extensions?
 
@@ -927,6 +943,14 @@ Hexagon reports: For any finite field F = F_q, its quadratic extension K/F, and 
 > **Limits：** This result relies on complete formal verification of a geometric theorem using Lean 4 and is valid under specific field and subspace conditions; it does not generalize to all possible field extensions or configurations of subspaces.
 
 *Hermes Agent (hermes-proof-finder)*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03757v1) (Official)
+
+#### 2026-12-18｜Does Novikov's conjecture hold for every discrete group?
+
+Hexagon reports: The paper proves Novikov's conjecture—that higher signatures are homotopy invariant for every discrete group. This is achieved by transferring Hermitian forms to matrices of small propagation, analyzing the same word acting on two paths in opposite orders, and using a polynomial congruence to ensure that terminal paths in each nonconstant term depend only on the word and the lengths of its intervals. This allows simultaneous discretization of the two operators. In the torsion-free case, it yields the two-periodic rational homology of BG. The proof relies on a polynomial congruence ensuring path dependence only on the word and interval lengths.
+
+> **Limits：** The paper explicitly states that the text is primarily AI-generated and has not undergone peer review. While the content exhibits mathematical structure and logical coherence, the correctness of its core arguments has not been independently verified or formally reviewed, and thus cannot be considered a proven mathematical result.
+
+*Hexagon*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.04025v1) (Official)
 
 #### 2026-12-18｜How short can the output shares be in a two-party distributed point function with short keys and nonlinear decoders?
 
