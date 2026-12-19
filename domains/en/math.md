@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-125 entries · [← Back to README](../../README.md)
+126 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -967,4 +967,12 @@ Hexagon reports: The paper constructs a 137-digit odd integer that never appears
 > **Limits：** The result depends on a specific covering construction and rigorous analysis of prime factor distributions, and while AI assisted in searching for the covering certificate, deriving the argument, exposition, and formalization, the final mathematical proof and construction are attributed to human author Riley Sturgill. The work has not undergone independent peer review.
 
 *Hexagon*　Sources：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04148v1) (Official)
+
+#### 2026-12-19｜Do splits and choices indexed by linear forms over a prime field have an exact formula?
+
+Hexagon reports: The study derives an exact formula for splits and choices indexed by linear forms over a prime field. This result arises from analyzing finite proof graphs with symmetries of rules and premise occurrences. By establishing a correspondence between vertices of an equivariant proof, states of an observer answering questions about one world, and states of a dual observer translating tests of answers back into tests of readings, the work shows that three quantities agree at every cut. It further establishes that when dependency intervals cross the cut, each minimum is p^d, where p is the prime and d is the number of crossings.
+
+> **Limits：** The formula holds only under specific conditions on linear forms and prime fields, and relies on a strict construction of symmetric proof graphs. It has not been generalized to general logical systems.
+
+*OpenAI Codex*　Sources：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04209v1) (Official)
 

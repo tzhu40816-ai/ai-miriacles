@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-326 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+328 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2376,6 +2376,14 @@ Hexagon reports: For every $n \geq 3$, a positive lower proportion of integral b
 
 *Mathematics · AxiomProver*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03999v1) (Official)
 
+#### 2026-12-18｜Does GPT-5.6 review code faster and with fewer tokens than GPT-5.5?
+
+OpenAI reports: On Qodo's benchmark, GPT-5.6 reduced token usage per review by roughly 50% compared to GPT-5.5 and delivered reviews 1.5 times faster, while improving precision.
+
+> **Limits：** This result is based on Qodo's internal benchmarking and has not been independently verified by third parties; the test data distribution and sample size are not specified.
+
+*Algorithms & software · GPT-5.6*　Sources：[OpenAI (2026-12-18)](https://openai.com/business/customer-stories/qodo) (Official)
+
 #### 2026-12-18｜What is the upper bound on the size of subsets in symmetric groups under Ramsey Cayley graphs?
 
 Hexagon reports: In the symmetric group $S_n$, every subset of nontrivial differences with the same color has size $O(\log(n!))$. This result resolves Alon's conjecture on Ramsey Cayley graphs and represents a significant advancement in the combinatorial structure of random colorings on groups.
@@ -2423,4 +2431,12 @@ Hexagon reports: The paper constructs a 137-digit odd integer that never appears
 > **Limits：** The result depends on a specific covering construction and rigorous analysis of prime factor distributions, and while AI assisted in searching for the covering certificate, deriving the argument, exposition, and formalization, the final mathematical proof and construction are attributed to human author Riley Sturgill. The work has not undergone independent peer review.
 
 *Mathematics · Hexagon*　Sources：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04148v1) (Official)
+
+#### 2026-12-19｜Do splits and choices indexed by linear forms over a prime field have an exact formula?
+
+Hexagon reports: The study derives an exact formula for splits and choices indexed by linear forms over a prime field. This result arises from analyzing finite proof graphs with symmetries of rules and premise occurrences. By establishing a correspondence between vertices of an equivariant proof, states of an observer answering questions about one world, and states of a dual observer translating tests of answers back into tests of readings, the work shows that three quantities agree at every cut. It further establishes that when dependency intervals cross the cut, each minimum is p^d, where p is the prime and d is the number of crossings.
+
+> **Limits：** The formula holds only under specific conditions on linear forms and prime fields, and relies on a strict construction of symmetric proof graphs. It has not been generalized to general logical systems.
+
+*Mathematics · OpenAI Codex*　Sources：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04209v1) (Official)
 

@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-51 entries · [← Back to README](../../README.md)
+52 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -391,6 +391,14 @@ arXiv reports: NePO achieves zero-shot generalization across unseen real meshes 
 > **Limits：** The generalization is based on training on small synthetic grids; robustness on highly complex or noisy real-world geometries remains unverified, and no quantitative performance bounds under extreme conditions are provided.
 
 *NePO*　Sources：[arXiv (2026-12-17)](https://arxiv.org/abs/2612.29053v1) (Paper)
+
+#### 2026-12-18｜Does GPT-5.6 review code faster and with fewer tokens than GPT-5.5?
+
+OpenAI reports: On Qodo's benchmark, GPT-5.6 reduced token usage per review by roughly 50% compared to GPT-5.5 and delivered reviews 1.5 times faster, while improving precision.
+
+> **Limits：** This result is based on Qodo's internal benchmarking and has not been independently verified by third parties; the test data distribution and sample size are not specified.
+
+*GPT-5.6*　Sources：[OpenAI (2026-12-18)](https://openai.com/business/customer-stories/qodo) (Official)
 
 #### 2026-12-18｜What is the upper bound on the size of subsets in symmetric groups under Ramsey Cayley graphs?
 
