@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 328 条，覆盖 1956–2026。Currently 328 entries, 1956–2026.
+当前 329 条，覆盖 1956–2026。Currently 329 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,11 +33,11 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 160 |
+| [2026](TIMELINE.md#2026) | 161 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 126 |
+| 数学 / Mathematics | 127 |
 | 算法与软件 / Algorithms & software | 52 |
 | 博弈 / Games | 28 |
 | 医学 / Medicine | 23 |
@@ -53,6 +53,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 ## 最近新增 / Most recent
 
+- 2026-12-19｜是否存在一个左、右诺ether环，其雅各布森根的幂的交集非零？
 - 2026-12-19｜是否存在某个奇数不作为A114137序列中的项？
 - 2026-12-19｜在素数域上的线性形式索引的分裂和选择是否具有精确公式？
 - 2026-12-18｜是否存在一个定义在七次单位根实立方子域上的平面方程，其正规化为亏格为14的Hurwitz曲线？
@@ -64,7 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-18｜是否存在一个关于四维二次扩张中全块MSRD猜想的上界？
 - 2026-12-18｜在四维空间中，关于二次扩张上的全块MSRD猜想的上界是多少？
 - 2026-12-18｜诺维科夫猜想是否对所有离散群成立？
-- 2026-12-18｜在两方分布式点函数中，输出共享的位数能否被缩短？
 
 ## 仓库结构 / Structure
 

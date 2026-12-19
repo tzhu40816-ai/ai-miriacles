@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-328 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+329 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2423,6 +2423,14 @@ Hexagon reports: The paper proves that for a distributed point function over a d
 > **Limits：** The result is based on a specific construction relying on modular score separation, and its validity depends on the balance between output share length and key size. The lower bound when one party sends only one bit is strictly proven, but extreme cases of nonlinear decoders are not fully covered. The construction's practical applicability requires further validation.
 
 *Mathematics · OpenAI Codex (GPT-6)*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03749v1) (Official)
+
+#### 2026-12-19｜Does there exist a left and right Noetherian complex algebra whose Jacobson radical has a nonzero intersection of its powers?
+
+Hexagon reports: The paper constructs a left and right Noetherian complex algebra whose Jacobson radical has a nonzero intersection of its powers, thereby disproving Jacobson's conjecture. The construction and proof were discovered by Claude Fable 5.2 using research notes generated with the assistance of ChatGPT-6 Astra, and the result has been formalized in Lean.
+
+> **Limits：** The result relies on AI-assisted discovery and has not undergone peer review. Although formalized in Lean, the completeness and logical rigor of the formalization require further verification.
+
+*Mathematics · Claude Fable 5.2*　Sources：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04303v1) (Official)
 
 #### 2026-12-19｜Does there exist an odd integer that does not appear in the A114137 sequence?
 
