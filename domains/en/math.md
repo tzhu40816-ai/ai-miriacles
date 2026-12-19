@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-127 entries · [← Back to README](../../README.md)
+128 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -967,6 +967,14 @@ Hexagon reports: The paper constructs a left and right Noetherian complex algebr
 > **Limits：** The result relies on AI-assisted discovery and has not undergone peer review. Although formalized in Lean, the completeness and logical rigor of the formalization require further verification.
 
 *Claude Fable 5.2*　Sources：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04303v1) (Official)
+
+#### 2026-12-19｜Does a counterexample to Strassen's direct sum conjecture over the binary field exist?
+
+Hexagon reports: This work disproves the binary-field version of Strassen’s direct sum conjecture for third-order tensor rank by constructing two tensors over $\mathbb F_2$ of rank 2,960,893 whose direct sum has rank at most 5,921,784. The construction is based on Shitov's (2019) framework and formally verified in Lean 4, providing a concrete counterexample with explicit rank bounds.
+
+> **Limits：** This counterexample is specific to third-order tensors over the binary field and does not extend to other fields or tensor orders. While AI played a central role in the construction and proof, the mathematical rigor is supported by formal verification in Lean 4; however, the work has not undergone peer review.
+
+*Codex agents*　Sources：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04423v1) (Official)
 
 #### 2026-12-19｜Does there exist an odd integer that does not appear in the A114137 sequence?
 

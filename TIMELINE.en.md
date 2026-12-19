@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-329 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+331 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2432,6 +2432,14 @@ Hexagon reports: The paper constructs a left and right Noetherian complex algebr
 
 *Mathematics · Claude Fable 5.2*　Sources：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04303v1) (Official)
 
+#### 2026-12-19｜Does a counterexample to Strassen's direct sum conjecture over the binary field exist?
+
+Hexagon reports: This work disproves the binary-field version of Strassen’s direct sum conjecture for third-order tensor rank by constructing two tensors over $\mathbb F_2$ of rank 2,960,893 whose direct sum has rank at most 5,921,784. The construction is based on Shitov's (2019) framework and formally verified in Lean 4, providing a concrete counterexample with explicit rank bounds.
+
+> **Limits：** This counterexample is specific to third-order tensors over the binary field and does not extend to other fields or tensor orders. While AI played a central role in the construction and proof, the mathematical rigor is supported by formal verification in Lean 4; however, the work has not undergone peer review.
+
+*Mathematics · Codex agents*　Sources：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04423v1) (Official)
+
 #### 2026-12-19｜Does there exist an odd integer that does not appear in the A114137 sequence?
 
 Hexagon reports: The paper constructs a 137-digit odd integer that never appears as the difference between 2^n and the smallest odd semiprime strictly greater than 2^n, thereby refuting the conjecture that every positive odd integer appears in sequence A114137. The proof relies on 44 distinct odd primes and a double covering of exponent classes modulo 1260, and is formally verified using a single Lean file.
@@ -2447,4 +2455,12 @@ Hexagon reports: The study derives an exact formula for splits and choices index
 > **Limits：** The formula holds only under specific conditions on linear forms and prime fields, and relies on a strict construction of symmetric proof graphs. It has not been generalized to general logical systems.
 
 *Mathematics · OpenAI Codex*　Sources：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04209v1) (Official)
+
+#### 2026-12-19｜Can terminal rationalizable action sets be exactly preserved under finite local recoding of private signals?
+
+Hexagon reports: In games with finitely many players, finite action sets, and integrable payoffs, every standard Borel information structure admits a finite local recoding that exactly preserves each type's terminal set of interim correlated rationalizable actions for the same draws of state and original types. This result is the exact version of Gossner and Veiel's countable exact representations and finite approximations, specifically for conditionally independent signals.
+
+> **Limits：** No uniform alphabet bound is provided. Finite local recoding fails for interim partially correlated rationalizability in certain cases, such as a four-state supermodular game under conditionally independent signals.
+
+*Games · hexagon*　Sources：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04398v1) (Official)
 

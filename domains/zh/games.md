@@ -2,7 +2,7 @@
 
 # 博弈：AI 解决的问题
 
-共 28 条 · [← 返回 README](../../README.md)
+共 29 条 · [← 返回 README](../../README.md)
 
 #### 1959｜程序能不能通过自我对弈，学得比编写它的人下得更好？
 
@@ -181,4 +181,12 @@ Google Research：该研究构造了一类显式有理反对称博弈 A_d，其�
 > **边界：** 该结果仅在固定字典序规则下成立，且依赖于构造的特定博弈结构，未涵盖所有可能的博弈或策略规则。收敛速率的下界是针对特定构造的，不保证对所有零和博弈都成立。
 
 *google-research/google-research*　来源：[Google Research (2026-11-25)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/fictitious_play_convergence/README.md) (官方)
+
+#### 2026-12-19｜有限私有信号下的终端理性化集合能否被精确保持？
+
+Hexagon：在具有有限玩家、有限行动集和可积支付的博弈中，每个标准Borel信息结构都存在一个有限局部重编码，能够精确保持每个类型在相同状态和原始类型抽样下的终端理性化行动集合。该结果是Gossner和Veiel关于可数精确表示和有限近似工作的精确版本，适用于条件独立信号场景。
+
+> **边界：** 该结果未提供统一的字母表大小上界，且在某些特定结构（如部分相关理性化）下，有限重编码可能失效，例如在四状态超模博弈中，对条件独立信号下的中间部分相关理性化，有限局部重编码不成立。
+
+*hexagon*　来源：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04398v1) (官方)
 

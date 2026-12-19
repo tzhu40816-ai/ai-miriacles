@@ -2,7 +2,7 @@
 
 # Games: problems AI has solved
 
-28 entries · [← Back to README](../../README.md)
+29 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can a program learn, by playing itself, to play better than the person who wrote it?
 
@@ -181,4 +181,12 @@ Google Research reports: This work constructs explicit rational skew-symmetric g
 > **Limits：** This result holds only under fixed lexicographic tie-breaking and relies on a specific game construction; it does not guarantee validity for all zero-sum games or strategy rules. The lower bound on convergence rate is derived for a class of constructed games and not universally applicable.
 
 *google-research/google-research*　Sources：[Google Research (2026-11-25)](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/fictitious_play_convergence/README.md) (Official)
+
+#### 2026-12-19｜Can terminal rationalizable action sets be exactly preserved under finite local recoding of private signals?
+
+Hexagon reports: In games with finitely many players, finite action sets, and integrable payoffs, every standard Borel information structure admits a finite local recoding that exactly preserves each type's terminal set of interim correlated rationalizable actions for the same draws of state and original types. This result is the exact version of Gossner and Veiel's countable exact representations and finite approximations, specifically for conditionally independent signals.
+
+> **Limits：** No uniform alphabet bound is provided. Finite local recoding fails for interim partially correlated rationalizability in certain cases, such as a four-state supermodular game under conditionally independent signals.
+
+*hexagon*　Sources：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04398v1) (Official)
 
