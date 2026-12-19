@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-325 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+326 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2415,4 +2415,12 @@ Hexagon reports: The paper proves that for a distributed point function over a d
 > **Limits：** The result is based on a specific construction relying on modular score separation, and its validity depends on the balance between output share length and key size. The lower bound when one party sends only one bit is strictly proven, but extreme cases of nonlinear decoders are not fully covered. The construction's practical applicability requires further validation.
 
 *Mathematics · OpenAI Codex (GPT-6)*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03749v1) (Official)
+
+#### 2026-12-19｜Does there exist an odd integer that does not appear in the A114137 sequence?
+
+Hexagon reports: The paper constructs a 137-digit odd integer that never appears as the difference between 2^n and the smallest odd semiprime strictly greater than 2^n, thereby refuting the conjecture that every positive odd integer appears in sequence A114137. The proof relies on 44 distinct odd primes and a double covering of exponent classes modulo 1260, and is formally verified using a single Lean file.
+
+> **Limits：** The result depends on a specific covering construction and rigorous analysis of prime factor distributions, and while AI assisted in searching for the covering certificate, deriving the argument, exposition, and formalization, the final mathematical proof and construction are attributed to human author Riley Sturgill. The work has not undergone independent peer review.
+
+*Mathematics · Hexagon*　Sources：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04148v1) (Official)
 

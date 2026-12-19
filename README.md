@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 325 条，覆盖 1956–2026。Currently 325 entries, 1956–2026.
+当前 326 条，覆盖 1956–2026。Currently 326 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,11 +33,11 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 157 |
+| [2026](TIMELINE.md#2026) | 158 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 124 |
+| 数学 / Mathematics | 125 |
 | 算法与软件 / Algorithms & software | 51 |
 | 博弈 / Games | 28 |
 | 医学 / Medicine | 23 |
@@ -53,6 +53,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 ## 最近新增 / Most recent
 
+- 2026-12-19｜是否存在某个奇数不作为A114137序列中的项？
 - 2026-12-18｜是否存在一个定义在七次单位根实立方子域上的平面方程，其正规化为亏格为14的Hurwitz曲线？
 - 2026-12-18｜是否存在一个关于A4伽罗瓦群的整系数四次多项式计数的渐近下界？
 - 2026-12-18｜实变Hardy空间H¹(R²)是否可以表示为两个Sobolev映射的Jacobian之和？
@@ -64,7 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-18｜在两方分布式点函数中，输出共享的位数能否被缩短？
 - 2026-12-17｜AI是否完成了对易量子群分类的完整证明？
 - 2026-12-17｜EW表的零列数量是否由欧拉数计数？
-- 2026-12-17｜矩阵自由多级预条件化与学习优化在单射表面参数化中的应用是否实现了零样本泛化？
 
 ## 仓库结构 / Structure
 
