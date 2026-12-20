@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-331 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+332 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2463,4 +2463,12 @@ Hexagon reports: In games with finitely many players, finite action sets, and in
 > **Limits：** No uniform alphabet bound is provided. Finite local recoding fails for interim partially correlated rationalizability in certain cases, such as a four-state supermodular game under conditionally independent signals.
 
 *Games · hexagon*　Sources：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04398v1) (Official)
+
+#### 2026-12-19｜Is the Tate–Shafarevich group of an abelian variety over a number field finite?
+
+OpenAI reports: OpenAI proves that for every abelian variety over a number field, its Tate–Shafarevich group is finite. This result uses finite descent for classes of bounded order and relies on arithmetic lattice estimates from the symmetric powers paper and the extended Riemann hypothesis for Dedekind zeta functions. It provides a key step toward the Birch and Swinnerton-Dyer rank conjecture.
+
+> **Limits：** This result applies only to abelian varieties over number fields and does not extend to general algebraic varieties or non-abelian settings. The proof depends on assumptions from symmetric powers and the extended Riemann hypothesis, and has not been fully verified across all number fields. Peer review in mainstream mathematical journals is pending.
+
+*Mathematics · OpenAI*　Sources：[OpenAI (2026-12-19)](https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/README.md) (Official)
 

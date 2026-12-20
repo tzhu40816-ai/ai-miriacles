@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 128 条 · [← 返回 README](../../README.md)
+共 129 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -991,4 +991,12 @@ Hexagon：该研究在素数域上的线性形式索引的分裂和选择中，�
 > **边界：** 该公式仅在特定线性形式和素数域条件下成立，且依赖于对证明图对称性的严格构造，未在一般逻辑系统中推广。
 
 *OpenAI Codex*　来源：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04209v1) (官方)
+
+#### 2026-12-19｜阿贝尔簇在数域上的塔特-沙法列维奇群是否有限？
+
+OpenAI：OpenAI 证明了对于任意数域上的阿贝尔簇，其塔特-沙法列维奇群是有限的。该结果基于有限下降法对有限阶类的处理，并结合了对称幂论文和狄德金ζ函数广义黎曼假设中的算术晶格估计。这一结论为 Birch 和 Swinnerton-Dyer 猜想中的秩猜想提供了关键支撑。
+
+> **边界：** 该结果仅针对阿贝尔簇在数域上的情况，未涉及一般代数簇或非阿贝尔情形；其证明依赖于对称幂和广义黎曼假设的假设，尚未在所有数域上被完全验证，且未经过主流数学期刊的同行评审。
+
+*OpenAI*　来源：[OpenAI (2026-12-19)](https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/README.md) (官方)
 

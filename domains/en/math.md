@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-128 entries · [← Back to README](../../README.md)
+129 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -991,4 +991,12 @@ Hexagon reports: The study derives an exact formula for splits and choices index
 > **Limits：** The formula holds only under specific conditions on linear forms and prime fields, and relies on a strict construction of symmetric proof graphs. It has not been generalized to general logical systems.
 
 *OpenAI Codex*　Sources：[Hexagon (2026-12-19)](https://hexagonmath.org/2612.04209v1) (Official)
+
+#### 2026-12-19｜Is the Tate–Shafarevich group of an abelian variety over a number field finite?
+
+OpenAI reports: OpenAI proves that for every abelian variety over a number field, its Tate–Shafarevich group is finite. This result uses finite descent for classes of bounded order and relies on arithmetic lattice estimates from the symmetric powers paper and the extended Riemann hypothesis for Dedekind zeta functions. It provides a key step toward the Birch and Swinnerton-Dyer rank conjecture.
+
+> **Limits：** This result applies only to abelian varieties over number fields and does not extend to general algebraic varieties or non-abelian settings. The proof depends on assumptions from symmetric powers and the extended Riemann hypothesis, and has not been fully verified across all number fields. Peer review in mainstream mathematical journals is pending.
+
+*OpenAI*　Sources：[OpenAI (2026-12-19)](https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/README.md) (Official)
 
