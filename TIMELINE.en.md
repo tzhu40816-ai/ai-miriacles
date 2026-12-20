@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-332 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+333 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2471,4 +2471,12 @@ OpenAI reports: OpenAI proves that for every abelian variety over a number field
 > **Limits：** This result applies only to abelian varieties over number fields and does not extend to general algebraic varieties or non-abelian settings. The proof depends on assumptions from symmetric powers and the extended Riemann hypothesis, and has not been fully verified across all number fields. Peer review in mainstream mathematical journals is pending.
 
 *Mathematics · OpenAI*　Sources：[OpenAI (2026-12-19)](https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/README.md) (Official)
+
+#### 2026-12-20｜Does the mean-exceedance inequality for eight equal exceptional Bernoulli weights have an end-to-end Lean proof?
+
+Hexagon reports: The study presents a candidate proof for the mean-exceedance inequality under eight equal exceptional Bernoulli weights, reduced to a finite premise in the Lean system. Multiple runs (e.g., Batch 007) and exact specializations at ten multiplicities (with 7,000 retained endpoints) validate key intermediate steps. The final run combines cases n=2,3,16,64 and applies the historical n=64 proof to the conditional reduction's declaration, forming a verifiable path. However, final validation (Gate C) and joint audit of the original-weight proof (Gate D) remain pending.
+
+> **Limits：** The proof is not yet fully validated; critical steps (such as Gate C and Gate D) remain pending human audit and confirmation, so it cannot be considered a complete, independently verified end-to-end proof.
+
+*Mathematics · Lean*　Sources：[Hexagon (2026-12-20)](https://hexagonmath.org/2612.04916v1) (Official)
 
