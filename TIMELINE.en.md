@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-333 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+334 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2471,6 +2471,14 @@ OpenAI reports: OpenAI proves that for every abelian variety over a number field
 > **Limits：** This result applies only to abelian varieties over number fields and does not extend to general algebraic varieties or non-abelian settings. The proof depends on assumptions from symmetric powers and the extended Riemann hypothesis, and has not been fully verified across all number fields. Peer review in mainstream mathematical journals is pending.
 
 *Mathematics · OpenAI*　Sources：[OpenAI (2026-12-19)](https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/README.md) (Official)
+
+#### 2026-12-20｜Does there exist an exceptional diameter in a translation-invariant differentiation basis when all auxiliary autocorrelations are fixed?
+
+Hexagon reports: In every finite dimension, a single diameter can be exceptional even when the main arrays and all individual auxiliary autocorrelations are fixed. This shows that despite structural constraints, certain diameters can deviate from expected behavior, challenging the assumption of uniformity across all diameters.
+
+> **Limits：** This result is derived from a specific analysis of translation-invariant differentiation bases and does not extend to broader geometric or topological settings. It is valid only in finite dimensions and does not establish the existence of such exceptional diameters in all dimensions.
+
+*Mathematics · Hexagon*　Sources：[Hexagon (2026-12-20)](https://hexagonmath.org/2612.04989v1) (Official)
 
 #### 2026-12-20｜Does the mean-exceedance inequality for eight equal exceptional Bernoulli weights have an end-to-end Lean proof?
 
