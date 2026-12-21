@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-336 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+338 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2503,4 +2503,20 @@ Hexagon reports: The paper constructs an involution on parking functions for lab
 > **Limits：** The result relies on AI-generated arguments that were edited for readability, and while the author acknowledges collaboration with AI tools, no full independent human verification of the core combinatorial construction has been completed. The involution's explicit structure and correctness remain subject to further scrutiny.
 
 *Algorithms & software · GPT Astra 6.2/6.3*　Sources：[Hexagon (2026-12-21)](https://hexagonmath.org/2612.05209v1) (Official)
+
+#### 2026-12-21｜Can AI design a 64-bit RISC-V CPU core from scratch that correctly executes the RV64GC instruction set?
+
+OpenAI reports: GPT-Ada designed a high-performance 64-bit RISC-V CPU core from scratch based on a written specification, correctly executing the RV64GC instruction set and adhering to system data-sharing rules. The core successfully booted Linux and passed a memory test in simulation, confirming functional correctness.
+
+> **Limits：** This result is based on functional simulation in a controlled environment and does not include physical fabrication or real-world performance validation. Stability under all boundary conditions or extreme loads is not guaranteed.
+
+*Chemistry · GPT-Ada*　Sources：[OpenAI (2026-12-21)](https://openai.com/index/voyager) (Official)
+
+#### 2026-12-21｜Do adaptive lists contain at least as many square-free words as the minimal constant list?
+
+Hexagon reports: The study proves that under an adaptive list construction—where each vertex of depth less than n in a rooted tree is given three distinct outgoing edges labeled with letters, and the list may depend on the entire word already read—there are at least T_n square-free root paths of length n. This shows that the constant list minimizes the number of surviving square-free words for every n, settling Rosenfeld's 2021 and 2026 open questions on adaptive and fixed-list counting.
+
+> **Limits：** The result relies on comparing subtrees with fixed-alphabet continuations; when a fourth letter enters, long repetitions may escape short checks, and the loss is charged to two earlier edges of the repetition. The finite part is computer-assisted, verified by two independent checkers and formalized in Lean 4, though an independent rebuild has not yet been reported, introducing potential verification gaps.
+
+*Algorithms & software · OpenAI Codex GPT-6.3 Astra; Anthropic Claude Fable 5.2; Lean 4.33.1*　Sources：[Hexagon (2026-12-21)](https://hexagonmath.org/2612.05606v1) (Official)
 

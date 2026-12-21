@@ -2,7 +2,7 @@
 
 # Chemistry: problems AI has solved
 
-6 entries · [← Back to README](../../README.md)
+7 entries · [← Back to README](../../README.md)
 
 #### 1965｜From mass-spectrometry data, can a machine infer the structure of an unknown molecule?
 
@@ -41,4 +41,12 @@ USTC's robotic AI chemist automatically synthesised, tested and optimised candid
 Carnegie Mellon's Coscientist autonomously planned and executed reactions such as palladium-catalysed cross-couplings and optimised their conditions.
 
 *Coscientist*　Sources：[Nature 2023](https://doi.org/10.1038/s41586-023-06792-0) (Paper)
+
+#### 2026-12-21｜Can AI design a 64-bit RISC-V CPU core from scratch that correctly executes the RV64GC instruction set?
+
+OpenAI reports: GPT-Ada designed a high-performance 64-bit RISC-V CPU core from scratch based on a written specification, correctly executing the RV64GC instruction set and adhering to system data-sharing rules. The core successfully booted Linux and passed a memory test in simulation, confirming functional correctness.
+
+> **Limits：** This result is based on functional simulation in a controlled environment and does not include physical fabrication or real-world performance validation. Stability under all boundary conditions or extreme loads is not guaranteed.
+
+*GPT-Ada*　Sources：[OpenAI (2026-12-21)](https://openai.com/index/voyager) (Official)
 
