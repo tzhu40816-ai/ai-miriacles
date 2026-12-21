@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-334 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+335 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2479,6 +2479,14 @@ Hexagon reports: In every finite dimension, a single diameter can be exceptional
 > **Limits：** This result is derived from a specific analysis of translation-invariant differentiation bases and does not extend to broader geometric or topological settings. It is valid only in finite dimensions and does not establish the existence of such exceptional diameters in all dimensions.
 
 *Mathematics · Hexagon*　Sources：[Hexagon (2026-12-20)](https://hexagonmath.org/2612.04989v1) (Official)
+
+#### 2026-12-20｜Does a signed graph with q disjoint frame bases admit a bidirection when the edge packing is one edge short modulo 3?
+
+Hexagon reports: For a signed graph with q disjoint frame bases, when the edge packing is one edge short modulo 3, it is proven that a bidirection exists whose boundary lies in the image of the incidence matrix modulo 3. This result holds specifically for q=3 and under the condition that the total edge count is one less than the prescribed total.
+
+> **Limits：** This result is valid only for q=3 and when the edge count is exactly one less than the total. It does not generalize to other odd q or arbitrary edge counts.
+
+*Algorithms & software · Hexagon*　Sources：[Hexagon (2026-12-20)](https://hexagonmath.org/2612.05082v1) (Official)
 
 #### 2026-12-20｜Does the mean-exceedance inequality for eight equal exceptional Bernoulli weights have an end-to-end Lean proof?
 

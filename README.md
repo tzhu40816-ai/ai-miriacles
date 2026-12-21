@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 334 条，覆盖 1956–2026。Currently 334 entries, 1956–2026.
+当前 335 条，覆盖 1956–2026。Currently 335 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,12 +33,12 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 166 |
+| [2026](TIMELINE.md#2026) | 167 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
 | 数学 / Mathematics | 131 |
-| 算法与软件 / Algorithms & software | 52 |
+| 算法与软件 / Algorithms & software | 53 |
 | 博弈 / Games | 29 |
 | 医学 / Medicine | 23 |
 | 生物 / Biology | 23 |
@@ -54,6 +54,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 ## 最近新增 / Most recent
 
 - 2026-12-20｜是否存在在固定辅助自相关条件下仍为异常的直径？
+- 2026-12-20｜在模3条件下，当边数比总边数少一条时，是否存在一个具有q个分离框架基的符号图的双向结构？
 - 2026-12-20｜八个相等异常伯努利权重的均值超越不等式是否具有完整的端到端 Lean 证明？
 - 2026-12-19｜是否存在一个左、右诺ether环，其雅各布森根的幂的交集非零？
 - 2026-12-19｜二元域上斯特拉森直接和猜想的反例是否存在？
@@ -64,7 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-18｜是否存在一个定义在七次单位根实立方子域上的平面方程，其正规化为亏格为14的Hurwitz曲线？
 - 2026-12-18｜是否存在一个关于A4伽罗瓦群的整系数四次多项式计数的渐近下界？
 - 2026-12-18｜实变Hardy空间H¹(R²)是否可以表示为两个Sobolev映射的Jacobian之和？
-- 2026-12-18｜在二元形式中，是否存在非单生成的数域？
 
 ## 仓库结构 / Structure
 
