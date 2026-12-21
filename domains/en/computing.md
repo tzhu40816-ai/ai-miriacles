@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-53 entries · [← Back to README](../../README.md)
+54 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -415,4 +415,12 @@ Hexagon reports: For a signed graph with q disjoint frame bases, when the edge p
 > **Limits：** This result is valid only for q=3 and when the edge count is exactly one less than the total. It does not generalize to other odd q or arbitrary edge counts.
 
 *Hexagon*　Sources：[Hexagon (2026-12-20)](https://hexagonmath.org/2612.05082v1) (Official)
+
+#### 2026-12-21｜Does q,t-symmetry exist for paths under any line?
+
+Hexagon reports: The paper constructs an involution on parking functions for labeled paths under any line with positive intercepts that interchanges area and dinv while preserving the inverse descent set. This provides a bijective proof of q,t-symmetry in the shuffle theorem for paths under any line, establishing a new combinatorial framework for path symmetry.
+
+> **Limits：** The result relies on AI-generated arguments that were edited for readability, and while the author acknowledges collaboration with AI tools, no full independent human verification of the core combinatorial construction has been completed. The involution's explicit structure and correctness remain subject to further scrutiny.
+
+*GPT Astra 6.2/6.3*　Sources：[Hexagon (2026-12-21)](https://hexagonmath.org/2612.05209v1) (Official)
 

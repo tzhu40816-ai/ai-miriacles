@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-335 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+336 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2495,4 +2495,12 @@ Hexagon reports: The study presents a candidate proof for the mean-exceedance in
 > **Limits：** The proof is not yet fully validated; critical steps (such as Gate C and Gate D) remain pending human audit and confirmation, so it cannot be considered a complete, independently verified end-to-end proof.
 
 *Mathematics · Lean*　Sources：[Hexagon (2026-12-20)](https://hexagonmath.org/2612.04916v1) (Official)
+
+#### 2026-12-21｜Does q,t-symmetry exist for paths under any line?
+
+Hexagon reports: The paper constructs an involution on parking functions for labeled paths under any line with positive intercepts that interchanges area and dinv while preserving the inverse descent set. This provides a bijective proof of q,t-symmetry in the shuffle theorem for paths under any line, establishing a new combinatorial framework for path symmetry.
+
+> **Limits：** The result relies on AI-generated arguments that were edited for readability, and while the author acknowledges collaboration with AI tools, no full independent human verification of the core combinatorial construction has been completed. The involution's explicit structure and correctness remain subject to further scrutiny.
+
+*Algorithms & software · GPT Astra 6.2/6.3*　Sources：[Hexagon (2026-12-21)](https://hexagonmath.org/2612.05209v1) (Official)
 
