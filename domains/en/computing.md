@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-55 entries · [← Back to README](../../README.md)
+56 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -431,4 +431,12 @@ Hexagon reports: The study proves that under an adaptive list construction—whe
 > **Limits：** The result relies on comparing subtrees with fixed-alphabet continuations; when a fourth letter enters, long repetitions may escape short checks, and the loss is charged to two earlier edges of the repetition. The finite part is computer-assisted, verified by two independent checkers and formalized in Lean 4, though an independent rebuild has not yet been reported, introducing potential verification gaps.
 
 *OpenAI Codex GPT-6.3 Astra; Anthropic Claude Fable 5.2; Lean 4.33.1*　Sources：[Hexagon (2026-12-21)](https://hexagonmath.org/2612.05606v1) (Official)
+
+#### 2026-12-22｜Does Vizing's domination inequality hold for all binary symplectic graphs and Paley graphs?
+
+Hexagon reports: The paper proves Vizing's domination inequality holds for all binary symplectic graphs and Paley graphs, meaning that for every finite partner, the domination number satisfies the inequality. This is achieved via a uniform paired palette construction that projects vertices onto two dominating sets simultaneously, with a fixed prescribed vertex, arbitrary row prices, and partial targets. The result holds when the domination number is at least 31 and at any fixed positive density above a suitable threshold.
+
+> **Limits：** The result applies only to specific graph classes (symplectic and Paley graphs) and under specific conditions (domination number ≥31, above a suitable density threshold). It does not generalize to all graphs or all parameter ranges. The paper explicitly states that the text was primarily AI-generated and has not undergone peer review, and thus the correctness of the core argument remains unverified independently.
+
+*Hexagon*　Sources：[Hexagon (2026-12-22)](https://hexagonmath.org/2612.05891v1) (Official)
 

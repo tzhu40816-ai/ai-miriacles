@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-339 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+341 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2520,6 +2520,14 @@ OpenAI reports: GPT-Ada designed a high-performance 64-bit RISC-V CPU core from 
 
 *Chemistry · GPT-Ada*　Sources：[OpenAI (2026-12-21)](https://openai.com/index/voyager) (Official)
 
+#### 2026-12-21｜What is the asymptotic crossover time in tunneling lifetimes for a flat half-line well with rising barrier?
+
+arXiv reports: As the barrier height increases at fixed shape and width, the crossover time in tunneling lifetimes asymptotically approaches ten times the barrier action. This result is formally verified via AI-assisted proof in Lean 4, showing a universal linear relationship between crossover time and barrier action with a constant factor of 10.
+
+> **Limits：** This result applies only to ground-state tunneling in a flat half-line well with a rising barrier of fixed shape and width. It does not extend to non-flat potentials or dynamic boundary conditions. The result relies on formal verification in Lean 4, and its mathematical rigor depends on independent validation.
+
+*Mathematics · Lean 4*　Sources：[arXiv (2026-12-21)](https://arxiv.org/abs/2612.35487v1) (Paper)
+
 #### 2026-12-21｜Do adaptive lists contain at least as many square-free words as the minimal constant list?
 
 Hexagon reports: The study proves that under an adaptive list construction—where each vertex of depth less than n in a rooted tree is given three distinct outgoing edges labeled with letters, and the list may depend on the entire word already read—there are at least T_n square-free root paths of length n. This shows that the constant list minimizes the number of surviving square-free words for every n, settling Rosenfeld's 2021 and 2026 open questions on adaptive and fixed-list counting.
@@ -2527,4 +2535,12 @@ Hexagon reports: The study proves that under an adaptive list construction—whe
 > **Limits：** The result relies on comparing subtrees with fixed-alphabet continuations; when a fourth letter enters, long repetitions may escape short checks, and the loss is charged to two earlier edges of the repetition. The finite part is computer-assisted, verified by two independent checkers and formalized in Lean 4, though an independent rebuild has not yet been reported, introducing potential verification gaps.
 
 *Algorithms & software · OpenAI Codex GPT-6.3 Astra; Anthropic Claude Fable 5.2; Lean 4.33.1*　Sources：[Hexagon (2026-12-21)](https://hexagonmath.org/2612.05606v1) (Official)
+
+#### 2026-12-22｜Does Vizing's domination inequality hold for all binary symplectic graphs and Paley graphs?
+
+Hexagon reports: The paper proves Vizing's domination inequality holds for all binary symplectic graphs and Paley graphs, meaning that for every finite partner, the domination number satisfies the inequality. This is achieved via a uniform paired palette construction that projects vertices onto two dominating sets simultaneously, with a fixed prescribed vertex, arbitrary row prices, and partial targets. The result holds when the domination number is at least 31 and at any fixed positive density above a suitable threshold.
+
+> **Limits：** The result applies only to specific graph classes (symplectic and Paley graphs) and under specific conditions (domination number ≥31, above a suitable density threshold). It does not generalize to all graphs or all parameter ranges. The paper explicitly states that the text was primarily AI-generated and has not undergone peer review, and thus the correctness of the core argument remains unverified independently.
+
+*Algorithms & software · Hexagon*　Sources：[Hexagon (2026-12-22)](https://hexagonmath.org/2612.05891v1) (Official)
 

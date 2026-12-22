@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-132 entries · [← Back to README](../../README.md)
+133 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1023,4 +1023,12 @@ Hexagon reports: The study presents a candidate proof for the mean-exceedance in
 > **Limits：** The proof is not yet fully validated; critical steps (such as Gate C and Gate D) remain pending human audit and confirmation, so it cannot be considered a complete, independently verified end-to-end proof.
 
 *Lean*　Sources：[Hexagon (2026-12-20)](https://hexagonmath.org/2612.04916v1) (Official)
+
+#### 2026-12-21｜What is the asymptotic crossover time in tunneling lifetimes for a flat half-line well with rising barrier?
+
+arXiv reports: As the barrier height increases at fixed shape and width, the crossover time in tunneling lifetimes asymptotically approaches ten times the barrier action. This result is formally verified via AI-assisted proof in Lean 4, showing a universal linear relationship between crossover time and barrier action with a constant factor of 10.
+
+> **Limits：** This result applies only to ground-state tunneling in a flat half-line well with a rising barrier of fixed shape and width. It does not extend to non-flat potentials or dynamic boundary conditions. The result relies on formal verification in Lean 4, and its mathematical rigor depends on independent validation.
+
+*Lean 4*　Sources：[arXiv (2026-12-21)](https://arxiv.org/abs/2612.35487v1) (Paper)
 
