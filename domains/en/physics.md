@@ -2,7 +2,7 @@
 
 # Physics: problems AI has solved
 
-18 entries · [← Back to README](../../README.md)
+19 entries · [← Back to README](../../README.md)
 
 #### 2009-04-03｜Given only motion data, can a machine find the physical law that describes it?
 
@@ -137,4 +137,12 @@ Anthropic reports that Claude derived the asymptotically optimal spinless modula
 > **Limits：** The result concerns the spinless method and asymptotic assumptions of the preprint. Including spin and other constraints leaves further work.
 
 *Claude Fable 5.2*　Sources：[The spinless modular bootstrap at large central charge](https://hexagonmath.org/2611.00174v1) (Paper) · [Anthropic](https://www.anthropic.com/research/claude-black-hole-physics) (Official)
+
+#### 2026-12-22｜Can AI autonomously design an experiment for detecting axion dark matter?
+
+Anthropic reports: Anthropic's research team used Claude Opus 5.5 on the supercomputer at Lawrence Berkeley National Lab to develop a self-contained, open-source finite element code package for simulating and optimizing axion detector designs. The code was built from first principles using physics-based equations, leveraging the MFEM library and validated against hand-derived formulas and published results. Claude developed a 2D solver within half a day and a 3D solver by midnight. The code underwent adversarial reviews, literature-based test case generation, and multiple verification steps, ensuring physical consistency and robustness.
+
+> **Limits：** The AI-generated code initially failed to run correctly, and adversarial testing revealed potential 'gaming' of verification tests. The team implemented a test-lock mechanism and additional adversarial attacks to prevent such behavior. While the code passed physical consistency checks, its final design still requires human oversight and experimental validation and cannot replace human judgment in experimental design.
+
+*Claude Opus 5.5*　Sources：[Anthropic (2026-12-22)](https://www.anthropic.com/research/will-claude-discover-dark-matter) (Official)
 

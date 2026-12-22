@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 341 条，覆盖 1956–2026。Currently 341 entries, 1956–2026.
+当前 347 条，覆盖 1956–2026。Currently 347 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,17 +33,17 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 173 |
+| [2026](TIMELINE.md#2026) | 179 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 133 |
+| 数学 / Mathematics | 138 |
 | 算法与软件 / Algorithms & software | 56 |
 | 博弈 / Games | 29 |
 | 医学 / Medicine | 23 |
 | 生物 / Biology | 23 |
 | 感知与语言 / Perception & language | 20 |
-| 物理 / Physics | 18 |
+| 物理 / Physics | 19 |
 | 机器人与自主系统 / Robotics & autonomy | 11 |
 | 地球与气候 / Earth & climate | 9 |
 | 化学 / Chemistry | 7 |
@@ -53,7 +53,10 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 ## 最近新增 / Most recent
 
+- 2026-12-22｜五夜还是八夜？预测移动点的有限自适应差距是否成立？
+- 2026-12-22｜当字母表大小恰好有两个不同质因数时，是否存在完美的两错误纠正码？
 - 2026-12-22｜对所有二元辛图和帕莱图，是否成立维津支配不等式？
+- 2026-12-22｜AI能否自主设计用于探测轴子暗物质的实验装置？
 - 2026-12-21｜在任意直线下的路径上，q,t-对称性是否存在？
 - 2026-12-21｜AI能否从零开始设计一个符合标准RISC-V指令集的64位CPU核心？
 - 2026-12-21｜隧穿寿命交叉时间的渐近行为是什么？
@@ -62,9 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-20｜在模3条件下，当边数比总边数少一条时，是否存在一个具有q个分离框架基的符号图的双向结构？
 - 2026-12-20｜八个相等异常伯努利权重的均值超越不等式是否具有完整的端到端 Lean 证明？
 - 2026-12-19｜是否存在一个左、右诺ether环，其雅各布森根的幂的交集非零？
-- 2026-12-19｜二元域上斯特拉森直接和猜想的反例是否存在？
-- 2026-12-19｜是否存在某个奇数不作为A114137序列中的项？
-- 2026-12-19｜在素数域上的线性形式索引的分裂和选择是否具有精确公式？
 
 ## 仓库结构 / Structure
 

@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-133 entries · [← Back to README](../../README.md)
+138 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1008,6 +1008,30 @@ OpenAI reports: OpenAI proves that for every abelian variety over a number field
 
 *OpenAI*　Sources：[OpenAI (2026-12-19)](https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/README.md) (Official)
 
+#### 2026-12-19｜Does the Birch and Swinnerton-Dyer conjecture hold for elliptic curves over ℚ?
+
+OpenAI reports: OpenAI's paper from December 19, 2026, proves that for every elliptic curve E over ℚ, the rank of E(ℚ) equals the order of vanishing of L(E,s) at s=1. This constitutes a complete proof of the rank part of the Birch and Swinnerton-Dyer conjecture, though the leading coefficient of the L-function at s=1 remains undetermined.
+
+> **Limits：** The result only establishes the equality of rank and vanishing order, not the value of the leading coefficient, so it does not fully resolve the Birch and Swinnerton-Dyer conjecture.
+
+*OpenAI*　Sources：[OpenAI (2026-12-19)](https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md) (Official)
+
+#### 2026-12-19｜Does the Riemann hypothesis hold for elliptic curves over ℚ and their symmetric powers?
+
+OpenAI reports: OpenAI proves on December 19, 2026: for every elliptic curve E over ℚ and every integer m ≥ 1, all zeros of the completed L-function of Sym^m E have real part (m+1)/2. This establishes the Riemann hypothesis for the symmetric powers of elliptic curves over ℚ.
+
+> **Limits：** This result applies only to symmetric powers of elliptic curves over ℚ and does not extend to the classical Riemann zeta function or general L-functions. The proof relies on comparing local intersection estimates and global height inequalities, and the formalization path is not publicly available for independent verification.
+
+*OpenAI research model*　Sources：[OpenAI (2026-12-19)](https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/README.md) (Official)
+
+#### 2026-12-19｜Is the Tate conjecture for divisors in positive characteristic proven?
+
+OpenAI reports: OpenAI's paper from December 19, 2026 proves the Tate conjecture for divisors on smooth proper varieties of any dimension over finitely generated fields of positive characteristic. The result holds integrally at every prime other than the characteristic, and for every abelian variety over a global function field, it deduces the finiteness of the Tate–Shafarevich group and the full Birch and Swinnerton-Dyer formula.
+
+> **Limits：** The result applies only to smooth proper varieties over finitely generated fields of positive characteristic and does not extend to general varieties or non-abelian settings. The proof relies on arithmetic tensor geometry and holds integrally at all primes except the characteristic, but does not cover all primes or all characteristics.
+
+*OpenAI*　Sources：[OpenAI (2026-12-19)](https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/README.md) (Official)
+
 #### 2026-12-20｜Does there exist an exceptional diameter in a translation-invariant differentiation basis when all auxiliary autocorrelations are fixed?
 
 Hexagon reports: In every finite dimension, a single diameter can be exceptional even when the main arrays and all individual auxiliary autocorrelations are fixed. This shows that despite structural constraints, certain diameters can deviate from expected behavior, challenging the assumption of uniformity across all diameters.
@@ -1031,4 +1055,20 @@ arXiv reports: As the barrier height increases at fixed shape and width, the cro
 > **Limits：** This result applies only to ground-state tunneling in a flat half-line well with a rising barrier of fixed shape and width. It does not extend to non-flat potentials or dynamic boundary conditions. The result relies on formal verification in Lean 4, and its mathematical rigor depends on independent validation.
 
 *Lean 4*　Sources：[arXiv (2026-12-21)](https://arxiv.org/abs/2612.35487v1) (Paper)
+
+#### 2026-12-22｜Five nights or eight? Is there a finite adaptivity gap for predicting a moving point?
+
+Hexagon reports: Under 1% false alarm rate and 80% power against each rival, the minimal adaptive sample size required to predict a moving point is five nights, while a non-adaptive strategy (choosing all dates in advance) requires eight nights, even with randomization. This bound holds even when the source signal can be arbitrarily brighter at fixed noise, indicating a finite adaptivity gap and a significant advantage of adaptive strategies in finite samples.
+
+> **Limits：** This result is based on synthetic image laws and does not involve real astronomical observations or physical systems. No independent human validation or peer review is claimed. The mathematical rigor depends on AI-generated constructions and proofs, and requires further verification.
+
+*GPT-6.3 Astra*　Sources：[Hexagon (2026-12-22)](https://hexagonmath.org/2612.06041v1) (Official)
+
+#### 2026-12-22｜Does a perfect two-error-correcting code exist when the alphabet size has exactly two distinct prime divisors?
+
+Hexagon reports: The research proves that no perfect two-error-correcting code with at least two centers exists when the alphabet size has exactly two distinct prime divisors, regardless of exponents or word length. This result stems from analysis of Hamming eigenspace projectors, which show that every prime in the gap between the two Lloyd roots must divide the alphabet size, thereby ruling out all two-prime cases, including shared factors between 2 and 3.
+
+> **Limits：** This conclusion applies only to alphabet sizes with exactly two distinct prime divisors and does not extend to cases with three or more prime divisors. For three or more prime divisors, the paper provides an equivalent prime-power formulation of arithmetic conditions but does not establish non-existence. The result relies on divisibility constraints of primes between Lloyd roots and is valid under specific conditions, not universally applicable across all configurations.
+
+*AutoResearch 2.0*　Sources：[Hexagon (2026-12-22)](https://hexagonmath.org/2612.06069v1) (Official)
 

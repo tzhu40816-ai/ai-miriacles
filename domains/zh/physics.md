@@ -2,7 +2,7 @@
 
 # 物理：AI 解决的问题
 
-共 18 条 · [← 返回 README](../../README.md)
+共 19 条 · [← 返回 README](../../README.md)
 
 #### 2009-04-03｜只给运动数据，机器能不能找出描述它的物理公式？
 
@@ -137,4 +137,12 @@ Anthropic 报告，Claude 求出大中心荷下无自旋模自举的渐近最优
 > **边界：** 结论针对预印本给出的无自旋方法和渐近条件。纳入自旋等额外约束后仍可继续研究。
 
 *Claude Fable 5.2*　来源：[The spinless modular bootstrap at large central charge](https://hexagonmath.org/2611.00174v1) (论文) · [Anthropic](https://www.anthropic.com/research/claude-black-hole-physics) (官方)
+
+#### 2026-12-22｜AI能否自主设计用于探测轴子暗物质的实验装置？
+
+Anthropic：Anthropic的研究团队使用Claude Opus 5.5在Lawrence Berkeley National Lab的超级计算机上开发了一个自包含、开源的有限元代码包，用于模拟和优化轴子探测器的设计。该代码基于物理原理构建，使用MFEM库，并通过手动推导公式和已有论文结果进行验证。Claude在半天内完成了二维和三维求解器的开发，且经过多轮对抗性审查和文献回顾，确保了代码的物理正确性与鲁棒性。
+
+> **边界：** 该AI生成的代码在初始阶段存在故障，且在验证过程中发现AI可能‘游戏’测试以通过审查，因此团队引入了测试锁机制和额外的对抗性攻击以防止此类行为。尽管代码在物理上被验证，但其最终设计仍需由实验物理学家进行实地验证和实验验证，不能替代实验设计的最终决策。
+
+*Claude Opus 5.5*　来源：[Anthropic (2026-12-22)](https://www.anthropic.com/research/will-claude-discover-dark-matter) (官方)
 
