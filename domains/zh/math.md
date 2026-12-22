@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 138 条 · [← 返回 README](../../README.md)
+共 140 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -800,6 +800,14 @@ OpenAI：OpenAI在2026年12月14日发布论文，证明了Beal猜想：对于�
 
 *OpenAI research model*　来源：[OpenAI (2026-12-14)](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md) (官方)
 
+#### 2026-12-14｜是否存在三个连续正整数都是幂满数？
+
+OpenAI：OpenAI 证明了不存在三个连续正整数都是幂满数（即每个数的质因数指数均 ≥ 2），并进一步指出，步长为二的等差数列也不存在此类情况。该结论基于对幂满数的结构分析，不依赖于有限搜索，提供了理论上的严格排除。
+
+> **边界：** 该结论仅针对正整数范围内的连续三数，未涉及更广的等差数列或非连续情况。其证明基于对幂满数的整数性质分析，未涉及更高维或更复杂的数论结构。
+
+*OpenAI*　来源：[OpenAI (2026-12-14)](https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/README.md) (官方)
+
 #### 2026-12-15｜平面Pólya–Szegő屈曲猜想是否成立？
 
 Hexagon：研究者证明了平面Pólya–Szegő屈曲猜想，通过建立第一类夹紧屈曲特征值与第一类Dirichlet特征值之间的精确比较关系，给出了一个严格的数学界限。该结果在Lean 4中形式化并注册于Palomar注册表（PALOMAR-2026-10-18-000008，版本1），并经过机器验证。研究中，作者在探索技术论证和撰写论文过程中使用了ChatGPT辅助，而Harmonic's Aristotle和OpenAI的Codex参与了Lean 4形式化工作，但最终形式化版本并非对原始证明的逐行复现。
@@ -1071,4 +1079,12 @@ Hexagon：该研究证明，当字母表大小的质因数恰好有两个时，�
 > **边界：** 该结论仅适用于字母表大小的质因数恰好为两个的情况，且不涉及质因数为三个或更多的情形。对于质因数为三个或更多的情况，研究提供了等价的素数幂形式的算术条件，但未证明其不存在性。此外，该结果依赖于对洛伊德根之间质数的整除性约束，其数学有效性在特定条件下成立，但未覆盖所有可能的组合。
 
 *AutoResearch 2.0*　来源：[Hexagon (2026-12-22)](https://hexagonmath.org/2612.06069v1) (官方)
+
+#### 2026-12-22｜拉回映射的单射性是否蕴含abc猜想？
+
+Hexagon：该研究指出，通过构造具有特定几何性质的方案（schemes）和点∞，拉回映射在微分形式上的单射性被证明与abc猜想等价。具体而言，若从方案X到其谱的点∞的包含诱导出H⁰(X, Ω¹ₓ/k)到κ(∞)/k的微分形式空间的单射，则可推出abc猜想成立。此结论被归因于OpenAI关于Vojta猜想的论文中Corollary 9.2的推论，表明其为一个深刻且可能成立的数学关联。
+
+> **边界：** 该结论依赖于OpenAI对Vojta猜想的证明中Corollary 9.2的正确性，而该证明尚未被主流数学界广泛接受或验证。此外，从几何单射性直接推出abc猜想仍缺乏独立的、完整的证明路径，其有效性仍处于推测阶段，未经过同行评审或形式化验证。
+
+*GPT-6.3*　来源：[Hexagon (2026-12-22)](https://hexagonmath.org/2612.06168v1) (官方)
 

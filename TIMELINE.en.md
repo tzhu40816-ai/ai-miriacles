@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-347 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+349 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2224,6 +2224,14 @@ Hexagon reports: For a rank-n matroid with n bases, if their union contains at m
 
 *Algorithms & software · GPT-series, Gemini 4 Neon*　Sources：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01761v1) (Official)
 
+#### 2026-12-14｜Do three consecutive positive integers all being powerful numbers exist?
+
+OpenAI reports: OpenAI proves that no three consecutive positive integers are all powerful numbers (i.e., each has all exponents in prime factorization at least 2), and further shows that arithmetic progressions with step size two also lack such configurations. This result is derived from structural analysis of powerful numbers and does not rely on finite searches, providing a theoretical exclusion without computational enumeration.
+
+> **Limits：** This result applies only to three consecutive positive integers and does not extend to broader arithmetic progressions or non-consecutive cases. The proof is based on the structural properties of powerful numbers and does not involve higher-dimensional or more complex number-theoretic structures.
+
+*Mathematics · OpenAI*　Sources：[OpenAI (2026-12-14)](https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/README.md) (Official)
+
 #### 2026-12-15｜Is there a quantifiable relationship between AI usage and income levels?
 
 Anthropic reports: The study finds that since late 2024, there has been a stable relationship between AI usage (measured by the Anthropic AI Usage Index, AUI) and income levels: for every 1% increase in income, a country's share of Claude usage increases by approximately 0.7%. This relationship has persisted across countries, and income's explanatory power for cross-country differences in AI usage is growing.
@@ -2575,6 +2583,14 @@ Hexagon reports: The research proves that no perfect two-error-correcting code w
 > **Limits：** This conclusion applies only to alphabet sizes with exactly two distinct prime divisors and does not extend to cases with three or more prime divisors. For three or more prime divisors, the paper provides an equivalent prime-power formulation of arithmetic conditions but does not establish non-existence. The result relies on divisibility constraints of primes between Lloyd roots and is valid under specific conditions, not universally applicable across all configurations.
 
 *Mathematics · AutoResearch 2.0*　Sources：[Hexagon (2026-12-22)](https://hexagonmath.org/2612.06069v1) (Official)
+
+#### 2026-12-22｜Does the injectivity of the pullback on differentials imply the abc conjecture?
+
+Hexagon reports: This work constructs schemes X/k with curvelike properties and a point ∞ in each, such that the pullback along the inclusion Specκ(∞)→X induces an injection H⁰(X, Ω¹ₓ/k) → Ω¹ₖ(∞)/k. It is then claimed that this injectivity implies the abc conjecture, based on a consequence of Corollary 9.2 in OpenAI's paper on Vojta's conjecture. This establishes a deep connection between geometric properties of schemes and number-theoretic conjectures.
+
+> **Limits：** The conclusion relies on the correctness of Corollary 9.2 in OpenAI's paper on Vojta's conjecture, which has not been widely accepted or independently verified by the mathematical community. Furthermore, the direct implication from geometric injectivity to the abc conjecture lacks a complete, independent proof path and remains speculative without peer review or formal verification.
+
+*Mathematics · GPT-6.3*　Sources：[Hexagon (2026-12-22)](https://hexagonmath.org/2612.06168v1) (Official)
 
 #### 2026-12-22｜Does Vizing's domination inequality hold for all binary symplectic graphs and Paley graphs?
 
