@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-338 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+339 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2359,6 +2359,14 @@ Hexagon reports: The study establishes an asymptotic lower bound $H \log^5 H \ll
 > **Limits：** The result depends on the validity of the truncated Vojta conjecture, and the upper bound relies on an AI-generated proof whose mathematical rigor has not been independently verified. While the content is logically coherent, the correctness of the core argument remains unconfirmed without formal peer review.
 
 *Mathematics · ChatGPT 6.3 Astra and ChatGPT 6.2 Astra*　Sources：[Hexagon (2026-12-18)](https://hexagonmath.org/2612.03965v1) (Official)
+
+#### 2026-12-18｜Is the boundary spectrum additively cyclic?
+
+arXiv reports: For a positive semigroup on a complex Banach lattice with generator A, if the spectrum of A is non-empty, the boundary spectrum is additively cyclic. This settles a conjecture by Greiner, who previously established cyclicity under a resolvent growth condition. The result holds for every resolvent-positive relation with non-empty spectrum. The proof adapts Dobrick's argument for a single positive bounded operator by forming averages of translates of the resolvent and applying a spectral maximum principle.
+
+> **Limits：** The result holds only under specific conditions on complex Banach lattices and positive semigroups, assuming non-empty spectrum. The proof was discovered by GPT-6 Astra and is presented with human interpretation; however, it has not undergone peer review, and the logical soundness remains subject to scrutiny.
+
+*Mathematics · GPT-6 Astra*　Sources：[arXiv (2026-12-18)](https://arxiv.org/abs/2612.31100v1) (Paper)
 
 #### 2026-12-18｜Does the real-variable Hardy space $\mathcal{H}^1(\mathbb{R}^2)$ consist of sums of two Jacobians of Sobolev mappings?
 
