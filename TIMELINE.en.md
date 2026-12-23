@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-353 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+355 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2248,6 +2248,14 @@ Anthropic reports: The study finds that since late 2024, there has been a stable
 
 *Earth & climate · Anthropic*　Sources：[Anthropic (2026-12-15)](https://www.anthropic.com/research/economic-index-data-release-december-2026) (Official)
 
+#### 2026-12-15｜Does AI significantly increase labor productivity?
+
+Anthropic reports: Since 2025, labor productivity growth in US industries highly exposed to AI—such as IT and finance—has accelerated by 6 percentage points compared to less exposed industries. While AI may not be the sole driver, data shows that AI-exposed industries have seen productivity growth exceeding 20% since late 2022, compared to only 3% in less exposed sectors, particularly in data processing, insurance, and publishing.
+
+> **Limits：** This result is based on industry-level AI exposure estimated via Claude usage frequency and may not fully isolate AI as the cause, as other economic forces (e.g., capital investment, market demand) could also contribute.
+
+*Earth & climate · Anthropic*　Sources：[Anthropic (2026-12-15)](https://www.anthropic.com/research/economic-index-december-2026-report) (Official)
+
 #### 2026-12-15｜Is the Planar Pólya–Szegő Buckling Conjecture True?
 
 Hexagon reports: The planar Pólya–Szegő buckling conjecture is proven by establishing a sharp comparison between the first clamped buckling eigenvalue and the first Dirichlet eigenvalue. This result is formally verified in Lean 4 and registered in the Palomar Registry (PALOMAR-2026-10-18-000008, version 1). The authors used ChatGPT to assist in exploring technical arguments and preparing the manuscript. Harmonic's Aristotle and OpenAI's Codex contributed to the Lean 4 formalization, though the final formalization is not a line-by-line translation of the informal proof.
@@ -2335,6 +2343,14 @@ arXiv reports: NePO achieves zero-shot generalization across unseen real meshes 
 > **Limits：** The generalization is based on training on small synthetic grids; robustness on highly complex or noisy real-world geometries remains unverified, and no quantitative performance bounds under extreme conditions are provided.
 
 *Algorithms & software · NePO*　Sources：[arXiv (2026-12-17)](https://arxiv.org/abs/2612.29053v1) (Paper)
+
+#### 2026-12-17｜Can AI inference results be cryptographically proven to be consistent with a pre-committed model?
+
+Anthropic reports: Anthropic's FlashProve prototype enables cryptographic proofs that AI inference outputs are consistent with a pre-committed model, without revealing model weights. The system commits to model and safeguard specifications, generates verifiable proofs of inference and safeguard outcomes, and ensures soundness, zero-knowledge, and succinctness. It supports hiding and verifying responses for different models like Llama 4 Maverick and NVIDIA's Nemotron 3 Super, maintaining core cryptographic properties.
+
+> **Limits：** The proof guarantees overall consistency, not token-by-token matching. It does not alone prove the specific model used, and correctness depends on behavioral consistency during inference, not perfect score alignment.
+
+*Algorithms & software · FlashProve*　Sources：[Anthropic (2026-12-17)](https://www.anthropic.com/research/progress-on-flashprove) (Official)
 
 #### 2026-12-17｜Do exact coefficient ideals of finite divided-power coefficient rings determine scalar annihilators and lengths over an unramified discrete valuation ring?
 

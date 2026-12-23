@@ -2,7 +2,7 @@
 
 # 地球与气候：AI 解决的问题
 
-共 9 条 · [← 返回 README](../../README.md)
+共 10 条 · [← 返回 README](../../README.md)
 
 #### 1982-09-03｜专家系统能不能预测出地下隐藏的矿藏？
 
@@ -63,4 +63,12 @@ Anthropic：研究发现，从2024年底以来，AI使用率（以Anthropic AI U
 > **边界：** 该关系基于对Claude使用比例的观察，未涵盖所有AI工具或任务类型，且未排除特定职业或行业的影响。此外，该发现反映的是使用趋势，而非AI能力或经济结构的根本性改变。
 
 *Anthropic*　来源：[Anthropic (2026-12-15)](https://www.anthropic.com/research/economic-index-data-release-december-2026) (官方)
+
+#### 2026-12-15｜AI是否导致劳动生产率显著提升？
+
+Anthropic：在2025年以来，美国使用AI程度较高的行业（如IT和金融）的劳动生产率增长比其他行业快6个百分点。尽管AI可能并非唯一原因，但数据显示AI暴露行业劳动生产率增速明显加快，尤其是在数据处理、保险和出版等行业中。这一趋势在2022年底以来持续，AI暴露行业劳动生产率增长超过20%，而低暴露行业仅增长3%。
+
+> **边界：** 该结果基于对Claude使用频率的行业暴露度估算，且未排除其他经济因素（如技术投资、市场需求变化）的干扰，因此AI的因果作用仍需进一步验证。
+
+*Anthropic*　来源：[Anthropic (2026-12-15)](https://www.anthropic.com/research/economic-index-december-2026-report) (官方)
 

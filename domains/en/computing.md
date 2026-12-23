@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-58 entries · [← Back to README](../../README.md)
+59 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -391,6 +391,14 @@ arXiv reports: NePO achieves zero-shot generalization across unseen real meshes 
 > **Limits：** The generalization is based on training on small synthetic grids; robustness on highly complex or noisy real-world geometries remains unverified, and no quantitative performance bounds under extreme conditions are provided.
 
 *NePO*　Sources：[arXiv (2026-12-17)](https://arxiv.org/abs/2612.29053v1) (Paper)
+
+#### 2026-12-17｜Can AI inference results be cryptographically proven to be consistent with a pre-committed model?
+
+Anthropic reports: Anthropic's FlashProve prototype enables cryptographic proofs that AI inference outputs are consistent with a pre-committed model, without revealing model weights. The system commits to model and safeguard specifications, generates verifiable proofs of inference and safeguard outcomes, and ensures soundness, zero-knowledge, and succinctness. It supports hiding and verifying responses for different models like Llama 4 Maverick and NVIDIA's Nemotron 3 Super, maintaining core cryptographic properties.
+
+> **Limits：** The proof guarantees overall consistency, not token-by-token matching. It does not alone prove the specific model used, and correctness depends on behavioral consistency during inference, not perfect score alignment.
+
+*FlashProve*　Sources：[Anthropic (2026-12-17)](https://www.anthropic.com/research/progress-on-flashprove) (Official)
 
 #### 2026-12-18｜Does GPT-5.6 review code faster and with fewer tokens than GPT-5.5?
 

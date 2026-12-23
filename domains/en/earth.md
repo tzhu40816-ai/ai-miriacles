@@ -2,7 +2,7 @@
 
 # Earth & climate: problems AI has solved
 
-9 entries · [← Back to README](../../README.md)
+10 entries · [← Back to README](../../README.md)
 
 #### 1982-09-03｜Can an expert system predict a hidden ore deposit?
 
@@ -63,4 +63,12 @@ Anthropic reports: The study finds that since late 2024, there has been a stable
 > **Limits：** This relationship is based on observed usage patterns of Claude and does not include all AI tools or task types. It also does not account for specific occupational or industry effects. Furthermore, this finding reflects usage trends rather than fundamental changes in AI capabilities or economic structures.
 
 *Anthropic*　Sources：[Anthropic (2026-12-15)](https://www.anthropic.com/research/economic-index-data-release-december-2026) (Official)
+
+#### 2026-12-15｜Does AI significantly increase labor productivity?
+
+Anthropic reports: Since 2025, labor productivity growth in US industries highly exposed to AI—such as IT and finance—has accelerated by 6 percentage points compared to less exposed industries. While AI may not be the sole driver, data shows that AI-exposed industries have seen productivity growth exceeding 20% since late 2022, compared to only 3% in less exposed sectors, particularly in data processing, insurance, and publishing.
+
+> **Limits：** This result is based on industry-level AI exposure estimated via Claude usage frequency and may not fully isolate AI as the cause, as other economic forces (e.g., capital investment, market demand) could also contribute.
+
+*Anthropic*　Sources：[Anthropic (2026-12-15)](https://www.anthropic.com/research/economic-index-december-2026-report) (Official)
 
