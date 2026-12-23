@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-351 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+353 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2616,6 +2616,14 @@ Anthropic reports: Anthropic's research team used Claude Opus 5.5 on the superco
 
 *Physics · Claude Opus 5.5*　Sources：[Anthropic (2026-12-22)](https://www.anthropic.com/research/will-claude-discover-dark-matter) (Official)
 
+#### 2026-12-23｜Does a counterexample to Conjecture 6 of De Winter, Lazebnik and Verstraëte exist for 28-cycles?
+
+Hexagon reports: The study provides a concrete counterexample to Conjecture 6 of De Winter, Lazebnik and Verstraëte for 28-cycles in projective planes of arbitrarily large order. It shows that the cycle count is not polynomial in the order, but requires adding a positive multiple of the number of labeled Fano subplanes, disproving the conjecture's universal characterization at length 28.
+
+> **Limits：** This counterexample is specific to 28-cycles in projective planes and does not generalize to other cycle lengths or graph classes. The mathematical reasoning relies on entropy-based analysis and symmetry, and the result has been formally verified in Lean, though it has not undergone peer review.
+
+*Algorithms & software · OpenAI ChatGPT, Anthropic Claude*　Sources：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06451v1) (Official)
+
 #### 2026-12-23｜Are most monic hyperelliptic curves absolutely pointless?
 
 Hexagon reports: We prove that as $g \to \infty$, a proportion tending to $1$ of hyperelliptic curves $y^2 = f(x)$ of genus $g$ over $\mathbb{Q}$ with $f$ monic, ordered by height, have no algebraic points of degree at most $g - O(\log g)$ other than the points at infinity and those lying over points of $\mathbb{P}^1$ of half their degree.
@@ -2623,4 +2631,12 @@ Hexagon reports: We prove that as $g \to \infty$, a proportion tending to $1$ of
 > **Limits：** The result relies on asymptotic analysis of algebraic point distribution and applies only to curves ordered by height; it does not cover all characteristics or low genus cases. The proof is a human-AI collaboration with AxiomProver, and the exact scope of AI contribution remains unspecified.
 
 *Mathematics · AxiomProver*　Sources：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06332v1) (Official)
+
+#### 2026-12-23｜What are the sharp leading constants for randomized matching reconstruction under known sides (c=1) and unrestricted (c=2) edge queries?
+
+Hexagon reports: The work proves sharp leading constants of $\frac{1}{4}n^2$ for known-sides ($c=1$) and $\frac{1}{2}n^2$ for unrestricted ($c=2$) queries. These results are formally verified in pure-kernel Lean 4 with zero 'sorry' or native decidability, and all nine main results are confirmed as correct.
+
+> **Limits：** This result applies only to adaptive edge queries for hidden perfect matching reconstruction under specific query constraints. It has not been tested in real-world or dynamic environments, and its applicability depends on the assumptions of the query model.
+
+*Algorithms & software · Hexagon*　Sources：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06473v1) (Official)
 

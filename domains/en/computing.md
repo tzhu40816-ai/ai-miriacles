@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-56 entries · [← Back to README](../../README.md)
+58 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -439,4 +439,20 @@ Hexagon reports: The paper proves Vizing's domination inequality holds for all b
 > **Limits：** The result applies only to specific graph classes (symplectic and Paley graphs) and under specific conditions (domination number ≥31, above a suitable density threshold). It does not generalize to all graphs or all parameter ranges. The paper explicitly states that the text was primarily AI-generated and has not undergone peer review, and thus the correctness of the core argument remains unverified independently.
 
 *Hexagon*　Sources：[Hexagon (2026-12-22)](https://hexagonmath.org/2612.05891v1) (Official)
+
+#### 2026-12-23｜Does a counterexample to Conjecture 6 of De Winter, Lazebnik and Verstraëte exist for 28-cycles?
+
+Hexagon reports: The study provides a concrete counterexample to Conjecture 6 of De Winter, Lazebnik and Verstraëte for 28-cycles in projective planes of arbitrarily large order. It shows that the cycle count is not polynomial in the order, but requires adding a positive multiple of the number of labeled Fano subplanes, disproving the conjecture's universal characterization at length 28.
+
+> **Limits：** This counterexample is specific to 28-cycles in projective planes and does not generalize to other cycle lengths or graph classes. The mathematical reasoning relies on entropy-based analysis and symmetry, and the result has been formally verified in Lean, though it has not undergone peer review.
+
+*OpenAI ChatGPT, Anthropic Claude*　Sources：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06451v1) (Official)
+
+#### 2026-12-23｜What are the sharp leading constants for randomized matching reconstruction under known sides (c=1) and unrestricted (c=2) edge queries?
+
+Hexagon reports: The work proves sharp leading constants of $\frac{1}{4}n^2$ for known-sides ($c=1$) and $\frac{1}{2}n^2$ for unrestricted ($c=2$) queries. These results are formally verified in pure-kernel Lean 4 with zero 'sorry' or native decidability, and all nine main results are confirmed as correct.
+
+> **Limits：** This result applies only to adaptive edge queries for hidden perfect matching reconstruction under specific query constraints. It has not been tested in real-world or dynamic environments, and its applicability depends on the assumptions of the query model.
+
+*Hexagon*　Sources：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06473v1) (Official)
 
