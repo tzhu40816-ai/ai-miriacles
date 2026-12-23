@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-355 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+357 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2632,6 +2632,14 @@ Anthropic reports: Anthropic's research team used Claude Opus 5.5 on the superco
 
 *Physics · Claude Opus 5.5*　Sources：[Anthropic (2026-12-22)](https://www.anthropic.com/research/will-claude-discover-dark-matter) (Official)
 
+#### 2026-12-23｜Is Defant's multiplicity-free conjecture valid in the inhomogeneous TASEP on a ring?
+
+Hexagon reports: The study proves that in the inhomogeneous multispecies TASEP on a ring, the expansion is multiplicity-free if and only if the inverse permutation has at most one descent. Otherwise, the coefficient is 1 + q + ⋯ + q^t for a positive integer t determined by the state. At q=1, all multiplicities from 2 to n−2 already appear in states with two inverse descents.
+
+> **Limits：** This result relies on precise counting and symmetry analysis of specific TASEP states, and AI systems were used in mathematical exploration, proof development, and computational testing. However, independent human verification or formal proof is not explicitly stated.
+
+*Algorithms & software · Hexagon*　Sources：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06708v1) (Official)
+
 #### 2026-12-23｜Does a counterexample to Conjecture 6 of De Winter, Lazebnik and Verstraëte exist for 28-cycles?
 
 Hexagon reports: The study provides a concrete counterexample to Conjecture 6 of De Winter, Lazebnik and Verstraëte for 28-cycles in projective planes of arbitrarily large order. It shows that the cycle count is not polynomial in the order, but requires adding a positive multiple of the number of labeled Fano subplanes, disproving the conjecture's universal characterization at length 28.
@@ -2655,4 +2663,12 @@ Hexagon reports: The work proves sharp leading constants of $\frac{1}{4}n^2$ for
 > **Limits：** This result applies only to adaptive edge queries for hidden perfect matching reconstruction under specific query constraints. It has not been tested in real-world or dynamic environments, and its applicability depends on the assumptions of the query model.
 
 *Algorithms & software · Hexagon*　Sources：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06473v1) (Official)
+
+#### 2026-12-23｜Can Claude generate a formal proof of Fermat's Last Theorem?
+
+Anthropic reports: Anthropic announced in September 2026 that Claude successfully formalized a proof of Fermat's Last Theorem. Subsequently, Levent Alpöge provided a Lean proof of the Riemann Hypothesis while working at Anthropic. These results demonstrate that current large language models can generate formal proofs of long-standing, difficult theorems. However, both theorems are stated in elementary terms, indicating that they do not address the fundamental challenge of correctly defining mathematical objects.
+
+> **Limits：** These theorems are stated in elementary mathematical language and do not address the core challenge of correct mathematical definitions. Furthermore, AI-generated proofs may still contain logical errors or citation biases and require rigorous verification via formal systems like Lean.
+
+*Mathematics · Claude*　Sources：[Anthropic (2026-12-23)](https://www.anthropic.com/research/tools-for-a-golden-library) (Official)
 

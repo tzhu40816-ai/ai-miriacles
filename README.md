@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 355 条，覆盖 1956–2026。Currently 355 entries, 1956–2026.
+当前 357 条，覆盖 1956–2026。Currently 357 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,12 +33,12 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 187 |
+| [2026](TIMELINE.md#2026) | 189 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 142 |
-| 算法与软件 / Algorithms & software | 59 |
+| 数学 / Mathematics | 143 |
+| 算法与软件 / Algorithms & software | 60 |
 | 博弈 / Games | 29 |
 | 医学 / Medicine | 23 |
 | 生物 / Biology | 23 |
@@ -53,9 +53,11 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 ## 最近新增 / Most recent
 
+- 2026-12-23｜在环上非齐次TASEP模型中，Defant的多重性自由猜想是否成立？
 - 2026-12-23｜是否存在对De Winter、Lazebnik和Verstraëte猜想6的28-环计数反例？
 - 2026-12-23｜大多数单调超椭圆曲线是否绝对无有理点？
 - 2026-12-23｜在已知边（c=1）和无限制（c=2）边查询下，随机匹配重建的精确主导常数是多少？
+- 2026-12-23｜Claude 是否能够生成费马大定理的正式证明？
 - 2026-12-22｜五夜还是八夜？预测移动点的有限自适应差距是否成立？
 - 2026-12-22｜当字母表大小恰好有两个不同质因数时，是否存在完美的两错误纠正码？
 - 2026-12-22｜拉回映射的单射性是否蕴含abc猜想？
@@ -63,8 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-22｜AI能否自主设计用于探测轴子暗物质的实验装置？
 - 2026-12-21｜在任意直线下的路径上，q,t-对称性是否存在？
 - 2026-12-21｜AI能否从零开始设计一个符合标准RISC-V指令集的64位CPU核心？
-- 2026-12-21｜隧穿寿命交叉时间的渐近行为是什么？
-- 2026-12-21｜在自适应列表中是否存在足够多的平方自由词？
 
 ## 仓库结构 / Structure
 

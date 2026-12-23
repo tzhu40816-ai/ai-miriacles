@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-59 entries · [← Back to README](../../README.md)
+60 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -447,6 +447,14 @@ Hexagon reports: The paper proves Vizing's domination inequality holds for all b
 > **Limits：** The result applies only to specific graph classes (symplectic and Paley graphs) and under specific conditions (domination number ≥31, above a suitable density threshold). It does not generalize to all graphs or all parameter ranges. The paper explicitly states that the text was primarily AI-generated and has not undergone peer review, and thus the correctness of the core argument remains unverified independently.
 
 *Hexagon*　Sources：[Hexagon (2026-12-22)](https://hexagonmath.org/2612.05891v1) (Official)
+
+#### 2026-12-23｜Is Defant's multiplicity-free conjecture valid in the inhomogeneous TASEP on a ring?
+
+Hexagon reports: The study proves that in the inhomogeneous multispecies TASEP on a ring, the expansion is multiplicity-free if and only if the inverse permutation has at most one descent. Otherwise, the coefficient is 1 + q + ⋯ + q^t for a positive integer t determined by the state. At q=1, all multiplicities from 2 to n−2 already appear in states with two inverse descents.
+
+> **Limits：** This result relies on precise counting and symmetry analysis of specific TASEP states, and AI systems were used in mathematical exploration, proof development, and computational testing. However, independent human verification or formal proof is not explicitly stated.
+
+*Hexagon*　Sources：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06708v1) (Official)
 
 #### 2026-12-23｜Does a counterexample to Conjecture 6 of De Winter, Lazebnik and Verstraëte exist for 28-cycles?
 

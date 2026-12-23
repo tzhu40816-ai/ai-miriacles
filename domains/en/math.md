@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-142 entries · [← Back to README](../../README.md)
+143 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1103,4 +1103,12 @@ Hexagon reports: We prove that as $g \to \infty$, a proportion tending to $1$ of
 > **Limits：** The result relies on asymptotic analysis of algebraic point distribution and applies only to curves ordered by height; it does not cover all characteristics or low genus cases. The proof is a human-AI collaboration with AxiomProver, and the exact scope of AI contribution remains unspecified.
 
 *AxiomProver*　Sources：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06332v1) (Official)
+
+#### 2026-12-23｜Can Claude generate a formal proof of Fermat's Last Theorem?
+
+Anthropic reports: Anthropic announced in September 2026 that Claude successfully formalized a proof of Fermat's Last Theorem. Subsequently, Levent Alpöge provided a Lean proof of the Riemann Hypothesis while working at Anthropic. These results demonstrate that current large language models can generate formal proofs of long-standing, difficult theorems. However, both theorems are stated in elementary terms, indicating that they do not address the fundamental challenge of correctly defining mathematical objects.
+
+> **Limits：** These theorems are stated in elementary mathematical language and do not address the core challenge of correct mathematical definitions. Furthermore, AI-generated proofs may still contain logical errors or citation biases and require rigorous verification via formal systems like Lean.
+
+*Claude*　Sources：[Anthropic (2026-12-23)](https://www.anthropic.com/research/tools-for-a-golden-library) (Official)
 
