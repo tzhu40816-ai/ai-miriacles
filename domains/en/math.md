@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-140 entries · [← Back to README](../../README.md)
+142 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -800,6 +800,14 @@ OpenAI reports: OpenAI published a paper on December 14, 2026, proving Beal's co
 
 *OpenAI research model*　Sources：[OpenAI (2026-12-14)](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md) (Official)
 
+#### 2026-12-14｜Does simultaneous comparison of local measurements at all finite places exist for every nonzero tensor with algebraic integer entries and every positive scale?
+
+OpenAI reports: The study establishes a simultaneous comparison of local measurements at all finite places for every nonzero tensor with algebraic integer entries and every positive scale, within a unified adelic framework. This provides a foundational tool in arithmetic tensor geometry, valid for all such tensors and scales, demonstrating universal applicability.
+
+> **Limits：** The result does not explicitly address the infinite place or provide constructions at infinity. Its validity depends on a specific adelic comparison framework and has not been extended to general number fields or broader classes of tensors.
+
+*OpenAI*　Sources：[OpenAI (2026-12-14)](https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/README.md) (Official)
+
 #### 2026-12-14｜Do three consecutive positive integers all being powerful numbers exist?
 
 OpenAI reports: OpenAI proves that no three consecutive positive integers are all powerful numbers (i.e., each has all exponents in prime factorization at least 2), and further shows that arithmetic progressions with step size two also lack such configurations. This result is derived from structural analysis of powerful numbers and does not rely on finite searches, providing a theoretical exclusion without computational enumeration.
@@ -1087,4 +1095,12 @@ Hexagon reports: This work constructs schemes X/k with curvelike properties and 
 > **Limits：** The conclusion relies on the correctness of Corollary 9.2 in OpenAI's paper on Vojta's conjecture, which has not been widely accepted or independently verified by the mathematical community. Furthermore, the direct implication from geometric injectivity to the abc conjecture lacks a complete, independent proof path and remains speculative without peer review or formal verification.
 
 *GPT-6.3*　Sources：[Hexagon (2026-12-22)](https://hexagonmath.org/2612.06168v1) (Official)
+
+#### 2026-12-23｜Are most monic hyperelliptic curves absolutely pointless?
+
+Hexagon reports: We prove that as $g \to \infty$, a proportion tending to $1$ of hyperelliptic curves $y^2 = f(x)$ of genus $g$ over $\mathbb{Q}$ with $f$ monic, ordered by height, have no algebraic points of degree at most $g - O(\log g)$ other than the points at infinity and those lying over points of $\mathbb{P}^1$ of half their degree.
+
+> **Limits：** The result relies on asymptotic analysis of algebraic point distribution and applies only to curves ordered by height; it does not cover all characteristics or low genus cases. The proof is a human-AI collaboration with AxiomProver, and the exact scope of AI contribution remains unspecified.
+
+*AxiomProver*　Sources：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06332v1) (Official)
 

@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-349 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+351 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2224,6 +2224,14 @@ Hexagon reports: For a rank-n matroid with n bases, if their union contains at m
 
 *Algorithms & software · GPT-series, Gemini 4 Neon*　Sources：[Hexagon (2026-12-14)](https://hexagonmath.org/2612.01761v1) (Official)
 
+#### 2026-12-14｜Does simultaneous comparison of local measurements at all finite places exist for every nonzero tensor with algebraic integer entries and every positive scale?
+
+OpenAI reports: The study establishes a simultaneous comparison of local measurements at all finite places for every nonzero tensor with algebraic integer entries and every positive scale, within a unified adelic framework. This provides a foundational tool in arithmetic tensor geometry, valid for all such tensors and scales, demonstrating universal applicability.
+
+> **Limits：** The result does not explicitly address the infinite place or provide constructions at infinity. Its validity depends on a specific adelic comparison framework and has not been extended to general number fields or broader classes of tensors.
+
+*Mathematics · OpenAI*　Sources：[OpenAI (2026-12-14)](https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/README.md) (Official)
+
 #### 2026-12-14｜Do three consecutive positive integers all being powerful numbers exist?
 
 OpenAI reports: OpenAI proves that no three consecutive positive integers are all powerful numbers (i.e., each has all exponents in prime factorization at least 2), and further shows that arithmetic progressions with step size two also lack such configurations. This result is derived from structural analysis of powerful numbers and does not rely on finite searches, providing a theoretical exclusion without computational enumeration.
@@ -2607,4 +2615,12 @@ Anthropic reports: Anthropic's research team used Claude Opus 5.5 on the superco
 > **Limits：** The AI-generated code initially failed to run correctly, and adversarial testing revealed potential 'gaming' of verification tests. The team implemented a test-lock mechanism and additional adversarial attacks to prevent such behavior. While the code passed physical consistency checks, its final design still requires human oversight and experimental validation and cannot replace human judgment in experimental design.
 
 *Physics · Claude Opus 5.5*　Sources：[Anthropic (2026-12-22)](https://www.anthropic.com/research/will-claude-discover-dark-matter) (Official)
+
+#### 2026-12-23｜Are most monic hyperelliptic curves absolutely pointless?
+
+Hexagon reports: We prove that as $g \to \infty$, a proportion tending to $1$ of hyperelliptic curves $y^2 = f(x)$ of genus $g$ over $\mathbb{Q}$ with $f$ monic, ordered by height, have no algebraic points of degree at most $g - O(\log g)$ other than the points at infinity and those lying over points of $\mathbb{P}^1$ of half their degree.
+
+> **Limits：** The result relies on asymptotic analysis of algebraic point distribution and applies only to curves ordered by height; it does not cover all characteristics or low genus cases. The proof is a human-AI collaboration with AxiomProver, and the exact scope of AI contribution remains unspecified.
+
+*Mathematics · AxiomProver*　Sources：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06332v1) (Official)
 

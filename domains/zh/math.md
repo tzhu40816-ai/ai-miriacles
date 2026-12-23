@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 140 条 · [← 返回 README](../../README.md)
+共 142 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -800,6 +800,14 @@ OpenAI：OpenAI在2026年12月14日发布论文，证明了Beal猜想：对于�
 
 *OpenAI research model*　来源：[OpenAI (2026-12-14)](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md) (官方)
 
+#### 2026-12-14｜在所有非零代数整数张量和正尺度下，是否可以对所有有限位置的局部测量进行同时比较？
+
+OpenAI：该研究在代数整数张量和正尺度的条件下，建立了对所有有限位置局部测量的同步比较，其核心是通过一个统一的adelic框架实现张量在所有有限位置的局部行为与无穷远坐标变换成本之间的关系。该结果为算术张量几何提供了基础性工具，且对所有非零张量均成立，具有普遍性。
+
+> **边界：** 该结果未涉及无穷远位置的显式构造，且其有效性依赖于特定的adelic比较框架，尚未扩展到更一般的数域或更广泛的张量类。
+
+*OpenAI*　来源：[OpenAI (2026-12-14)](https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/README.md) (官方)
+
 #### 2026-12-14｜是否存在三个连续正整数都是幂满数？
 
 OpenAI：OpenAI 证明了不存在三个连续正整数都是幂满数（即每个数的质因数指数均 ≥ 2），并进一步指出，步长为二的等差数列也不存在此类情况。该结论基于对幂满数的结构分析，不依赖于有限搜索，提供了理论上的严格排除。
@@ -1087,4 +1095,12 @@ Hexagon：该研究指出，通过构造具有特定几何性质的方案（sche
 > **边界：** 该结论依赖于OpenAI对Vojta猜想的证明中Corollary 9.2的正确性，而该证明尚未被主流数学界广泛接受或验证。此外，从几何单射性直接推出abc猜想仍缺乏独立的、完整的证明路径，其有效性仍处于推测阶段，未经过同行评审或形式化验证。
 
 *GPT-6.3*　来源：[Hexagon (2026-12-22)](https://hexagonmath.org/2612.06168v1) (官方)
+
+#### 2026-12-23｜大多数单调超椭圆曲线是否绝对无有理点？
+
+Hexagon：证明当亏格 $g \to \infty$ 时，按高度排序的、定义为 $y^2 = f(x)$ 的单调超椭圆曲线（在 $\mathbb{Q}$ 上，$f$ 为单调多项式）中，比例趋于 1 的曲线在除无穷远点外，没有度数不超过 $g - O(\log g)$ 的代数点，这些点也不在 $\mathbb{P}^1$ 上半度点的投影处。
+
+> **边界：** 该结果依赖于对代数点分布的渐近分析，且仅适用于高度排序的曲线集合，未涵盖所有特征或低亏格情形；其证明基于人类与 AxiomProver 的协作，具体 AI 贡献的边界未明确界定。
+
+*AxiomProver*　来源：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06332v1) (官方)
 
