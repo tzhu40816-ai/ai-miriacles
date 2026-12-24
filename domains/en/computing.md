@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-61 entries · [← Back to README](../../README.md)
+62 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -471,6 +471,14 @@ Hexagon reports: The work proves sharp leading constants of $\frac{1}{4}n^2$ for
 > **Limits：** This result applies only to adaptive edge queries for hidden perfect matching reconstruction under specific query constraints. It has not been tested in real-world or dynamic environments, and its applicability depends on the assumptions of the query model.
 
 *Hexagon*　Sources：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06473v1) (Official)
+
+#### 2026-12-24｜Does the Rado-Edmonds greedy algorithm theorem hold for all finite matroids over ground sets Fin n?
+
+Hexagon reports: For finite matroids over ground sets Fin n, the paper formally proves the Rado-Edmonds greedy algorithm theorem in Lean 4.37.1: the descending-weight greedy algorithm is prefix-optimal, and its optimality is established via discrete Abel summation. A constructive converse weight function certifies failure whenever augmentation fails. All key declarations compile successfully with zero warnings, zero 'sorry's, and only standard axioms.
+
+> **Limits：** This result applies only to finite matroids over Fin n and is based on specific formal constructions within the Lean system. It is not extended to infinite matroids or non-standard definitions. Its validity relies on machine verification in Lean 4, not independent mathematical peer review.
+
+*Lean 4*　Sources：[Hexagon (2026-12-24)](https://hexagonmath.org/2612.07211v1) (Official)
 
 #### 2026-12-24｜Does the residual entropy curve of union-closed families converge to one minus the supremum of normalized entropy over arbitrary laws with frequency cap u as m tends to infinity?
 

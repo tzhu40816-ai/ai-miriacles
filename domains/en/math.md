@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-144 entries · [← Back to README](../../README.md)
+146 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1111,6 +1111,22 @@ Anthropic reports: Anthropic announced in September 2026 that Claude successfull
 > **Limits：** These theorems are stated in elementary mathematical language and do not address the core challenge of correct mathematical definitions. Furthermore, AI-generated proofs may still contain logical errors or citation biases and require rigorous verification via formal systems like Lean.
 
 *Claude*　Sources：[Anthropic (2026-12-23)](https://www.anthropic.com/research/tools-for-a-golden-library) (Official)
+
+#### 2026-12-24｜Can an AI construct formal proofs of Euler's theorem, Fermat's Little Theorem, and Wilson's Theorem without relying on external libraries?
+
+Hexagon reports: This work formally proves Euler's theorem (a^φ(n) ≡ 1 (mod n)), Fermat's Little Theorem in both reduced and universal forms, and Wilson's Theorem ((p−1)! + 1 ≡ 0 (mod p)) in Lean 4. The proofs are built from foundational number theory and rely on pairing residues in {2,…,p−2} with their distinct modular inverses. All 80 theorems and 25 key declarations compile cleanly in Lean 4.37.1 with zero warnings, zero 'sorry's, and only standard axioms, verified by machine.
+
+> **Limits：** This is a formalization, not a new mathematical discovery; it relies on known number-theoretic structures, and the AI-generated content is explicitly labeled as expository and formalization. Its mathematical correctness depends on machine verification within Lean, not independent mathematical peer review.
+
+*Lean 4*　Sources：[Hexagon (2026-12-24)](https://hexagonmath.org/2612.07218v1) (Official)
+
+#### 2026-12-24｜Does the atomic decomposition and Stone representation theorem hold for finite Boolean algebras?
+
+Hexagon reports: This work formally proves in Lean 4 that every nonzero element in a finite Boolean algebra has an atom below it, and all finite ultrafilters are principal. It establishes the finite Stone representation isomorphism onto the power-set algebra of its atoms, and provides the exact cardinality theorem: the number of elements in a finite Boolean algebra equals 2 raised to the number of atoms, i.e., |B| = 2^|Atoms B|. All 26 declarations compile without warnings or errors (sorrys) in Lean 4.37.1, using only standard axioms, and have been machine-verified.
+
+> **Limits：** This result applies only to finite Boolean algebras and relies on specific axiomatic assumptions within the formal system; it is not extended to infinite algebras or non-classical logics. The formalization was AI-generated, though the mathematical content is grounded in classical Boolean algebra theory and verified by machine checking, not independent human validation.
+
+*Lean 4*　Sources：[Hexagon (2026-12-24)](https://hexagonmath.org/2612.07212v1) (Official)
 
 #### 2026-12-24｜When was Vojta's conjecture proven?
 
