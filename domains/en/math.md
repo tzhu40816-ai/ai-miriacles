@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-143 entries · [← Back to README](../../README.md)
+144 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1111,4 +1111,12 @@ Anthropic reports: Anthropic announced in September 2026 that Claude successfull
 > **Limits：** These theorems are stated in elementary mathematical language and do not address the core challenge of correct mathematical definitions. Furthermore, AI-generated proofs may still contain logical errors or citation biases and require rigorous verification via formal systems like Lean.
 
 *Claude*　Sources：[Anthropic (2026-12-23)](https://www.anthropic.com/research/tools-for-a-golden-library) (Official)
+
+#### 2026-12-24｜When was Vojta's conjecture proven?
+
+Hexagon reports: Vojta's conjecture was proven in December 2026 in an official OpenAI manuscript and formally verified in Lean. This result supports multiple variants of the abc…d conjecture, including control over polynomial zeros and finiteness criteria for solutions, with new exponent bounds under specific conditions.
+
+> **Limits：** The proof relies on Vojta's original conjectural framework and is valid under specific algebraic geometry conditions; it has not been independently verified or generalized to all cases.
+
+*OpenAI*　Sources：[Hexagon (2026-12-24)](https://hexagonmath.org/2612.06917v1) (Official)
 
