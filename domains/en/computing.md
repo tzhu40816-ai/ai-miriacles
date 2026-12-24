@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-60 entries · [← Back to README](../../README.md)
+61 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -471,4 +471,12 @@ Hexagon reports: The work proves sharp leading constants of $\frac{1}{4}n^2$ for
 > **Limits：** This result applies only to adaptive edge queries for hidden perfect matching reconstruction under specific query constraints. It has not been tested in real-world or dynamic environments, and its applicability depends on the assumptions of the query model.
 
 *Hexagon*　Sources：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06473v1) (Official)
+
+#### 2026-12-24｜Does the residual entropy curve of union-closed families converge to one minus the supremum of normalized entropy over arbitrary laws with frequency cap u as m tends to infinity?
+
+Hexagon reports: For a union-closed family of size $m$, selecting a uniform member and revealing coordinates with frequency at most $u$, the minimum residual entropy normalized by $\log m$ converges uniformly in $u$ to $1 - \sup$ of normalized entropy over arbitrary laws on union-closed alphabets with frequency cap $u$ as $m \to \infty$.
+
+> **Limits：** This result relies on an exact integer multiplicity formula and integration of a differential inequality of Long. The convergence is uniform in $u$ as $m \to \infty$, but the validity for all $u$ and numerical stability at finite $m$ is not explicitly verified.
+
+*Anthropic Claude Fable, Anthropic Claude Opus, Google Gemini, OpenAI Codex*　Sources：[Hexagon (2026-12-24)](https://hexagonmath.org/2612.07043v1) (Official)
 

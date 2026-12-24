@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-358 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+359 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2679,4 +2679,12 @@ Hexagon reports: Vojta's conjecture was proven in December 2026 in an official O
 > **Limits：** The proof relies on Vojta's original conjectural framework and is valid under specific algebraic geometry conditions; it has not been independently verified or generalized to all cases.
 
 *Mathematics · OpenAI*　Sources：[Hexagon (2026-12-24)](https://hexagonmath.org/2612.06917v1) (Official)
+
+#### 2026-12-24｜Does the residual entropy curve of union-closed families converge to one minus the supremum of normalized entropy over arbitrary laws with frequency cap u as m tends to infinity?
+
+Hexagon reports: For a union-closed family of size $m$, selecting a uniform member and revealing coordinates with frequency at most $u$, the minimum residual entropy normalized by $\log m$ converges uniformly in $u$ to $1 - \sup$ of normalized entropy over arbitrary laws on union-closed alphabets with frequency cap $u$ as $m \to \infty$.
+
+> **Limits：** This result relies on an exact integer multiplicity formula and integration of a differential inequality of Long. The convergence is uniform in $u$ as $m \to \infty$, but the validity for all $u$ and numerical stability at finite $m$ is not explicitly verified.
+
+*Algorithms & software · Anthropic Claude Fable, Anthropic Claude Opus, Google Gemini, OpenAI Codex*　Sources：[Hexagon (2026-12-24)](https://hexagonmath.org/2612.07043v1) (Official)
 
