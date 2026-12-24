@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-362 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+363 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2671,6 +2671,14 @@ Anthropic reports: Anthropic announced in September 2026 that Claude successfull
 > **Limits：** These theorems are stated in elementary mathematical language and do not address the core challenge of correct mathematical definitions. Furthermore, AI-generated proofs may still contain logical errors or citation biases and require rigorous verification via formal systems like Lean.
 
 *Mathematics · Claude*　Sources：[Anthropic (2026-12-23)](https://www.anthropic.com/research/tools-for-a-golden-library) (Official)
+
+#### 2026-12-24｜Does there exist a point set in the plane with no k points in convex position, having at most \binom{k-1}{2}+1 points?
+
+Hexagon reports: The paper proves that for vectors $u_1,\dots,u_n$ in the plane, no two collinear with the origin, and with $p_i = R^i u_i$ for large $R$, any set with no $k$ points in convex position has at most $\binom{k-1}{2}+1$ points, and this bound is tight for all $k\ge3$. This is an exact Erdős–Szekeres-type result for spiral configurations, verified via extremal constructions and combinatorial arguments.
+
+> **Limits：** This result applies only to specific vector configurations (e.g., spiral arrangements) under non-collinearity and scaling. It does not extend to general point sets or arbitrary geometric configurations, and the result is not valid for continuous or dynamic point sets.
+
+*Algorithms & software · GPT-6.3 Astra, Claude Fable, Claude Opus 5.6*　Sources：[Hexagon (2026-12-24)](https://hexagonmath.org/2612.07346v1) (Official)
 
 #### 2026-12-24｜Can an AI construct formal proofs of Euler's theorem, Fermat's Little Theorem, and Wilson's Theorem without relying on external libraries?
 

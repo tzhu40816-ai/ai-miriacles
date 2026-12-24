@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-62 entries · [← Back to README](../../README.md)
+63 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -471,6 +471,14 @@ Hexagon reports: The work proves sharp leading constants of $\frac{1}{4}n^2$ for
 > **Limits：** This result applies only to adaptive edge queries for hidden perfect matching reconstruction under specific query constraints. It has not been tested in real-world or dynamic environments, and its applicability depends on the assumptions of the query model.
 
 *Hexagon*　Sources：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06473v1) (Official)
+
+#### 2026-12-24｜Does there exist a point set in the plane with no k points in convex position, having at most \binom{k-1}{2}+1 points?
+
+Hexagon reports: The paper proves that for vectors $u_1,\dots,u_n$ in the plane, no two collinear with the origin, and with $p_i = R^i u_i$ for large $R$, any set with no $k$ points in convex position has at most $\binom{k-1}{2}+1$ points, and this bound is tight for all $k\ge3$. This is an exact Erdős–Szekeres-type result for spiral configurations, verified via extremal constructions and combinatorial arguments.
+
+> **Limits：** This result applies only to specific vector configurations (e.g., spiral arrangements) under non-collinearity and scaling. It does not extend to general point sets or arbitrary geometric configurations, and the result is not valid for continuous or dynamic point sets.
+
+*GPT-6.3 Astra, Claude Fable, Claude Opus 5.6*　Sources：[Hexagon (2026-12-24)](https://hexagonmath.org/2612.07346v1) (Official)
 
 #### 2026-12-24｜Does the Rado-Edmonds greedy algorithm theorem hold for all finite matroids over ground sets Fin n?
 
