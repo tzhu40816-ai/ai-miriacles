@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 366 条，覆盖 1956–2026。Currently 366 entries, 1956–2026.
+当前 369 条，覆盖 1956–2026。Currently 369 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,12 +33,12 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 198 |
+| [2026](TIMELINE.md#2026) | 201 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
 | 数学 / Mathematics | 149 |
-| 算法与软件 / Algorithms & software | 63 |
+| 算法与软件 / Algorithms & software | 66 |
 | 博弈 / Games | 29 |
 | 医学 / Medicine | 23 |
 | 生物 / Biology | 23 |
@@ -55,6 +55,9 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 - 2026-12-25｜是否存在一个在刚体运动下对Cook猜想构成反例的 tame unknot？
 - 2026-12-25｜是否每个共器（coherator）的模型都是严格测试范畴？
+- 2026-12-25｜Dexter上理想与现代Tamari区间之间的猜想是否成立？
+- 2026-12-25｜65个点是否一定包含一个凸七边形？
+- 2026-12-25｜是否存在长度为6到12的通用部分循环？
 - 2026-12-24｜是否存在一个不包含k个凸位置点的平面点集，其点数不超过\binom{k-1}{2}+1？
 - 2026-12-24｜AI能否在不依赖外部库的情况下，通过形式化证明构造欧拉定理、费马小定理和威尔逊定理？
 - 2026-12-24｜有限布尔代数的原子分解与石表示定理是否成立？
@@ -62,9 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-24｜在特征至少为3的量子特征下，对齐型KLR代数的不可约模是否没有自扩张？
 - 2026-12-24｜Vojta猜想在何时被证明？
 - 2026-12-24｜残余熵曲线是否在 m 趋于无穷时收敛于 1 减去频率上限 u 下任意联合闭集字母表上归一化熵的上确界？
-- 2026-12-23｜在环上非齐次TASEP模型中，Defant的多重性自由猜想是否成立？
-- 2026-12-23｜是否存在对De Winter、Lazebnik和Verstraëte猜想6的28-环计数反例？
-- 2026-12-23｜大多数单调超椭圆曲线是否绝对无有理点？
 
 ## 仓库结构 / Structure
 
