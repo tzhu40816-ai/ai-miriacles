@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-363 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+366 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2704,6 +2704,14 @@ Hexagon reports: For finite matroids over ground sets Fin n, the paper formally 
 
 *Algorithms & software · Lean 4*　Sources：[Hexagon (2026-12-24)](https://hexagonmath.org/2612.07211v1) (Official)
 
+#### 2026-12-24｜Do irreducible modules over cyclotomic KLR algebras of affine type A have no self-extensions over any field when e ≥ 3 and Λ is a sum of distinct fundamental weights?
+
+arXiv reports: The paper proves that irreducible modules over cyclotomic KLR algebras of type $A^{(1)}_{e-1}$ associated to a dominant weight $\Lambda$ have no self-extensions over any field provided that $e \geq 3$ and $\Lambda$ is a sum of distinct fundamental weights. This result interprets a recent AI-assisted proof by Boehmler and Marczinzik in terms of bubble generating functions in the Kac-Moody 2-category, and is extended via the Brundan-Kleshchev isomorphism to the Kleshchev-Martin conjecture for symmetric groups in odd characteristic and for Iwahori-Hecke algebras of type A in quantum characteristic at least 3.
+
+> **Limits：** The result holds only under the conditions $e \geq 3$ and $\Lambda$ being a sum of distinct fundamental weights. It does not extend to general weights or smaller $e$. While AI was used in interpreting and assisting the proof, the core mathematical argument relies on rigorous categorical and algebraic reasoning, supported by a Lean 4 formalization. However, the work has not undergone peer review.
+
+*Mathematics · mathematical proof*　Sources：[arXiv (2026-12-24)](https://arxiv.org/abs/2612.41395v1) (Paper)
+
 #### 2026-12-24｜When was Vojta's conjecture proven?
 
 Hexagon reports: Vojta's conjecture was proven in December 2026 in an official OpenAI manuscript and formally verified in Lean. This result supports multiple variants of the abc…d conjecture, including control over polynomial zeros and finiteness criteria for solutions, with new exponent bounds under specific conditions.
@@ -2719,4 +2727,20 @@ Hexagon reports: For a union-closed family of size $m$, selecting a uniform memb
 > **Limits：** This result relies on an exact integer multiplicity formula and integration of a differential inequality of Long. The convergence is uniform in $u$ as $m \to \infty$, but the validity for all $u$ and numerical stability at finite $m$ is not explicitly verified.
 
 *Algorithms & software · Anthropic Claude Fable, Anthropic Claude Opus, Google Gemini, OpenAI Codex*　Sources：[Hexagon (2026-12-24)](https://hexagonmath.org/2612.07043v1) (Official)
+
+#### 2026-12-25｜Does there exist a tame unknot under rigid motions that serves as a counterexample to Cook's conjecture?
+
+Hexagon reports: This work constructs a tame unknot with positive three-dimensional Lebesgue measure such that every finite family of pairwise disjoint isometric copies is link-homotopic to an unlink. In particular, three congruent copies cannot form the Borromean rings, providing a direct counterexample to Cook's conjecture under rigid motions. The result uses an explicit model of the Borromean rings composed of three ellipses and has been formally verified in Lean and registered with Palomar.
+
+> **Limits：** This counterexample holds under rigid motions including reflections, but its generality beyond specific topological constructions remains unproven.
+
+*Mathematics · OpenAI ChatGPT 6.1 Sol; OpenAI ChatGPT 6 Astra*　Sources：[Hexagon (2026-12-25)](https://hexagonmath.org/2612.07652v1) (Official)
+
+#### 2026-12-25｜Are all coherators strictly test categories?
+
+Hexagon reports: The paper proves that for every coherator C, it is a test category, and a map X→Y of ∞-groupoids is a weak equivalence if and only if the functor C/X → C/Y of categories of elements is a weak equivalence. This establishes the homotopy hypothesis for all coherators, including the broader class of arities in Grothendieck's letter to Quillen. The result supports Maltsiniotis's first two conjectures and confirms the homotopy hypothesis universally across coherators.
+
+> **Limits：** This result relies on an unproven theorem from an AI-generated preprint (OpenAI, September 2026), which states that attaching a cell with a homotopy to it is a weak equivalence. Although a formal proof exists in Lean, the preprint is not peer-reviewed. Moreover, the third conjecture (on transferring the model structure of presheaves to ∞-groupoids) contradicts the second, so the conclusion holds only under the assumption that the third conjecture is false or inconsistent.
+
+*Mathematics · Claude Opus 5.6 (Anthropic)*　Sources：[Hexagon (2026-12-25)](https://hexagonmath.org/2612.06611v1) (Official)
 
