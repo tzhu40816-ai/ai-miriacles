@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-153 entries · [← Back to README](../../README.md)
+154 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1175,6 +1175,14 @@ Hexagon reports: Anthropic Claude Opus 5.6 successfully read 60 photographs of a
 > **Limits：** This result is limited to pre-defined calibration traps and does not guarantee full text restoration or semantic understanding across all manuscript styles or handwriting variations.
 
 *Anthropic Claude Opus 5.6*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.07900v1) (Official)
+
+#### 2026-12-26｜Does every finite cubic graph admitting a 2-homogeneous vertex coloring admit one with at most four colors?
+
+Hexagon reports: The research formally proves via Lean 4 that any finite cubic graph admitting a 2-homogeneous vertex coloring admits one with at most four colors. Furthermore, only finitely many bridgeless connected cubic graphs, up to isomorphism, fail to admit such a coloring.
+
+> **Limits：** This result is based on AI-generated mathematical arguments and formalization. Although the code and proof are publicly archived and reproducible, independent mathematical peer review remains pending, and the full rigor and validity of the result require further verification.
+
+*Claude Opus 5.6*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.08707v1) (Official)
 
 #### 2026-12-26｜Does the largest coordinate uniquely determine a positive integer solution for n ≥ 3 and sufficiently large k?
 

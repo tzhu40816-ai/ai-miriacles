@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-67 entries · [← Back to README](../../README.md)
+68 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -527,4 +527,12 @@ Hexagon reports: In a d-regular bipartite multigraph, each edge carries d positi
 > **Limits：** The result depends on computing p from a finite abelian quotient of order dividing d per connected component, and is not verified for all graph structures or edge multiplicities. Its generalizability remains to be confirmed.
 
 *Hexagon*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.08176v2) (Official)
+
+#### 2026-12-26｜Does the rational exponent conjecture in the Bukh–Conlon conjecture for trees whose non-roots form a linear forest hold?
+
+Hexagon reports: For each rational number between 1 and 2, Bukh and Conlon constructed a rooted tree and conjectured that its high powers achieve that Turán exponent. This work provides the first complete proof of the rational exponent conjecture through human-AI collaboration. The core idea involves modifying how a random walk samples root labels at two consecutive positions to resolve ambiguities arising from non-root nodes on paths. Finite Python scripts verify key steps, and all main proofs have been independently audited and archived on GitHub.
+
+> **Limits：** The proof relies on a constructive modification of random walk sampling and is valid only under the assumption that non-root nodes form a linear forest. The validity is conditional on the structure of the tree; while finite checks and audits are provided, the asymptotic arguments are not fully verified from first principles.
+
+*Hexagon*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.08671v1) (Official)
 

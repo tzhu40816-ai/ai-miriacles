@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-374 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+376 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2791,6 +2791,22 @@ Hexagon reports: Anthropic Claude Opus 5.6 successfully read 60 photographs of a
 > **Limits：** This result is limited to pre-defined calibration traps and does not guarantee full text restoration or semantic understanding across all manuscript styles or handwriting variations.
 
 *Mathematics · Anthropic Claude Opus 5.6*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.07900v1) (Official)
+
+#### 2026-12-26｜Does every finite cubic graph admitting a 2-homogeneous vertex coloring admit one with at most four colors?
+
+Hexagon reports: The research formally proves via Lean 4 that any finite cubic graph admitting a 2-homogeneous vertex coloring admits one with at most four colors. Furthermore, only finitely many bridgeless connected cubic graphs, up to isomorphism, fail to admit such a coloring.
+
+> **Limits：** This result is based on AI-generated mathematical arguments and formalization. Although the code and proof are publicly archived and reproducible, independent mathematical peer review remains pending, and the full rigor and validity of the result require further verification.
+
+*Mathematics · Claude Opus 5.6*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.08707v1) (Official)
+
+#### 2026-12-26｜Does the rational exponent conjecture in the Bukh–Conlon conjecture for trees whose non-roots form a linear forest hold?
+
+Hexagon reports: For each rational number between 1 and 2, Bukh and Conlon constructed a rooted tree and conjectured that its high powers achieve that Turán exponent. This work provides the first complete proof of the rational exponent conjecture through human-AI collaboration. The core idea involves modifying how a random walk samples root labels at two consecutive positions to resolve ambiguities arising from non-root nodes on paths. Finite Python scripts verify key steps, and all main proofs have been independently audited and archived on GitHub.
+
+> **Limits：** The proof relies on a constructive modification of random walk sampling and is valid only under the assumption that non-root nodes form a linear forest. The validity is conditional on the structure of the tree; while finite checks and audits are provided, the asymptotic arguments are not fully verified from first principles.
+
+*Algorithms & software · Hexagon*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.08671v1) (Official)
 
 #### 2026-12-26｜Does the largest coordinate uniquely determine a positive integer solution for n ≥ 3 and sufficiently large k?
 
