@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-66 entries · [← Back to README](../../README.md)
+67 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -519,4 +519,12 @@ Hexagon reports: This work proves that for all $ a \geq 2 $, no universal partia
 > **Limits：** This result applies only to specific $ (n,d) $ combinations and is based on finite case analysis around constant words. Its generalizability to all $ n $ and $ d $ remains unproven and requires further investigation.
 
 *Claude*　Sources：[Hexagon (2026-12-25)](https://hexagonmath.org/2612.07891v1) (Official)
+
+#### 2026-12-26｜Does there exist a quadratic upper bound for simultaneous basis replication on regular bipartite multigraphs?
+
+Hexagon reports: In a d-regular bipartite multigraph, each edge carries d positions forming a basis at each end. The paper proves that if p is the gcd of feasible orders, then every multiple of p at least 20d² is feasible, independently of the graph size. This bound is quadratic and sharp even at period one.
+
+> **Limits：** The result depends on computing p from a finite abelian quotient of order dividing d per connected component, and is not verified for all graph structures or edge multiplicities. Its generalizability remains to be confirmed.
+
+*Hexagon*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.08176v2) (Official)
 

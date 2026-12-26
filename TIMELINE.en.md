@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-370 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+371 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2767,6 +2767,14 @@ Hexagon reports: This work proves that for all $ a \geq 2 $, no universal partia
 > **Limits：** This result applies only to specific $ (n,d) $ combinations and is based on finite case analysis around constant words. Its generalizability to all $ n $ and $ d $ remains unproven and requires further investigation.
 
 *Algorithms & software · Claude*　Sources：[Hexagon (2026-12-25)](https://hexagonmath.org/2612.07891v1) (Official)
+
+#### 2026-12-26｜Does there exist a quadratic upper bound for simultaneous basis replication on regular bipartite multigraphs?
+
+Hexagon reports: In a d-regular bipartite multigraph, each edge carries d positions forming a basis at each end. The paper proves that if p is the gcd of feasible orders, then every multiple of p at least 20d² is feasible, independently of the graph size. This bound is quadratic and sharp even at period one.
+
+> **Limits：** The result depends on computing p from a finite abelian quotient of order dividing d per connected component, and is not verified for all graph structures or edge multiplicities. Its generalizability remains to be confirmed.
+
+*Algorithms & software · Hexagon*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.08176v2) (Official)
 
 #### 2026-12-26｜Can AI accurately identify and restore key textual fragments from a 1497 CE manuscript?
 
