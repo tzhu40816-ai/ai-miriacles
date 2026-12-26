@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-371 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+374 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2648,6 +2648,14 @@ Hexagon reports: The study provides a concrete counterexample to Conjecture 6 of
 
 *Algorithms & software · OpenAI ChatGPT, Anthropic Claude*　Sources：[Hexagon (2026-12-23)](https://hexagonmath.org/2612.06451v1) (Official)
 
+#### 2026-12-23｜Do infinitely many triangulations exist such that the dimension of the $C^1$ cubic spline space exceeds Schumaker's lower bound?
+
+arXiv reports: It has been shown that there exist multiple triangulations (such as $\triangle_{LS}$, $\triangle_{LS2}$, and a parametric family $\triangle_{LS2}$) where the dimension of the $C^1$ cubic spline space $S^1_3(\triangle)$ exceeds Schumaker's lower bound, with some cases exceeding it by 1 or 2. A constructive method is provided to generate such counterexamples over any polygonal domain $\Pi_n$. These examples were generated using Claude Opus 5.5 and verified rigorously via Lean 4 formalization, ensuring correctness.
+
+> **Limits：** The result is specific to certain triangulations and does not prove that the dimension always exceeds the lower bound in all cases. While all counterexamples have been formally verified using Lean 4, the result does not cover all possible triangulations or domains.
+
+*Mathematics · Claude Opus 5.5*　Sources：[arXiv (2026-12-23)](https://arxiv.org/abs/2612.40071v1) (Paper)
+
 #### 2026-12-23｜Are most monic hyperelliptic curves absolutely pointless?
 
 Hexagon reports: We prove that as $g \to \infty$, a proportion tending to $1$ of hyperelliptic curves $y^2 = f(x)$ of genus $g$ over $\mathbb{Q}$ with $f$ monic, ordered by height, have no algebraic points of degree at most $g - O(\log g)$ other than the points at infinity and those lying over points of $\mathbb{P}^1$ of half their degree.
@@ -2783,4 +2791,20 @@ Hexagon reports: Anthropic Claude Opus 5.6 successfully read 60 photographs of a
 > **Limits：** This result is limited to pre-defined calibration traps and does not guarantee full text restoration or semantic understanding across all manuscript styles or handwriting variations.
 
 *Mathematics · Anthropic Claude Opus 5.6*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.07900v1) (Official)
+
+#### 2026-12-26｜Does the largest coordinate uniquely determine a positive integer solution for n ≥ 3 and sufficiently large k?
+
+Hexagon reports: For each n ≥ 3 and all sufficiently large integers k, the largest coordinate determines a positive integer solution of the equation \sum_i x_i^2 + k \sum_i \prod_{j\ne i} x_j = n(k+1) \prod_i x_i up to permutation. This proves a key case of the generalized Markov uniqueness conjecture.
+
+> **Limits：** The result holds only for sufficiently large k, without specifying the exact threshold; it establishes existence of a solution determined by the largest coordinate, but does not confirm uniqueness or completeness of all solutions.
+
+*Mathematics · GPT-6.3-Pro*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.08578v1) (Official)
+
+#### 2026-12-26｜Does Langton's ant have initial configurations that avoid entering the periodic 104-step highway?
+
+Hexagon reports: Two initial configurations with nine and seventeen black squares are found such that Langton's ant never enters the periodic 104-step highway and instead traces an unbounded expanding square spiral. Non-periodicity of the turn sequence is verified via finite folding certificates in Python and formally proven from scratch in Lean 4.20.0 without 'sorry' or 'native_decide'. A search over 6.6×10¹⁰ boards with eight squares and 15,140,616,345 four-square starts found no smaller configuration avoiding the highway, but neither search proves that no smaller one exists.
+
+> **Limits：** The searches are limited in scope and do not prove the non-existence of smaller configurations. All proofs rely on formal verification in Lean 4.20.0 and are not independently peer-reviewed in the mathematical sense.
+
+*Mathematics · Claude, Google Antigravity, Lean 4.20.0*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.08547v1) (Official)
 

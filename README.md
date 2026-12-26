@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 371 条，覆盖 1956–2026。Currently 371 entries, 1956–2026.
+当前 374 条，覆盖 1956–2026。Currently 374 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,11 +33,11 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 203 |
+| [2026](TIMELINE.md#2026) | 206 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 150 |
+| 数学 / Mathematics | 153 |
 | 算法与软件 / Algorithms & software | 67 |
 | 博弈 / Games | 29 |
 | 医学 / Medicine | 23 |
@@ -55,6 +55,8 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 - 2026-12-26｜在正则双部多重图上，是否存在一个关于同时基复制的二次上界？
 - 2026-12-26｜AI能否从1497年手稿中准确识别并复原关键文本片段？
+- 2026-12-26｜对于n≥3和足够大的整数k，最大坐标是否能唯一确定一个正整数解？
+- 2026-12-26｜是否存在不进入周期104步高速公路的Langton蚂蚁初始配置？
 - 2026-12-25｜是否存在一个在刚体运动下对Cook猜想构成反例的 tame unknot？
 - 2026-12-25｜是否每个共器（coherator）的模型都是严格测试范畴？
 - 2026-12-25｜Dexter上理想与现代Tamari区间之间的猜想是否成立？
@@ -63,8 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-24｜是否存在一个不包含k个凸位置点的平面点集，其点数不超过\binom{k-1}{2}+1？
 - 2026-12-24｜AI能否在不依赖外部库的情况下，通过形式化证明构造欧拉定理、费马小定理和威尔逊定理？
 - 2026-12-24｜有限布尔代数的原子分解与石表示定理是否成立？
-- 2026-12-24｜有限集上的有限矩阵族中，Rado-Edmonds贪心算法定理是否成立？
-- 2026-12-24｜在特征至少为3的量子特征下，对齐型KLR代数的不可约模是否没有自扩张？
 
 ## 仓库结构 / Structure
 
