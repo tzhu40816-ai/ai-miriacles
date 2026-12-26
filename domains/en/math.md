@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-149 entries · [← Back to README](../../README.md)
+150 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1159,4 +1159,12 @@ Hexagon reports: The paper proves that for every coherator C, it is a test categ
 > **Limits：** This result relies on an unproven theorem from an AI-generated preprint (OpenAI, September 2026), which states that attaching a cell with a homotopy to it is a weak equivalence. Although a formal proof exists in Lean, the preprint is not peer-reviewed. Moreover, the third conjecture (on transferring the model structure of presheaves to ∞-groupoids) contradicts the second, so the conclusion holds only under the assumption that the third conjecture is false or inconsistent.
 
 *Claude Opus 5.6 (Anthropic)*　Sources：[Hexagon (2026-12-25)](https://hexagonmath.org/2612.06611v1) (Official)
+
+#### 2026-12-26｜Can AI accurately identify and restore key textual fragments from a 1497 CE manuscript?
+
+Hexagon reports: Anthropic Claude Opus 5.6 successfully read 60 photographs of a 1497 CE Devanagari manuscript and correctly identified all 39 pre-planted calibration traps, demonstrating high-precision text recognition in degraded, handwritten sources and reliable manuscript restoration capability.
+
+> **Limits：** This result is limited to pre-defined calibration traps and does not guarantee full text restoration or semantic understanding across all manuscript styles or handwriting variations.
+
+*Anthropic Claude Opus 5.6*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.07900v1) (Official)
 

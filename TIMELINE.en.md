@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-369 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+370 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2767,4 +2767,12 @@ Hexagon reports: This work proves that for all $ a \geq 2 $, no universal partia
 > **Limits：** This result applies only to specific $ (n,d) $ combinations and is based on finite case analysis around constant words. Its generalizability to all $ n $ and $ d $ remains unproven and requires further investigation.
 
 *Algorithms & software · Claude*　Sources：[Hexagon (2026-12-25)](https://hexagonmath.org/2612.07891v1) (Official)
+
+#### 2026-12-26｜Can AI accurately identify and restore key textual fragments from a 1497 CE manuscript?
+
+Hexagon reports: Anthropic Claude Opus 5.6 successfully read 60 photographs of a 1497 CE Devanagari manuscript and correctly identified all 39 pre-planted calibration traps, demonstrating high-precision text recognition in degraded, handwritten sources and reliable manuscript restoration capability.
+
+> **Limits：** This result is limited to pre-defined calibration traps and does not guarantee full text restoration or semantic understanding across all manuscript styles or handwriting variations.
+
+*Mathematics · Anthropic Claude Opus 5.6*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.07900v1) (Official)
 
