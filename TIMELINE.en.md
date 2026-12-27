@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-376 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+379 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2823,4 +2823,28 @@ Hexagon reports: Two initial configurations with nine and seventeen black square
 > **Limits：** The searches are limited in scope and do not prove the non-existence of smaller configurations. All proofs rely on formal verification in Lean 4.20.0 and are not independently peer-reviewed in the mathematical sense.
 
 *Mathematics · Claude, Google Antigravity, Lean 4.20.0*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.08547v1) (Official)
+
+#### 2026-12-27｜Does a counterexample to Lyubich’s pinching lemma for Jordan curves exist?
+
+Hexagon reports: In a fixed round annulus, we construct Jordan curves of vanishing width with uniformly positive modulus on both sides. As two points coalesce, each arc between them retains asymptotically the full diameter of the curve. In the Hausdorff limit, the curve becomes a circle with arcs overlapping along a semicircle. This construction directly refutes Lemma A.3 of Lyubich as stated, showing it does not hold in general.
+
+> **Limits：** The counterexample is based on AI-generated construction and formal verification in Lean 4.37.0. Its mathematical rigor depends on the formal proof, but the result has not undergone peer review. OpenAI Codex contributed to estimates, manuscript drafting, figures, and proofs, though the extent of its role in mathematical reasoning remains unspecified. The result only refutes Lemma A.3 as stated and does not constitute a general refutation of Lyubich’s original theory.
+
+*Mathematics · OpenAI Codex*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.08937v1) (Official)
+
+#### 2026-12-27｜Does every finite set of points in general position without a convex $k$-gon fail to be divided into two sets without a convex $(k-1)$-gon for $k \ge 6$?
+
+Hexagon reports: This work proves that for all $k \ge 6$, no finite set of points in general position without a convex $k$-gon can be partitioned into two subsets each without a convex $(k-1)$-gon. Specifically, for $k=6$, a 16-point counterexample is constructed; for $k=7$, a 32-point counterexample is given where random partitioning fails with probability exceeding $1/2$, and the best possible probability of containing a point is $4765/9542$. A computer proof confirms that 16 points is the minimal size for $k=6$.
+
+> **Limits：** This result applies only to point sets in the plane with no three collinear, and relies on AI-generated constructions and computer verification. It has not been understood or peer-reviewed by any human, so its reliability depends on the correctness and completeness of the AI computations.
+
+*Algorithms & software · GPT-6 Codex, GPT-6.3 Astra, Claude Opus 5.6, Claude Fable*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.08913v1) (Official)
+
+#### 2026-12-27｜Is three the smallest alphabet size for which a palindromic primitive substitution subshift fails to have an extended class P generator on the same alphabet?
+
+Hexagon reports: It is proven that for an alphabet size of three, there exists a palindromic primitive substitution subshift that fails to have an extended class P generator on the same alphabet. This establishes three as the minimal alphabet size for such a failure, confirmed via formal verification in Lean 4.
+
+> **Limits：** This result applies only to palindromic primitive substitution subshifts on the same alphabet. It does not extend to non-palindromic systems, non-substitution systems, or general subshifts.
+
+*Mathematics · Claude*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.08924v1) (Official)
 

@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-154 entries · [← Back to README](../../README.md)
+156 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1199,4 +1199,20 @@ Hexagon reports: Two initial configurations with nine and seventeen black square
 > **Limits：** The searches are limited in scope and do not prove the non-existence of smaller configurations. All proofs rely on formal verification in Lean 4.20.0 and are not independently peer-reviewed in the mathematical sense.
 
 *Claude, Google Antigravity, Lean 4.20.0*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.08547v1) (Official)
+
+#### 2026-12-27｜Does a counterexample to Lyubich’s pinching lemma for Jordan curves exist?
+
+Hexagon reports: In a fixed round annulus, we construct Jordan curves of vanishing width with uniformly positive modulus on both sides. As two points coalesce, each arc between them retains asymptotically the full diameter of the curve. In the Hausdorff limit, the curve becomes a circle with arcs overlapping along a semicircle. This construction directly refutes Lemma A.3 of Lyubich as stated, showing it does not hold in general.
+
+> **Limits：** The counterexample is based on AI-generated construction and formal verification in Lean 4.37.0. Its mathematical rigor depends on the formal proof, but the result has not undergone peer review. OpenAI Codex contributed to estimates, manuscript drafting, figures, and proofs, though the extent of its role in mathematical reasoning remains unspecified. The result only refutes Lemma A.3 as stated and does not constitute a general refutation of Lyubich’s original theory.
+
+*OpenAI Codex*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.08937v1) (Official)
+
+#### 2026-12-27｜Is three the smallest alphabet size for which a palindromic primitive substitution subshift fails to have an extended class P generator on the same alphabet?
+
+Hexagon reports: It is proven that for an alphabet size of three, there exists a palindromic primitive substitution subshift that fails to have an extended class P generator on the same alphabet. This establishes three as the minimal alphabet size for such a failure, confirmed via formal verification in Lean 4.
+
+> **Limits：** This result applies only to palindromic primitive substitution subshifts on the same alphabet. It does not extend to non-palindromic systems, non-substitution systems, or general subshifts.
+
+*Claude*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.08924v1) (Official)
 

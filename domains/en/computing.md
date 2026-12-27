@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-68 entries · [← Back to README](../../README.md)
+69 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -535,4 +535,12 @@ Hexagon reports: For each rational number between 1 and 2, Bukh and Conlon const
 > **Limits：** The proof relies on a constructive modification of random walk sampling and is valid only under the assumption that non-root nodes form a linear forest. The validity is conditional on the structure of the tree; while finite checks and audits are provided, the asymptotic arguments are not fully verified from first principles.
 
 *Hexagon*　Sources：[Hexagon (2026-12-26)](https://hexagonmath.org/2612.08671v1) (Official)
+
+#### 2026-12-27｜Does every finite set of points in general position without a convex $k$-gon fail to be divided into two sets without a convex $(k-1)$-gon for $k \ge 6$?
+
+Hexagon reports: This work proves that for all $k \ge 6$, no finite set of points in general position without a convex $k$-gon can be partitioned into two subsets each without a convex $(k-1)$-gon. Specifically, for $k=6$, a 16-point counterexample is constructed; for $k=7$, a 32-point counterexample is given where random partitioning fails with probability exceeding $1/2$, and the best possible probability of containing a point is $4765/9542$. A computer proof confirms that 16 points is the minimal size for $k=6$.
+
+> **Limits：** This result applies only to point sets in the plane with no three collinear, and relies on AI-generated constructions and computer verification. It has not been understood or peer-reviewed by any human, so its reliability depends on the correctness and completeness of the AI computations.
+
+*GPT-6 Codex, GPT-6.3 Astra, Claude Opus 5.6, Claude Fable*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.08913v1) (Official)
 
