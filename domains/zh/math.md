@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 156 条 · [← 返回 README](../../README.md)
+共 159 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -1160,6 +1160,22 @@ Hexagon：该研究构造了一个具有正三维勒贝格测度的 tame unknot�
 
 *OpenAI ChatGPT 6.1 Sol; OpenAI ChatGPT 6 Astra*　来源：[Hexagon (2026-12-25)](https://hexagonmath.org/2612.07652v1) (官方)
 
+#### 2026-12-25｜在有限Galois扩张中是否存在非负光滑替代函数？
+
+OpenAI：该研究在有限Galois扩张的实光滑函数上构造了一个非负光滑替代函数，其支持集位于 $I \times G$ 内。该函数在零点处的傅里叶矩阵与对应表示的函数在乘性阶数 $m$ 处一致至 $m-1$ 阶，且可指定指数衰减率。这一结果为Artin L-函数的正插值提供了构造性工具，是Artin正则性与L-函数解析性质的重要进展。
+
+> **边界：** 该结果仅在有限Galois扩张的实光滑函数框架下成立，未涉及无限处或非Galois情形。其构造依赖于特定的插值理论，且未证明在所有Galois群或所有特征下均成立。
+
+*OpenAI*　来源：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/README.md) (官方)
+
+#### 2026-12-25｜在数域上的阿贝尔簇的等变 Birch 和 Swinnerton-Dyer 猜想是否成立？
+
+OpenAI：OpenAI 在 2026 年 12 月 25 日的论文中证明，对于一个数域上的阿贝尔簇和一个有限的伽罗瓦扩张，每个不可约 Artin 变换在 s=1 处的阶等于其在复化 Mordell–Weil 群中的表示重数。该结果为等变 Birch 和 Swinnerton-Dyer 猜想提供了关键的结构性支持，但未完全解决所有部分，特别是关于相位和积分等变 Tamagawa 数猜想的通用公式仍开放。
+
+> **边界：** 该结果仅在特定条件下成立，未涵盖所有伽罗瓦表示或所有阿贝尔簇，且关于相位和等变 Tamagawa 数的通用公式尚未解决。
+
+*OpenAI*　来源：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/README.md) (官方)
+
 #### 2026-12-25｜是否每个共器（coherator）的模型都是严格测试范畴？
 
 Hexagon：该研究证明了对于任意共器C，其满足测试范畴的性质，且弱等价的定义通过范畴元素的映射C/X → C/Y来刻画，从而在Grothendieck的∞-群oids理论中实现了对同伦假设的推导。这一结果支持了Maltsiniotis在2007年提出的前两个猜想，并表明在所有共器上，同伦假设成立，包括Grothendieck在致Quillen信中提到的更广义的算子类。
@@ -1207,6 +1223,14 @@ Hexagon：在固定的圆形环域中，构造出一条宽度趋于零但两侧�
 > **边界：** 该反例基于AI生成的构造与形式化验证，其数学严谨性依赖于Lean 4.37.0的正式化证明，但未经过同行评审。AI工具OpenAI Codex参与了估计、文稿撰写、绘图及证明推导，但未明确说明其在数学推导中的具体贡献程度，且该结果仅针对引理A.3的特定陈述，不构成对Lyubich原始理论的全面否定。
 
 *OpenAI Codex*　来源：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.08937v1) (官方)
+
+#### 2026-12-27｜是否存在反例长度的有限集合，其最小元素在整除意义下有显式上界？
+
+Hexagon：该研究证明，若存在违反Borwein–Choi猜想的Littlewood多项式，其长度构成一个有限的倍数集合的并集，并给出了这些集合中最小元素在整除意义下的显式上界。这表明所有可能的反例长度是有限可枚举的，从而为彻底解决该猜想提供了可操作的路径。
+
+> **边界：** 该结果尚未经过独立验证，且依赖于AI工具（如OpenAI Codex）在数学推导和代码编写中的显著贡献。论文明确指出证明仍需独立验证，因此该结论的可靠性尚未被数学界广泛接受。
+
+*OpenAI Codex*　来源：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.09164v1) (官方)
 
 #### 2026-12-27｜三字母是否是相同字母类P生成失败的最小阈值？
 

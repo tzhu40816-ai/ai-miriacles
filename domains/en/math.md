@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-156 entries · [← Back to README](../../README.md)
+159 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1160,6 +1160,22 @@ Hexagon reports: This work constructs a tame unknot with positive three-dimensio
 
 *OpenAI ChatGPT 6.1 Sol; OpenAI ChatGPT 6 Astra*　Sources：[Hexagon (2026-12-25)](https://hexagonmath.org/2612.07652v1) (Official)
 
+#### 2026-12-25｜Does a nonnegative smooth replacement exist in a finite Galois extension of ℚ?
+
+OpenAI reports: The paper constructs a nonnegative smooth replacement supported in $I \times G$ for a finite Galois extension of $\mathbb{Q}$ with group $G$. At every zero of multiplicity $m$ of a completed irreducible Artin $L$-function, the Fourier matrices of the two functions in the corresponding representation agree through order $m-1$. An exponential rate of decay for the replacement and all its derivatives can be prescribed. This provides a constructive approach to positive interpolation in Artin holomorphy, a key step toward understanding the analytic properties of Artin $L$-functions.
+
+> **Limits：** This result is restricted to finite Galois extensions of $\mathbb{Q}$ with real smooth functions and does not extend to infinite places or non-Galois settings. The construction relies on a specific interpolation framework and has not been verified for all Galois groups or all number fields.
+
+*OpenAI*　Sources：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/README.md) (Official)
+
+#### 2026-12-25｜Does the equivariant Birch and Swinnerton-Dyer conjecture hold for abelian varieties over number fields under Artin twists?
+
+OpenAI reports: OpenAI's paper from December 25, 2026, proves that for an abelian variety over a number field and a finite Galois extension, the order at s=1 of each irreducible Artin twist equals the multiplicity of the representation in the complexified Mordell–Weil group over the extension. This provides a key structural support for the equivariant Birch and Swinnerton-Dyer conjecture, though the general arithmetic formula for the phase and the integral equivariant Tamagawa number conjecture remains open.
+
+> **Limits：** The result holds under specific conditions and does not cover all Galois representations or all abelian varieties; the general arithmetic formula for the phase and the integral equivariant Tamagawa number conjecture remains unresolved.
+
+*OpenAI*　Sources：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/README.md) (Official)
+
 #### 2026-12-25｜Are all coherators strictly test categories?
 
 Hexagon reports: The paper proves that for every coherator C, it is a test category, and a map X→Y of ∞-groupoids is a weak equivalence if and only if the functor C/X → C/Y of categories of elements is a weak equivalence. This establishes the homotopy hypothesis for all coherators, including the broader class of arities in Grothendieck's letter to Quillen. The result supports Maltsiniotis's first two conjectures and confirms the homotopy hypothesis universally across coherators.
@@ -1207,6 +1223,14 @@ Hexagon reports: In a fixed round annulus, we construct Jordan curves of vanishi
 > **Limits：** The counterexample is based on AI-generated construction and formal verification in Lean 4.37.0. Its mathematical rigor depends on the formal proof, but the result has not undergone peer review. OpenAI Codex contributed to estimates, manuscript drafting, figures, and proofs, though the extent of its role in mathematical reasoning remains unspecified. The result only refutes Lemma A.3 as stated and does not constitute a general refutation of Lyubich’s original theory.
 
 *OpenAI Codex*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.08937v1) (Official)
+
+#### 2026-12-27｜Does the set of counterexample lengths for the Borwein–Choi conjecture have a finite union of multiplicative sets with explicit bounds on minimal elements under divisibility?
+
+Hexagon reports: The study proves that if counterexamples to the Borwein–Choi conjecture exist, their lengths form a finite union of sets of multiples, and provides an explicit upper bound on the minimal elements under divisibility. This implies that all possible counterexample lengths are finite and enumerable, offering a constructive path toward resolving the conjecture.
+
+> **Limits：** The result has not been independently verified, and relies significantly on AI tools (such as OpenAI Codex) in mathematical derivations and code generation. The paper explicitly states that the proofs await independent verification, so the reliability of this conclusion is not yet established by the broader mathematical community.
+
+*OpenAI Codex*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.09164v1) (Official)
 
 #### 2026-12-27｜Is three the smallest alphabet size for which a palindromic primitive substitution subshift fails to have an extended class P generator on the same alphabet?
 
