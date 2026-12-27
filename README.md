@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 386 条，覆盖 1956–2026。Currently 386 entries, 1956–2026.
+当前 389 条，覆盖 1956–2026。Currently 389 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,11 +33,11 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 218 |
+| [2026](TIMELINE.md#2026) | 221 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 163 |
+| 数学 / Mathematics | 166 |
 | 算法与软件 / Algorithms & software | 69 |
 | 博弈 / Games | 29 |
 | 医学 / Medicine | 23 |
@@ -54,17 +54,17 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 ## 最近新增 / Most recent
 
 - 2026-12-27｜是否存在对Lyubich关于Jordan曲线的紧缩引理的反例？
+- 2026-12-27｜在瑞曼1860年单激波情形证明中是否存在一个错误的不等式？
 - 2026-12-27｜是否存在反例长度的有限集合，其最小元素在整除意义下有显式上界？
 - 2026-12-27｜Bermond的猜想是否在笛卡尔积图中被证明成立？
 - 2026-12-27｜是否存在一个有限点集，其不含凸k边形，却无法被划分为两个不含凸(k-1)边形的子集？
 - 2026-12-27｜随机Cayley行走中有限群混合时间的上界是什么？
+- 2026-12-27｜自由重排的科姆洛斯猜想是否成立？
 - 2026-12-27｜三字母是否是相同字母类P生成失败的最小阈值？
 - 2026-12-26｜在正则双部多重图上，是否存在一个关于同时基复制的二次上界？
 - 2026-12-26｜AI能否从1497年手稿中准确识别并复原关键文本片段？
 - 2026-12-26｜是否存在有限立方图的2-均质着色中，其顶点着色数不超过4？
 - 2026-12-26｜Bukh–Conlon猜想中关于非根节点构成线性森林的树的有理指数是否成立？
-- 2026-12-26｜对于n≥3和足够大的整数k，最大坐标是否能唯一确定一个正整数解？
-- 2026-12-26｜是否存在不进入周期104步高速公路的Langton蚂蚁初始配置？
 
 ## 仓库结构 / Structure
 

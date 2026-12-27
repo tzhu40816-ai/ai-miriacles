@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-163 entries · [← Back to README](../../README.md)
+166 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1200,6 +1200,14 @@ OpenAI reports: For the rank-two elliptic curve E of conductor 389, its rank-zer
 
 *OpenAI*　Sources：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-III-Periods-heights-and-regulators-December-25-2026/README.md) (Official)
 
+#### 2026-12-25｜Does the order of vanishing of the L-function of an abelian variety over a number field at s=1 equal the rank of its rational points group?
+
+OpenAI reports: OpenAI's paper from December 25, 2026 proves that for every abelian variety A over a number field K, the order of vanishing of L(A/K,s) at s=1 equals the rank r of A(K). The Birch and Swinnerton-Dyer formula gives the value of L^{(r)}(A/K,1)/r!. This establishes a direct equivalence between the order of vanishing of the L-function and the rank of rational points, a central part of the Birch and Swinnerton-Dyer conjecture.
+
+> **Limits：** This result applies only to abelian varieties over number fields and does not cover all abelian varieties or all number fields. The proof relies on the earlier result of finiteness of the Tate–Shafarevich group and has not been fully verified across all number fields.
+
+*OpenAI research model*　Sources：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/README.md) (Official)
+
 #### 2026-12-26｜Can AI accurately identify and restore key textual fragments from a 1497 CE manuscript?
 
 Hexagon reports: Anthropic Claude Opus 5.6 successfully read 60 photographs of a 1497 CE Devanagari manuscript and correctly identified all 39 pre-planted calibration traps, demonstrating high-precision text recognition in degraded, handwritten sources and reliable manuscript restoration capability.
@@ -1240,6 +1248,14 @@ Hexagon reports: In a fixed round annulus, we construct Jordan curves of vanishi
 
 *OpenAI Codex*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.08937v1) (Official)
 
+#### 2026-12-27｜Does a false inequality exist in Riemann's 1860 proof of the one-shock case?
+
+Hexagon reports: We prove that for every pressure law with positive, continuous, nondecreasing derivative and every pair of distinct positive densities, a squared inequality in Riemann's 1860 treatment of the one-shock case fails on a nontrivial interval of admissible velocity differences. This interval is determined exactly, and a sharp lower bound for the ratio of its endpoints is given.
+
+> **Limits：** The result is based on mathematical analysis, but the paper is not peer-reviewed, and the text is a mix of human and AI writing. Independent verification of the core argument remains pending.
+
+*Hexagon*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.09640v1) (Official)
+
 #### 2026-12-27｜Does the set of counterexample lengths for the Borwein–Choi conjecture have a finite union of multiplicative sets with explicit bounds on minimal elements under divisibility?
 
 Hexagon reports: The study proves that if counterexamples to the Borwein–Choi conjecture exist, their lengths form a finite union of sets of multiples, and provides an explicit upper bound on the minimal elements under divisibility. This implies that all possible counterexample lengths are finite and enumerable, offering a constructive path toward resolving the conjecture.
@@ -1263,6 +1279,14 @@ Hexagon reports: This work provides a self-contained proof of the upper bound in
 > **Limits：** The result relies on the construction of the opposite-parity Poisson coupling and holds only under specific conditions (e.g., n ≤ 2^d). It has not been independently verified by human mathematicians. While AI tools (OpenAI Astra 6.3) assisted in proof exploration, drafting, and verification scripting, the core mathematical reasoning is grounded in human-understandable group-theoretic structures and is not fully independent of human input.
 
 *OpenAI Astra 6.3*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.09397v1) (Official)
+
+#### 2026-12-27｜Is the Freely Reordered Komlós Conjecture True?
+
+Hexagon reports: This paper proves the Freely Reordered Komlós Conjecture is true: for any finite sequence of vectors in the Euclidean unit ball, there exists a permutation and a signing such that every signed prefix sum has ℓ∞-norm at most 10⁹, independently of dimension and sequence length.
+
+> **Limits：** The result relies on counterexamples from prior work, and while the paper is verified using AI tools, the high-level approach and key insights are attributed to human authors. The AI did not generate the full proof from scratch or independently verify the entire argument from first principles.
+
+*Hexagon*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.09639v1) (Official)
 
 #### 2026-12-27｜Is three the smallest alphabet size for which a palindromic primitive substitution subshift fails to have an extended class P generator on the same alphabet?
 
