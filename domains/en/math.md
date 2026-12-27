@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-159 entries · [← Back to README](../../README.md)
+163 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1184,6 +1184,22 @@ Hexagon reports: The paper proves that for every coherator C, it is a test categ
 
 *Claude Opus 5.6 (Anthropic)*　Sources：[Hexagon (2026-12-25)](https://hexagonmath.org/2612.06611v1) (Official)
 
+#### 2026-12-25｜Does a finite test exist to certify that specified points on an abelian variety over a number field span $A(k)\otimes_{\mathbb Z}\mathbb Q$?
+
+OpenAI reports: OpenAI proposes a finite test based on comparing the orders of Selmer groups modulo Kummer classes at consecutive levels $p^m$. Equality of these orders at two consecutive levels certifies that the specified points span $A(k)\otimes_{\mathbb Z}\mathbb Q$. This method relies on the finiteness of the Tate–Shafarevich group, which guarantees eventual success of the test.
+
+> **Limits：** This result applies only to abelian varieties over number fields and relies on the assumption of finiteness of the Tate–Shafarevich group, which has not been fully verified across all number fields. The implementation depends on finite descent and local comparisons, and has not been universally validated.
+
+*OpenAI*　Sources：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-II-Comparison-to-Galois-cohomology-December-25-2026/README.md) (Official)
+
+#### 2026-12-25｜Do geometrically isomorphic abelian surface pairs over ℚ admit non-zero rational homomorphisms?
+
+OpenAI reports: For the rank-two elliptic curve E of conductor 389, its rank-zero twist E₀ by −2 and rank-one twist E₁ by −1 yield geometrically isomorphic surfaces E×E₀ and E₁². Despite this geometric isomorphism, every rational homomorphism between them over ℚ is zero. This demonstrates that geometric isomorphism does not imply rational homomorphism, providing a counterexample to the naive expectation that isomorphic varieties share the same rational structure, and thus offers insight into the arithmetic subtleties underlying the Birch and Swinnerton-Dyer conjecture.
+
+> **Limits：** This result is specific to the elliptic curve of conductor 389 and its twists; it does not generalize to all elliptic curves or abelian varieties over number fields. The conclusion relies on specific algebraic constructions and finite-dimensional structures, and has not been broadly validated or incorporated into standard number-theoretic frameworks.
+
+*OpenAI*　Sources：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-III-Periods-heights-and-regulators-December-25-2026/README.md) (Official)
+
 #### 2026-12-26｜Can AI accurately identify and restore key textual fragments from a 1497 CE manuscript?
 
 Hexagon reports: Anthropic Claude Opus 5.6 successfully read 60 photographs of a 1497 CE Devanagari manuscript and correctly identified all 39 pre-planted calibration traps, demonstrating high-precision text recognition in degraded, handwritten sources and reliable manuscript restoration capability.
@@ -1231,6 +1247,22 @@ Hexagon reports: The study proves that if counterexamples to the Borwein–Choi 
 > **Limits：** The result has not been independently verified, and relies significantly on AI tools (such as OpenAI Codex) in mathematical derivations and code generation. The paper explicitly states that the proofs await independent verification, so the reliability of this conclusion is not yet established by the broader mathematical community.
 
 *OpenAI Codex*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.09164v1) (Official)
+
+#### 2026-12-27｜Does Bermond's conjecture on Hamilton cycle decomposition of Cartesian products hold?
+
+Hexagon reports: On December 27, 2026, the preprint on Hexagon math reports that Leandre Rutz guided OpenAI Codex (GPT 6.3 Astra) in proving Bermond's 1978 conjecture: if finite simple undirected graphs G and H have their edges partitioned into r and s Hamilton cycles respectively (r, s ≥ 1), then their Cartesian product decomposes into r + s edge-disjoint Hamilton cycles. This result is self-contained and formally verified in Lean 4, and independently checked by proof assistants.
+
+> **Limits：** The proof relies on AI-generated mathematical construction, though the problem selection and overall strategy were proposed and critically reviewed by a human (Leandre Rutz). The work has not undergone peer review, but formal verification in Lean 4 provides strong evidence of correctness.
+
+*OpenAI GPT 6.3 Astra*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.09444v1) (Official)
+
+#### 2026-12-27｜What is the upper bound for the mixing time of random Cayley walks on finite groups under Wilson's conjecture?
+
+Hexagon reports: This work provides a self-contained proof of the upper bound in Wilson's 1997 mixing conjecture for arbitrary finite groups. Using an opposite-parity Poisson coupling, it establishes that the mixing time of random Cayley walks with k independent uniform elements satisfies the upper bound. For n ≤ 2^d and k - d → ∞, the bound is sharp at the maximal elementary abelian 2-quotient, and the groups achieving the threshold are classified. Continuous-time relative-entropy profiles are governed by the Lambert-W constant.
+
+> **Limits：** The result relies on the construction of the opposite-parity Poisson coupling and holds only under specific conditions (e.g., n ≤ 2^d). It has not been independently verified by human mathematicians. While AI tools (OpenAI Astra 6.3) assisted in proof exploration, drafting, and verification scripting, the core mathematical reasoning is grounded in human-understandable group-theoretic structures and is not fully independent of human input.
+
+*OpenAI Astra 6.3*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.09397v1) (Official)
 
 #### 2026-12-27｜Is three the smallest alphabet size for which a palindromic primitive substitution subshift fails to have an extended class P generator on the same alphabet?
 

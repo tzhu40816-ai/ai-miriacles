@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 159 条 · [← 返回 README](../../README.md)
+共 163 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -1184,6 +1184,22 @@ Hexagon：该研究证明了对于任意共器C，其满足测试范畴的性质
 
 *Claude Opus 5.6 (Anthropic)*　来源：[Hexagon (2026-12-25)](https://hexagonmath.org/2612.06611v1) (官方)
 
+#### 2026-12-25｜是否存在一个有限测试，可以验证数域上阿贝尔簇上指定点是否张成 $A(k)\otimes_{\mathbb Z}\mathbb Q$？
+
+OpenAI：OpenAI 提出了一种基于 Selmer 组模去 Kummer 类的有限测试方法，通过在连续幂次 $p^m$ 上比较 Selmer 族的阶数，当两个连续层级的商阶数相等时，可判定这些点张成 $A(k)\otimes_{\mathbb Z}\mathbb Q$。该方法依赖于 Tate–Shafarevich 群的有限性，确保最终测试会成功通过。
+
+> **边界：** 该结果仅适用于数域上的阿贝尔簇，且依赖于 Tate–Shafarevich 群的有限性，后者在未被完全验证的条件下仍需假设成立；测试过程中的具体实现依赖于有限下降和局部比较，尚未在所有数域上被验证。
+
+*OpenAI*　来源：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-II-Comparison-to-Galois-cohomology-December-25-2026/README.md) (官方)
+
+#### 2026-12-25｜几何同构的椭圆曲线乘积表面之间是否存在非零的有理映射？
+
+OpenAI：在对数为2的椭圆曲线E（导数为389）进行零秩和一秩的二次扭曲后，其乘积表面E×E₀和E₁²在几何上是同构的，但所有定义在ℚ上的有理映射均为零。这一结果表明，即使两个表面在几何上等价，其有理结构仍可能完全不同，从而为 Birch and Swinnerton-Dyer 猜想中关于周期与高度关系的深层结构提供了反例。
+
+> **边界：** 该结果仅针对特定导数为389的椭圆曲线及其扭曲，未推广至所有椭圆曲线或所有数域上的阿贝尔簇。其结论依赖于具体构造和有限维代数结构，尚未被广泛验证或纳入标准数论框架。
+
+*OpenAI*　来源：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-III-Periods-heights-and-regulators-December-25-2026/README.md) (官方)
+
 #### 2026-12-26｜AI能否从1497年手稿中准确识别并复原关键文本片段？
 
 Hexagon：Anthropic Claude Opus 5.6 成功从60张1497年手稿的图像中读取内容，成功识别并复原了全部39个预先设置的校验陷阱，表明其在低质量、模糊手写文本中的文本识别能力达到高精度水平，具备可靠的手稿复原能力。
@@ -1231,6 +1247,22 @@ Hexagon：该研究证明，若存在违反Borwein–Choi猜想的Littlewood多�
 > **边界：** 该结果尚未经过独立验证，且依赖于AI工具（如OpenAI Codex）在数学推导和代码编写中的显著贡献。论文明确指出证明仍需独立验证，因此该结论的可靠性尚未被数学界广泛接受。
 
 *OpenAI Codex*　来源：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.09164v1) (官方)
+
+#### 2026-12-27｜Bermond的猜想是否在笛卡尔积图中被证明成立？
+
+Hexagon：在2026年12月27日，Hexagon数学预印本中，Leandre Rutz指导OpenAI Codex（GPT 6.3 Astra）提出并证明了Bermond于1978年提出的猜想：若两个有限简单无向图G和H的边分别可划分为r和s个哈密顿圈（r, s ≥ 1），则它们的笛卡尔积图可以被分解为r + s个边不相交的哈密顿圈。该结果是完全自洽的，并已用Lean 4形式化验证，且被独立证明检查器确认。
+
+> **边界：** 该证明依赖于AI生成的数学构造，尽管核心论证由AI完成，但问题选择和整体策略由人类（Leandre Rutz）提出并审查，且其理解与验证过程被明确记录。目前尚无同行评审，但形式化验证提供了强证据支持。
+
+*OpenAI GPT 6.3 Astra*　来源：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.09444v1) (官方)
+
+#### 2026-12-27｜随机Cayley行走中有限群混合时间的上界是什么？
+
+Hexagon：该研究在任意有限群G中，对Wilson于1997年提出的混合猜想（Conjecture 7）的上界进行了自包含证明。通过使用反奇性泊松耦合（opposite-parity Poisson coupling），证明了在任意有限群中，k个独立均匀元素的随机Cayley行走的混合时间满足上界，且在n ≤ 2^d且k - d → ∞时，该上界在最大初等阿贝尔2-商处达到精确极值，同时分类了达到阈值的群，并推导出连续时间相对熵曲线由Lambert-W常数控制。
+
+> **边界：** 该结果依赖于反奇性泊松耦合的构造，且在特定参数下（如n ≤ 2^d）才成立，未在所有群结构中普遍验证。AI工具（OpenAI Astra 6.3）参与了证明探索、草稿撰写和验证脚本编写，但核心数学推导仍基于人类数学直觉与结构分析，未经过独立人类验证。
+
+*OpenAI Astra 6.3*　来源：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.09397v1) (官方)
 
 #### 2026-12-27｜三字母是否是相同字母类P生成失败的最小阈值？
 

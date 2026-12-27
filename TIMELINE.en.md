@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-382 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+386 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2792,6 +2792,22 @@ Hexagon reports: This work proves that for all $ a \geq 2 $, no universal partia
 
 *Algorithms & software · Claude*　Sources：[Hexagon (2026-12-25)](https://hexagonmath.org/2612.07891v1) (Official)
 
+#### 2026-12-25｜Does a finite test exist to certify that specified points on an abelian variety over a number field span $A(k)\otimes_{\mathbb Z}\mathbb Q$?
+
+OpenAI reports: OpenAI proposes a finite test based on comparing the orders of Selmer groups modulo Kummer classes at consecutive levels $p^m$. Equality of these orders at two consecutive levels certifies that the specified points span $A(k)\otimes_{\mathbb Z}\mathbb Q$. This method relies on the finiteness of the Tate–Shafarevich group, which guarantees eventual success of the test.
+
+> **Limits：** This result applies only to abelian varieties over number fields and relies on the assumption of finiteness of the Tate–Shafarevich group, which has not been fully verified across all number fields. The implementation depends on finite descent and local comparisons, and has not been universally validated.
+
+*Mathematics · OpenAI*　Sources：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-II-Comparison-to-Galois-cohomology-December-25-2026/README.md) (Official)
+
+#### 2026-12-25｜Do geometrically isomorphic abelian surface pairs over ℚ admit non-zero rational homomorphisms?
+
+OpenAI reports: For the rank-two elliptic curve E of conductor 389, its rank-zero twist E₀ by −2 and rank-one twist E₁ by −1 yield geometrically isomorphic surfaces E×E₀ and E₁². Despite this geometric isomorphism, every rational homomorphism between them over ℚ is zero. This demonstrates that geometric isomorphism does not imply rational homomorphism, providing a counterexample to the naive expectation that isomorphic varieties share the same rational structure, and thus offers insight into the arithmetic subtleties underlying the Birch and Swinnerton-Dyer conjecture.
+
+> **Limits：** This result is specific to the elliptic curve of conductor 389 and its twists; it does not generalize to all elliptic curves or abelian varieties over number fields. The conclusion relies on specific algebraic constructions and finite-dimensional structures, and has not been broadly validated or incorporated into standard number-theoretic frameworks.
+
+*Mathematics · OpenAI*　Sources：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-III-Periods-heights-and-regulators-December-25-2026/README.md) (Official)
+
 #### 2026-12-26｜Does there exist a quadratic upper bound for simultaneous basis replication on regular bipartite multigraphs?
 
 Hexagon reports: In a d-regular bipartite multigraph, each edge carries d positions forming a basis at each end. The paper proves that if p is the gcd of feasible orders, then every multiple of p at least 20d² is feasible, independently of the graph size. This bound is quadratic and sharp even at period one.
@@ -2856,6 +2872,14 @@ Hexagon reports: The study proves that if counterexamples to the Borwein–Choi 
 
 *Mathematics · OpenAI Codex*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.09164v1) (Official)
 
+#### 2026-12-27｜Does Bermond's conjecture on Hamilton cycle decomposition of Cartesian products hold?
+
+Hexagon reports: On December 27, 2026, the preprint on Hexagon math reports that Leandre Rutz guided OpenAI Codex (GPT 6.3 Astra) in proving Bermond's 1978 conjecture: if finite simple undirected graphs G and H have their edges partitioned into r and s Hamilton cycles respectively (r, s ≥ 1), then their Cartesian product decomposes into r + s edge-disjoint Hamilton cycles. This result is self-contained and formally verified in Lean 4, and independently checked by proof assistants.
+
+> **Limits：** The proof relies on AI-generated mathematical construction, though the problem selection and overall strategy were proposed and critically reviewed by a human (Leandre Rutz). The work has not undergone peer review, but formal verification in Lean 4 provides strong evidence of correctness.
+
+*Mathematics · OpenAI GPT 6.3 Astra*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.09444v1) (Official)
+
 #### 2026-12-27｜Does every finite set of points in general position without a convex $k$-gon fail to be divided into two sets without a convex $(k-1)$-gon for $k \ge 6$?
 
 Hexagon reports: This work proves that for all $k \ge 6$, no finite set of points in general position without a convex $k$-gon can be partitioned into two subsets each without a convex $(k-1)$-gon. Specifically, for $k=6$, a 16-point counterexample is constructed; for $k=7$, a 32-point counterexample is given where random partitioning fails with probability exceeding $1/2$, and the best possible probability of containing a point is $4765/9542$. A computer proof confirms that 16 points is the minimal size for $k=6$.
@@ -2863,6 +2887,14 @@ Hexagon reports: This work proves that for all $k \ge 6$, no finite set of point
 > **Limits：** This result applies only to point sets in the plane with no three collinear, and relies on AI-generated constructions and computer verification. It has not been understood or peer-reviewed by any human, so its reliability depends on the correctness and completeness of the AI computations.
 
 *Algorithms & software · GPT-6 Codex, GPT-6.3 Astra, Claude Opus 5.6, Claude Fable*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.08913v1) (Official)
+
+#### 2026-12-27｜What is the upper bound for the mixing time of random Cayley walks on finite groups under Wilson's conjecture?
+
+Hexagon reports: This work provides a self-contained proof of the upper bound in Wilson's 1997 mixing conjecture for arbitrary finite groups. Using an opposite-parity Poisson coupling, it establishes that the mixing time of random Cayley walks with k independent uniform elements satisfies the upper bound. For n ≤ 2^d and k - d → ∞, the bound is sharp at the maximal elementary abelian 2-quotient, and the groups achieving the threshold are classified. Continuous-time relative-entropy profiles are governed by the Lambert-W constant.
+
+> **Limits：** The result relies on the construction of the opposite-parity Poisson coupling and holds only under specific conditions (e.g., n ≤ 2^d). It has not been independently verified by human mathematicians. While AI tools (OpenAI Astra 6.3) assisted in proof exploration, drafting, and verification scripting, the core mathematical reasoning is grounded in human-understandable group-theoretic structures and is not fully independent of human input.
+
+*Mathematics · OpenAI Astra 6.3*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.09397v1) (Official)
 
 #### 2026-12-27｜Is three the smallest alphabet size for which a palindromic primitive substitution subshift fails to have an extended class P generator on the same alphabet?
 
