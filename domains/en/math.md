@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-169 entries · [← Back to README](../../README.md)
+170 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1311,6 +1311,14 @@ Hexagon reports: It is proven that for an alphabet size of three, there exists a
 > **Limits：** This result applies only to palindromic primitive substitution subshifts on the same alphabet. It does not extend to non-palindromic systems, non-substitution systems, or general subshifts.
 
 *Claude*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.08924v1) (Official)
+
+#### 2026-12-28｜Does a counterexample exist to disprove the weak Knaster conjecture for (ℓ,d)=(4,1) and (3,2)?
+
+Hexagon reports: The study constructs explicit counterexamples to the weak Knaster conjecture for (ℓ,d)=(4,1) and (3,2), directly refuting the universal validity of the conjecture. This result stems from a cross-analysis of topology and metric geometry, demonstrating that certain ℓ-point subsets cannot be rotated into fibers of every continuous map S^n → R^d.
+
+> **Limits：** The counterexample is valid only for specific parameter values (ℓ,d)=(4,1) and (3,2), and does not generalize to all ℓ and d. The text was primarily AI-generated, and although the mathematical content is formally verified, the logical structure relies heavily on AI tools and has not undergone peer review by the broader mathematical community.
+
+*Hexagon*　Sources：[Hexagon (2026-12-28)](https://hexagonmath.org/2612.10591v1) (Official)
 
 #### 2026-12-28｜Do there exist connected idempotent shelves whose shelf polynomial differs from |S|st?
 
