@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-168 entries · [← Back to README](../../README.md)
+169 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1311,4 +1311,12 @@ Hexagon reports: It is proven that for an alphabet size of three, there exists a
 > **Limits：** This result applies only to palindromic primitive substitution subshifts on the same alphabet. It does not extend to non-palindromic systems, non-substitution systems, or general subshifts.
 
 *Claude*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.08924v1) (Official)
+
+#### 2026-12-28｜Do there exist connected idempotent shelves whose shelf polynomial differs from |S|st?
+
+Hexagon reports: The paper disproves the conjecture by constructing connected idempotent shelves with shelf polynomial different from |S|st for orders n ≥ 6 and n ≠ 7. Two families are provided: one of order 6+2k with polynomial (4+2k)st + 2s²t², and another of order 9+2k with polynomial (6+2k)st + 2s²t³ + s³t. These counterexamples are formally verified in Lean 4 and logically proven.
+
+> **Limits：** The result relies on AI-generated mathematical content, and while the core theorem is formally verified in Lean 4, the computations for orders ≤5 and 7 are not formalized and only verified via SAT solvers without proof certificates, thus requiring independent validation for full confidence.
+
+*Anthropic Claude*　Sources：[Hexagon (2026-12-28)](https://hexagonmath.org/2612.10129v1) (Official)
 

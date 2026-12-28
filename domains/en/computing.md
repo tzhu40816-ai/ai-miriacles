@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-69 entries · [← Back to README](../../README.md)
+70 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -543,4 +543,12 @@ Hexagon reports: This work proves that for all $k \ge 6$, no finite set of point
 > **Limits：** This result applies only to point sets in the plane with no three collinear, and relies on AI-generated constructions and computer verification. It has not been understood or peer-reviewed by any human, so its reliability depends on the correctness and completeness of the AI computations.
 
 *GPT-6 Codex, GPT-6.3 Astra, Claude Opus 5.6, Claude Fable*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.08913v1) (Official)
+
+#### 2026-12-28｜Does the irregularity strength s(G) of a graph satisfy s(G) ≤ n/δ + C, where C is an absolute constant?
+
+Hexagon reports: The paper proves that for any simple graph G of order n and minimum degree δ ≥ 1 with no isolated edge, the irregularity strength s(G) satisfies s(G) ≤ n/δ + C, where C is an absolute constant. This confirms the generalized Faudree–Lehel conjecture, in particular the original conjecture for regular graphs. The proof uses a fourth moment estimate for cumulative degree counts in a random spanning subgraph and does not require a bound on the maximum degree of G.
+
+> **Limits：** The result relies on specific combinatorial constructions and probabilistic methods, and the exact value of the constant C is not specified. While the result exhibits mathematical structure and logical coherence, its full proof depends on unverified probabilistic analysis of random spanning subgraphs, and thus its correctness remains subject to independent verification.
+
+*Hexagon*　Sources：[Hexagon (2026-12-28)](https://hexagonmath.org/2612.10126v1) (Official)
 

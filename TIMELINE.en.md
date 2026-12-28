@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-391 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+393 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2943,4 +2943,20 @@ Hexagon reports: It is proven that for an alphabet size of three, there exists a
 > **Limits：** This result applies only to palindromic primitive substitution subshifts on the same alphabet. It does not extend to non-palindromic systems, non-substitution systems, or general subshifts.
 
 *Mathematics · Claude*　Sources：[Hexagon (2026-12-27)](https://hexagonmath.org/2612.08924v1) (Official)
+
+#### 2026-12-28｜Does the irregularity strength s(G) of a graph satisfy s(G) ≤ n/δ + C, where C is an absolute constant?
+
+Hexagon reports: The paper proves that for any simple graph G of order n and minimum degree δ ≥ 1 with no isolated edge, the irregularity strength s(G) satisfies s(G) ≤ n/δ + C, where C is an absolute constant. This confirms the generalized Faudree–Lehel conjecture, in particular the original conjecture for regular graphs. The proof uses a fourth moment estimate for cumulative degree counts in a random spanning subgraph and does not require a bound on the maximum degree of G.
+
+> **Limits：** The result relies on specific combinatorial constructions and probabilistic methods, and the exact value of the constant C is not specified. While the result exhibits mathematical structure and logical coherence, its full proof depends on unverified probabilistic analysis of random spanning subgraphs, and thus its correctness remains subject to independent verification.
+
+*Algorithms & software · Hexagon*　Sources：[Hexagon (2026-12-28)](https://hexagonmath.org/2612.10126v1) (Official)
+
+#### 2026-12-28｜Do there exist connected idempotent shelves whose shelf polynomial differs from |S|st?
+
+Hexagon reports: The paper disproves the conjecture by constructing connected idempotent shelves with shelf polynomial different from |S|st for orders n ≥ 6 and n ≠ 7. Two families are provided: one of order 6+2k with polynomial (4+2k)st + 2s²t², and another of order 9+2k with polynomial (6+2k)st + 2s²t³ + s³t. These counterexamples are formally verified in Lean 4 and logically proven.
+
+> **Limits：** The result relies on AI-generated mathematical content, and while the core theorem is formally verified in Lean 4, the computations for orders ≤5 and 7 are not formalized and only verified via SAT solvers without proof certificates, thus requiring independent validation for full confidence.
+
+*Mathematics · Anthropic Claude*　Sources：[Hexagon (2026-12-28)](https://hexagonmath.org/2612.10129v1) (Official)
 
