@@ -4,7 +4,7 @@
 
 A chronological record of concrete problems AI has solved or advanced. The problem is the protagonist, not the model.
 
-389 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
+391 entries · [← Back to README](README.md) · Other language：[中文](TIMELINE.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2616,6 +2616,14 @@ Hexagon reports: This work constructs schemes X/k with curvelike properties and 
 
 *Mathematics · GPT-6.3*　Sources：[Hexagon (2026-12-22)](https://hexagonmath.org/2612.06168v1) (Official)
 
+#### 2026-12-22｜Is Thompson's group $F$ automatic?
+
+arXiv reports: An AI-assisted proof shows that Thompson's group $F$ is not asynchronously automatic, hence not automatic. The argument constructs pairs of paths in the Cayley graph with adjacent endpoints but arbitrarily large Hausdorff distance, and uses a finite automaton to generate path families that escape to infinity while maintaining uniformly bounded excursions of dyadic rationals. An invariant probability measure on such families, derived from an amenable subgroup, shows that almost all families contain paths with finite dyadic trajectories, which forces them to visit only finitely many vertices—a contradiction. All results have been formally verified in Lean.
+
+> **Limits：** The result relies on AI-assisted construction and formal verification in Lean, though the full formalization is publicly available. It has not yet undergone peer review in mainstream mathematical journals, and the logical soundness remains subject to independent verification.
+
+*Mathematics · Lean*　Sources：[arXiv (2026-12-22)](https://arxiv.org/abs/2612.37669v1) (Paper)
+
 #### 2026-12-22｜Does Vizing's domination inequality hold for all binary symplectic graphs and Paley graphs?
 
 Hexagon reports: The paper proves Vizing's domination inequality holds for all binary symplectic graphs and Paley graphs, meaning that for every finite partner, the domination number satisfies the inequality. This is achieved via a uniform paired palette construction that projects vertices onto two dominating sets simultaneously, with a fixed prescribed vertex, arbitrary row prices, and partial targets. The result holds when the domination number is at least 31 and at any fixed positive density above a suitable threshold.
@@ -2815,6 +2823,14 @@ OpenAI reports: OpenAI's paper from December 25, 2026 proves that for every abel
 > **Limits：** This result applies only to abelian varieties over number fields and does not cover all abelian varieties or all number fields. The proof relies on the earlier result of finiteness of the Tate–Shafarevich group and has not been fully verified across all number fields.
 
 *Mathematics · OpenAI research model*　Sources：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/README.md) (Official)
+
+#### 2026-12-25｜Does the strong Birch and Swinnerton-Dyer conjecture hold for elliptic curves over ℚ?
+
+OpenAI reports: OpenAI's paper from December 25, 2026 proves that the strong Birch and Swinnerton-Dyer conjecture holds for every elliptic curve over ℚ. The leading coefficient formula of the L-function is established by analyzing the behavior of the L-function at s=1, using exact samples at higher integers and comparing with arithmetic volumes of twisted products. This constitutes a complete proof of the leading coefficient formula, linking the order of vanishing of the L-function to the rank of the Mordell-Weil group, including explicit computation of twist coefficients via known examples and volume ratios.
+
+> **Limits：** While the result formally establishes the full structure of the strong Birch and Swinnerton-Dyer conjecture, it relies on detailed analysis of specific curves (e.g., conductor 389 with rank 2) and their twists, and does not provide a uniform, constructive proof for all elliptic curves. Furthermore, the formalization path is not publicly available, limiting independent verification of all steps. Thus, the general validity and robustness of the result remain under scrutiny.
+
+*Mathematics · OpenAI research model*　Sources：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/README.md) (Official)
 
 #### 2026-12-26｜Does there exist a quadratic upper bound for simultaneous basis replication on regular bipartite multigraphs?
 

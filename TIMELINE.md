@@ -4,7 +4,7 @@
 
 按时间顺序收录 AI 实际解决或推进了的具体问题。主角是问题，不是模型。
 
-共 389 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
+共 391 条 · [← 返回 README](README.md) · 其他语言：[English](TIMELINE.en.md)
 
 [1950s-1970s](#1950s-1970s) · [1980s-1990s](#1980s-1990s) · [2000s](#2000s) · [2010s](#2010s) · [2020-2023](#2020-2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
@@ -2616,6 +2616,14 @@ Hexagon：该研究指出，通过构造具有特定几何性质的方案（sche
 
 *数学 · GPT-6.3*　来源：[Hexagon (2026-12-22)](https://hexagonmath.org/2612.06168v1) (官方)
 
+#### 2026-12-22｜汤普森群F是否自动？
+
+arXiv：通过AI辅助证明，汤普森群F不具有异步自动性，因此不是自动群。该结果基于构造了正常形式语言中存在端点相邻但Hausdorff距离可任意大的路径对，并在Lean中形式化验证了所有关键步骤，包括路径族的无限逃逸行为与二进有理数轨迹的有界性矛盾，从而得出矛盾结论。
+
+> **边界：** 该结果依赖于AI辅助的构造与形式化验证，尽管在Lean中实现了完整验证，但尚未经过主流数学期刊的同行评审，其逻辑严谨性仍需进一步独立验证。
+
+*数学 · Lean*　来源：[arXiv (2026-12-22)](https://arxiv.org/abs/2612.37669v1) (论文)
+
 #### 2026-12-22｜对所有二元辛图和帕莱图，是否成立维津支配不等式？
 
 Hexagon：该研究证明了维津支配不等式对所有二元辛图和帕莱图成立，即对于任意有限的配对伙伴，其支配数满足特定不等式。该结果通过构造一个统一的配对调色方案，将图的顶点投影到两个支配集中，且在任意正密度阈值以上，当支配数至少为31时，结论成立。
@@ -2815,6 +2823,14 @@ OpenAI：OpenAI在2026年12月25日的论文中证明，对于任意数域K上�
 > **边界：** 该结果仅在数域上成立，未涵盖所有阿贝尔簇或所有数域的完整情况；其证明依赖于对Tate–Shafarevich群有限性的先前结果，且未在所有数域上被完全验证。
 
 *数学 · OpenAI research model*　来源：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/README.md) (官方)
+
+#### 2026-12-25｜强 Birch 和 Swinnerton-Dyer 猜想是否对有理数域上的椭圆曲线成立？
+
+OpenAI：OpenAI 在2026年12月25日发表的论文证明，对于每一个定义在有理数域 ℚ 上的椭圆曲线，其 Birch 和 Swinnerton-Dyer 领先系数公式成立。该结果通过分析L函数在s=1处的零点行为，结合对特定曲线及其扭的精确采样，确定了L函数在中心值的表达式，并利用代数体积比验证了该值。这标志着对强Birch-Swinnerton-Dyer猜想的实质性进展，首次在一般情形下建立了L函数的零点阶数与Mordell-Weil群秩之间的完整联系，包括对称扭的结构和系数的显式计算。
+
+> **边界：** 该结果虽然在形式上验证了强Birch-Swinnerton-Dyer猜想的完整结构，但其证明依赖于对特定曲线（如导数为389的秩为2的曲线）及其扭的精细分析，且未提供对所有椭圆曲线的统一、可验证的构造性证明。此外，论文未公开其形式化路径，无法独立验证所有步骤，因此其普遍性仍需进一步审查。
+
+*数学 · OpenAI research model*　来源：[OpenAI (2026-12-25)](https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/README.md) (官方)
 
 #### 2026-12-26｜在正则双部多重图上，是否存在一个关于同时基复制的二次上界？
 
