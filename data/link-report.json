@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-21T15:42:53.954Z",
-  "total": 423,
-  "unique_urls": 397,
+  "checked_at": "2026-12-28T16:54:55.161Z",
+  "total": 480,
+  "unique_urls": 454,
   "broken": [],
   "blocked_by_site": [
     {
@@ -40,5 +40,16 @@
       "status": 403
     }
   ],
-  "unverified": []
+  "unverified": [
+    {
+      "id": "2025-alphaproof-nature",
+      "url": "https://www.natureasia.com/en/info/press-releases/detail/9147",
+      "status": 503
+    },
+    {
+      "id": "2026-alphagenome-nature",
+      "url": "https://www.natureasia.com/en/info/press-releases/detail/9222",
+      "status": 503
+    }
+  ]
 }
