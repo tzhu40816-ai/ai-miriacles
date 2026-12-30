@@ -2,7 +2,7 @@
 
 # Algorithms & software: problems AI has solved
 
-70 entries · [← Back to README](../../README.md)
+72 entries · [← Back to README](../../README.md)
 
 #### 1959｜Can one domain-independent program solve many kinds of problems?
 
@@ -551,4 +551,20 @@ Hexagon reports: The paper proves that for any simple graph G of order n and min
 > **Limits：** The result relies on specific combinatorial constructions and probabilistic methods, and the exact value of the constant C is not specified. While the result exhibits mathematical structure and logical coherence, its full proof depends on unverified probabilistic analysis of random spanning subgraphs, and thus its correctness remains subject to independent verification.
 
 *Hexagon*　Sources：[Hexagon (2026-12-28)](https://hexagonmath.org/2612.10126v1) (Official)
+
+#### 2026-12-30｜Does there exist r edge-disjoint linkages?
+
+Hexagon reports: In combinatorics, for a family \(\mathcal{S}\) of i-element subsets and a family \(\mathcal{T}\) of (i+r)-element subsets (where r ≥ 1), if there exists a bijection from \(\mathcal{S}\) to \(\mathcal{T}\) mapping each set to a superset, then r edge-disjoint linkages can be constructed. This result is a generalization of the Lehman-Ron conjecture, proving that for any positive level gap, r edge-disjoint paths exist, and the bound is tight. The proof reduces the problem to a flow on a cube of dimension r and is formally verified in the Lean proof assistant, ensuring logical correctness.
+
+> **Limits：** The proof relies on formal verification and has not undergone independent peer review. While the logic is verified in Lean, the underlying reasoning is primarily AI-generated, and no complete human-derived derivation has been published, so the overall rigor remains subject to further scrutiny.
+
+*Lean*　Sources：[Hexagon (2026-12-30)](https://hexagonmath.org/2612.11962v1) (Official)
+
+#### 2026-12-30｜Does there exist a lower bound for triple covering numbers that strictly exceeds the Schönheim bound?
+
+Hexagon reports: For every integer q ≥ 3, it is proven that any family of (q²+q)-subsets of a (q³+q²)-set, such that every 3-subset lies in a member, has at least q³+q²+q+1 members. This strictly exceeds the Schönheim bound, and equality is achieved for prime powers q via classical constructions from PG(3,q) planes.
+
+> **Limits：** The result relies on two distinct counting arguments: one via pairwise block intersections and another via the square incidence matrix. It holds for q ≥ 3, with verified cases at q = 3 and q = 4. However, the proofs have not been peer-reviewed by human mathematicians.
+
+*Astra 6.3 (OpenAI)*　Sources：[Hexagon (2026-12-30)](https://hexagonmath.org/2612.11971v1) (Official)
 

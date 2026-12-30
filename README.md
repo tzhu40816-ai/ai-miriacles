@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 394 条，覆盖 1956–2026。Currently 394 entries, 1956–2026.
+当前 396 条，覆盖 1956–2026。Currently 396 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,12 +33,12 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 226 |
+| [2026](TIMELINE.md#2026) | 228 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
 | 数学 / Mathematics | 170 |
-| 算法与软件 / Algorithms & software | 70 |
+| 算法与软件 / Algorithms & software | 72 |
 | 博弈 / Games | 29 |
 | 医学 / Medicine | 23 |
 | 生物 / Biology | 23 |
@@ -53,6 +53,8 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 ## 最近新增 / Most recent
 
+- 2026-12-30｜是否存在r个边不相交的连接路径？
+- 2026-12-30｜是否存在一个三元覆盖数的下界，其值严格超过 Schönheim 边界？
 - 2026-12-28｜是否存在反例证明弱Knaster猜想在(ℓ,d)=(4,1)和(3,2)情形下不成立？
 - 2026-12-28｜图的不规则强度 s(G) 是否满足 s(G) ≤ n/δ + C（其中 C 为绝对常数）？
 - 2026-12-28｜是否存在连接的幂等货架（shelf）其货架多项式不等于 |S|st？
@@ -63,8 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-27｜是否存在一个有限点集，其不含凸k边形，却无法被划分为两个不含凸(k-1)边形的子集？
 - 2026-12-27｜随机Cayley行走中有限群混合时间的上界是什么？
 - 2026-12-27｜自由重排的科姆洛斯猜想是否成立？
-- 2026-12-27｜三字母是否是相同字母类P生成失败的最小阈值？
-- 2026-12-26｜在正则双部多重图上，是否存在一个关于同时基复制的二次上界？
 
 ## 仓库结构 / Structure
 
