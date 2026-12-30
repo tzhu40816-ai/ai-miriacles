@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-170 entries · [← Back to README](../../README.md)
+172 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1327,4 +1327,20 @@ Hexagon reports: The paper disproves the conjecture by constructing connected id
 > **Limits：** The result relies on AI-generated mathematical content, and while the core theorem is formally verified in Lean 4, the computations for orders ≤5 and 7 are not formalized and only verified via SAT solvers without proof certificates, thus requiring independent validation for full confidence.
 
 *Anthropic Claude*　Sources：[Hexagon (2026-12-28)](https://hexagonmath.org/2612.10129v1) (Official)
+
+#### 2026-12-30｜When every resistor is changed by at most a factor K, does the image attenuation change by at most a factor K?
+
+Hexagon reports: In a finite connected resistor network, if all conductances change by at most a factor K, then the image attenuation d = arcosh(1/p) between terminals A and B changes by at most a factor K, regardless of network size or shape. This result is derived from random walk probabilities and geometric mean analysis, and is further refined under constraints on path length: if any path from A to B avoiding ground has at most N edges, then sinh(d/(2N)) changes by at most factor K. The result has been formally proven in Lean 4 and was discovered and verified by AI systems.
+
+> **Limits：** The result relies on AI-assisted mathematical reasoning and formalization. Although the proof is fully implemented in Lean 4, its mathematical rigor requires independent verification by human mathematicians, and the specific role of AI in constructing key steps remains not fully transparent or certified.
+
+*Hexagon*　Sources：[Hexagon (2026-12-30)](https://hexagonmath.org/2612.12518v1) (Official)
+
+#### 2026-12-30｜Is Zariski cancellation in dimension three equivalent to Finston's translation conjecture over fields of characteristic zero?
+
+Hexagon reports: Over any field of characteristic zero, we prove that Zariski cancellation in dimension three is equivalent to the assertion that every proper additive group action on affine four-space is conjugate to a coordinate translation. Furthermore, we prove that every such action has a polynomial slice, settling Conjecture 2.1 of Finston (2007) and Conjecture 1 of Deveney and Finston (2007).
+
+> **Limits：** This result relies on AI-assisted mathematical reasoning, though the conclusion is formally stated and verified. The full logical chain of the proof is not publicly available, and the work has not undergone peer review. While AI was used to generate and explore the conjecture, the mathematical rigor of the final proof remains subject to independent verification.
+
+*GPT-6.3-Pro*　Sources：[Hexagon (2026-12-30)](https://hexagonmath.org/2612.12516v1) (Official)
 
