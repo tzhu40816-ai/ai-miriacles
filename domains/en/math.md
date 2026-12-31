@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-172 entries · [← Back to README](../../README.md)
+173 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1327,6 +1327,14 @@ Hexagon reports: The paper disproves the conjecture by constructing connected id
 > **Limits：** The result relies on AI-generated mathematical content, and while the core theorem is formally verified in Lean 4, the computations for orders ≤5 and 7 are not formalized and only verified via SAT solvers without proof certificates, thus requiring independent validation for full confidence.
 
 *Anthropic Claude*　Sources：[Hexagon (2026-12-28)](https://hexagonmath.org/2612.10129v1) (Official)
+
+#### 2026-12-28｜Do there exist four distinct proofs of a determinantal identity in positive characteristic discovered by David Glynn?
+
+arXiv reports: The paper provides four distinct proofs of a determinantal identity in positive characteristic discovered by David Glynn, leveraging its combinatorial and arithmetic structure to explore invariance properties of polynomials, formal power series, point-counting over finite fields, and the Cartier operator on differential forms. The work is explicitly described as a collaboration with ChatGPT, serving as an experiment in turning AI-assisted mathematics into an expository article.
+
+> **Limits：** The result relies on AI-assisted mathematical reasoning, and although the collaboration with ChatGPT is explicitly stated, the specific role of AI in the core construction is not fully transparent or certified. The paper has not undergone peer review or independent verification.
+
+*ChatGPT*　Sources：[arXiv (2026-12-28)](https://arxiv.org/abs/2612.48655v1) (Paper)
 
 #### 2026-12-30｜When every resistor is changed by at most a factor K, does the image attenuation change by at most a factor K?
 

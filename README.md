@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 399 条，覆盖 1956–2026。Currently 399 entries, 1956–2026.
+当前 400 条，覆盖 1956–2026。Currently 400 entries, 1956–2026.
 
 ## 分布 / Coverage
 
@@ -33,11 +33,11 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 231 |
+| [2026](TIMELINE.md#2026) | 232 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 172 |
+| 数学 / Mathematics | 173 |
 | 算法与软件 / Algorithms & software | 73 |
 | 博弈 / Games | 29 |
 | 医学 / Medicine | 23 |
@@ -61,10 +61,10 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-28｜是否存在反例证明弱Knaster猜想在(ℓ,d)=(4,1)和(3,2)情形下不成立？
 - 2026-12-28｜图的不规则强度 s(G) 是否满足 s(G) ≤ n/δ + C（其中 C 为绝对常数）？
 - 2026-12-28｜是否存在连接的幂等货架（shelf）其货架多项式不等于 |S|st？
+- 2026-12-28｜是否存在一个在正特征下由David Glynn发现的行列式恒等式的四种不同证明？
 - 2026-12-27｜是否存在对Lyubich关于Jordan曲线的紧缩引理的反例？
 - 2026-12-27｜在瑞曼1860年单激波情形证明中是否存在一个错误的不等式？
 - 2026-12-27｜是否存在反例长度的有限集合，其最小元素在整除意义下有显式上界？
-- 2026-12-27｜Bermond的猜想是否在笛卡尔积图中被证明成立？
 
 ## 仓库结构 / Structure
 
