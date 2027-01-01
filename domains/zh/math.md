@@ -2,7 +2,7 @@
 
 # 数学：AI 解决的问题
 
-共 173 条 · [← 返回 README](../../README.md)
+共 175 条 · [← 返回 README](../../README.md)
 
 #### 1956｜给定逻辑公理，机器能不能自己找到定理的证明？
 
@@ -1335,6 +1335,22 @@ arXiv：该论文提供了对David Glynn在正特征下发现的行列式恒等�
 > **边界：** 该结果依赖于AI辅助的数学推理，尽管论文明确指出与ChatGPT的合作，但AI在核心构造中的具体作用未被充分透明化或认证，且该论文未经过同行评审或独立验证。
 
 *ChatGPT*　来源：[arXiv (2026-12-28)](https://arxiv.org/abs/2612.48655v1) (论文)
+
+#### 2026-12-29｜在半经典极限下，牛顿体系中零碰撞概率的集合是否会出现质量在无穷远处的爆炸？
+
+OpenAI：在零碰撞概率的牛顿体系中，当半经典极限 ℏ → 0 时，位置和动量空间中无穷远处的 semiclassical 质量等于在观测时间内爆炸的概率。该结果建立了爆炸概率与半经典质量之间的精确等价关系，为经典引力系统中的非线性动力学提供了新的数学框架。
+
+> **边界：** 该结论仅在零碰撞概率的设定下成立，且依赖于对轨道构造的独立传播定律（Theorems 1.1 和 1.2），未涵盖碰撞或非零初始条件下的扩展情况。
+
+*OpenAI*　来源：[OpenAI (2026-12-29)](https://github.com/openai/math/blob/main/preprints/Newtonian-explosions-and-superlinear-escape-in-the-semiclassical-limit-December-29-2026/README.md) (官方)
+
+#### 2026-12-29｜六体及以上系统中是否存在正相体积的非碰撞奇点？
+
+OpenAI：在六个或更多引力体系统中，对于任意正质量配置，存在非碰撞奇点，且这些奇点在相空间中占据正体积。该结果推翻了Simon关于几乎处处全局存在的猜想，表明当体数超过五时，系统不再保证长期稳定演化。
+
+> **边界：** 该结论仅适用于非碰撞奇点，且依赖于特定的构造方法和计算机验证。结果未涵盖碰撞情形或非正质量配置，其相体积的精确结构仍需进一步研究。
+
+*OpenAI*　来源：[OpenAI (2026-12-29)](https://github.com/openai/math/blob/main/preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/README.md) (官方)
 
 #### 2026-12-30｜改变每个电阻最多因子K时，图像衰减是否最多改变因子K？
 

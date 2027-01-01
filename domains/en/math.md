@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-173 entries · [← Back to README](../../README.md)
+175 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1335,6 +1335,22 @@ arXiv reports: The paper provides four distinct proofs of a determinantal identi
 > **Limits：** The result relies on AI-assisted mathematical reasoning, and although the collaboration with ChatGPT is explicitly stated, the specific role of AI in the core construction is not fully transparent or certified. The paper has not undergone peer review or independent verification.
 
 *ChatGPT*　Sources：[arXiv (2026-12-28)](https://arxiv.org/abs/2612.48655v1) (Paper)
+
+#### 2026-12-29｜Do Newtonian ensembles with zero collision probability exhibit semiclassical mass at infinity corresponding to explosion in the semiclassical limit?
+
+OpenAI reports: In Newtonian ensembles with zero collision probability, the semiclassical mass at infinity in both position and momentum space equals the probability of explosion by the observation time as ℏ → 0. This establishes a precise equivalence between semiclassical mass at infinity and explosion probability, providing a new mathematical framework for nonlinear dynamics in classical gravitational systems.
+
+> **Limits：** This result holds only under zero collision probability and relies on independent propagation laws (Theorems 1.1 and 1.2); it does not extend to collision scenarios or non-zero initial conditions.
+
+*OpenAI*　Sources：[OpenAI (2026-12-29)](https://github.com/openai/math/blob/main/preprints/Newtonian-explosions-and-superlinear-escape-in-the-semiclassical-limit-December-29-2026/README.md) (Official)
+
+#### 2026-12-29｜Do Newtonian systems with six or more gravitating bodies exhibit noncollision singularities on a set of positive phase volume for any choice of positive masses in the plane and in space?
+
+OpenAI reports: For six or more gravitating bodies, noncollision singularities occur on a set of positive phase volume for every choice of positive masses, both in the plane and in space. This refutes Simon's conjecture of almost-everywhere global existence, showing that systems with six or more bodies can exhibit finite-time blow-up with positive phase volume.
+
+> **Limits：** This result applies only to noncollision singularities and relies on a specific construction with computer-assisted verification. It does not extend to collision scenarios or non-positive mass configurations. The precise structure of the phase volume remains an open question for further investigation.
+
+*OpenAI*　Sources：[OpenAI (2026-12-29)](https://github.com/openai/math/blob/main/preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/README.md) (Official)
 
 #### 2026-12-30｜When every resistor is changed by at most a factor K, does the image attenuation change by at most a factor K?
 
