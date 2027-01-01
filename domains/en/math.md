@@ -2,7 +2,7 @@
 
 # Mathematics: problems AI has solved
 
-175 entries · [← Back to README](../../README.md)
+176 entries · [← Back to README](../../README.md)
 
 #### 1956｜Given the axioms of logic, can a machine find proofs of theorems by itself?
 
@@ -1335,6 +1335,14 @@ arXiv reports: The paper provides four distinct proofs of a determinantal identi
 > **Limits：** The result relies on AI-assisted mathematical reasoning, and although the collaboration with ChatGPT is explicitly stated, the specific role of AI in the core construction is not fully transparent or certified. The paper has not undergone peer review or independent verification.
 
 *ChatGPT*　Sources：[arXiv (2026-12-28)](https://arxiv.org/abs/2612.48655v1) (Paper)
+
+#### 2026-12-28｜Does unforced 3D Navier–Stokes flow exhibit robust finite-time blowup?
+
+OpenAI reports: OpenAI published a proof on December 28, 2026, showing that for unforced 3D Navier–Stokes flow at every positive viscosity, there exist open balls of initial velocities in $H^3$, $L^\infty$, and $L^3$ such that the flow develops a stable finite-time singularity. The first singularity occurs at a single point, with its time and location depending Hölder continuously on the initial data. Pressure feedback stabilizes energy transfer to smaller scales, forming a self-sustaining cascade leading to blowup.
+
+> **Limits：** This result builds on a sequence of prior papers (Paper I–IV) and has not undergone independent peer review. Its mathematical rigor depends on complex analysis of pressure feedback and energy transfer at small scales, and remains a frontier result not yet widely accepted or verified by the broader mathematical community.
+
+*OpenAI*　Sources：[OpenAI (2026-12-28)](https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/README.md) (Official)
 
 #### 2026-12-29｜Do Newtonian ensembles with zero collision probability exhibit semiclassical mass at infinity corresponding to explosion in the semiclassical limit?
 
