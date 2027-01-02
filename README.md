@@ -20,7 +20,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | 完整时间线（最早 → 最新）/ Full timeline | [TIMELINE.md](TIMELINE.md) | [TIMELINE.en.md](TIMELINE.en.md) |
 | 按领域 / By field | [数学](domains/zh/math.md) · [算法与软件](domains/zh/computing.md) · [博弈](domains/zh/games.md) · [医学](domains/zh/medicine.md) · [生物](domains/zh/biology.md) · [感知与语言](domains/zh/language.md) · [物理](domains/zh/physics.md) · [机器人与自主系统](domains/zh/robotics.md) · [地球与气候](domains/zh/earth.md) · [化学](domains/zh/chemistry.md) · [天文](domains/zh/astronomy.md) · [材料](domains/zh/materials.md) · [其他](domains/zh/other.md) | [Mathematics](domains/en/math.md) · [Algorithms & software](domains/en/computing.md) · [Games](domains/en/games.md) · [Medicine](domains/en/medicine.md) · [Biology](domains/en/biology.md) · [Perception & language](domains/en/language.md) · [Physics](domains/en/physics.md) · [Robotics & autonomy](domains/en/robotics.md) · [Earth & climate](domains/en/earth.md) · [Chemistry](domains/en/chemistry.md) · [Astronomy](domains/en/astronomy.md) · [Materials](domains/en/materials.md) · [Other](domains/en/other.md) |
 
-当前 410 条，覆盖 1956–2027。Currently 410 entries, 1956–2027.
+当前 411 条，覆盖 1956–2027。Currently 411 entries, 1956–2027.
 
 ## 分布 / Coverage
 
@@ -33,11 +33,11 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 | [2020-2023](TIMELINE.md#2020-2023) | 49 |
 | [2024](TIMELINE.md#2024) | 14 |
 | [2025](TIMELINE.md#2025) | 26 |
-| [2026](TIMELINE.md#2026) | 242 |
+| [2026](TIMELINE.md#2026) | 243 |
 
 | 领域 / Field | 条数 / Entries |
 |---|---|
-| 数学 / Mathematics | 182 |
+| 数学 / Mathematics | 183 |
 | 算法与软件 / Algorithms & software | 74 |
 | 博弈 / Games | 29 |
 | 医学 / Medicine | 23 |
@@ -53,6 +53,7 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 
 ## 最近新增 / Most recent
 
+- 2027-01-02｜是否存在光滑Thomas–Yau猜想在K3面上的光滑特殊拉格朗日代表？
 - 2027-01-02｜是否存在一个由两个元素生成且扩张为一的无限简单群？
 - 2027-01-02｜在定期储蓄者中，是否存在未被支配的年龄投资策略类型？
 - 2027-01-02｜在灵活GMRES方法中，选择有限个认证内层操作时的最小工作量是多少？
@@ -64,7 +65,6 @@ A chronological record of concrete problems AI has solved or advanced. The probl
 - 2026-12-30｜是否存在r个边不相交的连接路径？
 - 2026-12-30｜在零特征域上，三维Zariski取消与Finston平移猜想等价吗？
 - 2026-12-30｜平面中最多8个不同距离的点集的最大规模是多少？
-- 2026-12-30｜是否存在一个三元覆盖数的下界，其值严格超过 Schönheim 边界？
 
 ## 仓库结构 / Structure
 
